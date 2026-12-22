@@ -1,0 +1,373 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "date": "2026-12-22",
+   "ch": "Les bases",
+   "title": "Une IA qui parle devine la suite",
+   "one": "Claude ou ChatGPT écrivent un texte morceau par morceau, en choisissant à chaque fois une suite probable.",
+   "how": [
+    "On a d'abord entraîné le modèle sur une énorme quantité de textes. Son exercice : deviner le morceau suivant, des milliards de fois.",
+    "Pour bien deviner, il a dû apprendre la grammaire, des faits, des raisonnements et des styles. C'est pour ça qu'il sait faire autant de choses avec un seul exercice de départ.",
+    "Ensuite, on l'a réglé avec des exemples et des notes pour qu'il réponde utilement, au lieu de seulement continuer ta phrase."
+   ],
+   "ex": "Écris « La capitale de l'Italie est ». La suite la plus probable est « Rome », parce que c'est ce qui suit dans presque tous les textes. Pour une question rare, il y a peu de textes, donc la devinette devient fragile.",
+   "try": [
+    "Ouvre ton IA et colle la demande ci-dessous.",
+    "Regarde comment les cinq suites changent selon le début de phrase.",
+    "Change le début et recommence."
+   ],
+   "prompt": "Voici un début de phrase : « [ton début de phrase] ». Donne-moi 5 suites possibles, de la plus probable à la moins probable. Explique en une phrase pourquoi la première arrive en tête, puis ce que ça montre sur ta façon de fonctionner.",
+   "trap": "L'IA ne va pas chercher sa réponse dans une base de données. Sauf si elle fait une recherche sur le web, elle la fabrique à partir de ce qu'elle a appris.",
+   "src": [
+    {
+     "n": "OpenAI : pourquoi les IA inventent (en anglais)",
+     "u": "https://openai.com/index/why-language-models-hallucinate/"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "date": "2026-12-22",
+   "ch": "Les bases",
+   "title": "Pourquoi une IA invente avec assurance",
+   "one": "Quand elle ne sait pas, une IA peut donner une réponse fausse qui a l'air parfaitement vraie : on appelle ça une hallucination.",
+   "how": [
+    "Elle cherche une suite probable, pas une suite vraie. Un faux nom de livre bien tourné peut être très « probable ».",
+    "Des chercheurs d'OpenAI ajoutent une autre cause : on note souvent les IA comme un QCM sans points négatifs. Répondre au hasard rapporte parfois un point, dire « je ne sais pas » rapporte zéro. Elles apprennent donc à deviner.",
+    "Les modèles récents se trompent moins, mais le problème existe toujours."
+   ],
+   "ex": "Les cas les plus risqués sont les détails rares : une date de naissance peu connue, une citation exacte, un numéro de page, un article de loi, un lien.",
+   "try": [
+    "Choisis un sujet que tu connais très bien, comme ton club ou ta série préférée.",
+    "Pose 5 questions de plus en plus précises.",
+    "Repère à quel moment la réponse devient fausse."
+   ],
+   "prompt": "Réponds à cette question : [ta question]. Ensuite, classe chaque information en trois groupes : « sûr », « probable », « à vérifier ». Si tu ne sais pas, dis-le au lieu de deviner.",
+   "trap": "Le ton ne prouve rien. Une IA est aussi à l'aise quand elle a tort que quand elle a raison.",
+   "src": [
+    {
+     "n": "OpenAI : pourquoi les IA inventent (en anglais)",
+     "u": "https://openai.com/index/why-language-models-hallucinate/"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "date": "2026-12-22",
+   "ch": "Les bases",
+   "title": "Bien demander : quatre ingrédients",
+   "one": "Une demande précise donne presque toujours une meilleure réponse, parce que l'IA ne devine pas ce que tu as en tête.",
+   "how": [
+    "Le but : ce que tu veux obtenir, et pour quoi faire.",
+    "Le contexte : ton niveau, ce que tu as déjà fait, pour qui c'est.",
+    "La forme : la longueur, un tableau ou un texte, le ton.",
+    "Un exemple : montre un résultat que tu aimes. C'est souvent l'ingrédient le plus efficace, et le plus oublié."
+   ],
+   "ex": "« Fais-moi une fiche sur l'inflation » donne un résumé banal. « Fais-moi une fiche d'une page sur l'inflation pour un contrôle de SES, avec les définitions en gras, un exemple chiffré et les 3 erreurs classiques » donne une fiche utilisable.",
+   "try": [
+    "Reprends une demande qui t'a déçu.",
+    "Réécris-la avec les quatre ingrédients.",
+    "Compare les deux réponses."
+   ],
+   "prompt": "Je veux [but] pour [usage]. Mon niveau : [niveau]. Forme attendue : [longueur, format, ton]. Voici un exemple de ce que j'aime : [exemple]. Avant de commencer, pose-moi les 3 questions qui changeraient le plus ta réponse.",
+   "trap": "Une demande trop longue peut aussi embrouiller. Mets ce qui change le résultat, enlève le reste.",
+   "src": [
+    {
+     "n": "Claude : bien écrire ses demandes (en anglais)",
+     "u": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "date": "2026-12-23",
+   "ch": "Les bases",
+   "title": "Le contexte : la mémoire de travail de l'IA",
+   "one": "Une IA ne voit que ce qui se trouve dans la conversation, plus ce que son appli lui ajoute. Cet espace s'appelle le contexte, et il est limité.",
+   "how": [
+    "Tes messages, ses réponses et tes fichiers remplissent peu à peu cet espace.",
+    "Plus il est plein, plus l'IA a du mal à retrouver un détail précis. Des ingénieurs parlent d'usure du contexte.",
+    "Quand la discussion devient très longue, l'appli peut résumer le début. Des détails se perdent alors en route."
+   ],
+   "ex": "Tu travailles deux heures sur un exposé, puis l'IA oublie une consigne donnée au début. Elle ne se moque pas de toi : la consigne est noyée, ou elle a disparu dans le résumé.",
+   "try": [
+    "Ouvre une longue conversation que tu as déjà.",
+    "Colle la demande ci-dessous.",
+    "Mets le résultat au début d'une nouvelle conversation et continue là."
+   ],
+   "prompt": "Résume cette conversation pour que je puisse la reprendre ailleurs : le but, les décisions prises, les consignes à respecter, ce qui est fait et ce qui reste à faire. Garde les chiffres et les noms exacts.",
+   "trap": "Un sujet, une conversation. Mélanger les maths, Vinted et une appli dans la même discussion donne de moins bonnes réponses.",
+   "src": [
+    {
+     "n": "Anthropic : gérer le contexte (en anglais)",
+     "u": "https://anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "date": "2026-12-24",
+   "ch": "T'en servir",
+   "title": "Réviser avec l'IA sans te saboter",
+   "one": "L'IA peut te faire progresser ou te rendre moins bon : tout dépend de qui fait l'effort.",
+   "how": [
+    "Une étude a suivi près de 1 000 lycéens en maths. Avec une IA qui donnait les réponses, ils réussissaient 48 % mieux pendant l'entraînement.",
+    "Le jour du contrôle, sans IA, les mêmes élèves faisaient 17 % moins bien que ceux qui n'y avaient jamais eu accès.",
+    "Avec une version réglée pour donner des indices, cet effet négatif disparaissait presque. Le problème n'est donc pas l'outil, c'est de sauter la réflexion."
+   ],
+   "ex": "Demander « fais l'exercice 4 » te donne l'impression de comprendre. Demander « donne-moi un indice, pas la réponse » t'oblige à chercher, et c'est la recherche qui fixe la méthode.",
+   "try": [
+    "Prends un exercice que tu ne sais pas finir.",
+    "Colle la demande ci-dessous avec l'énoncé.",
+    "Refais l'exercice le lendemain, sans aide. C'est le vrai test."
+   ],
+   "prompt": "Tu es mon prof de [matière]. Voici l'exercice : [énoncé]. Ne donne jamais la réponse. Demande-moi d'abord ce que j'ai essayé, puis donne un seul indice à la fois. À la fin, pose-moi un exercice du même type pour vérifier que j'ai compris.",
+   "trap": "Rendre un devoir écrit par une IA quand le prof l'interdit, c'est de la triche. Et tu perds l'entraînement qui te servira à l'examen.",
+   "src": [
+    {
+     "n": "Wharton : l'IA peut nuire à l'apprentissage (en anglais)",
+     "u": "https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "date": "2026-12-25",
+   "ch": "T'en servir",
+   "title": "Donne-lui tes photos et tes fichiers",
+   "one": "Beaucoup d'IA lisent une photo, un PDF ou un tableau : c'est plus rapide et plus fiable que de tout raconter.",
+   "how": [
+    "L'IA transforme l'image ou le document en informations qu'elle peut utiliser, avec le texte et une partie de la mise en page.",
+    "Ses réponses s'appuient alors sur ton cours, et plus seulement sur ce qu'elle a appris en général.",
+    "Tu peux lui demander de citer le passage exact, pour vérifier qu'elle n'invente pas."
+   ],
+   "ex": "Une photo de ton cahier peut devenir une fiche, un quiz ou un tableau. La photo d'une facture ou d'un mode d'emploi peut devenir une explication simple.",
+   "try": [
+    "Prends une photo bien droite, avec de la lumière, une page à la fois.",
+    "Envoie-la avec la demande ci-dessous.",
+    "Vérifie deux ou trois points avec ton cahier."
+   ],
+   "prompt": "Voici une photo de mon cours. Fais-en une fiche courte en suivant l'ordre du cours. N'ajoute rien qui n'y est pas. Si un mot est illisible, écris [illisible] au lieu de deviner. À la fin, liste ce qui te semble manquer.",
+   "trap": "Avant d'envoyer une photo, regarde ce qu'il y a autour : un visage, une adresse, une carte ou un écran ouvert.",
+   "src": [
+    {
+     "n": "CNIL : IA générative et vie privée",
+     "u": "https://www.cnil.fr/fr/ia-generative-et-vie-privee-affiche-coproduite-pipc-cnil"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "date": "2026-12-26",
+   "ch": "T'en servir",
+   "title": "Vérifier une réponse en deux minutes",
+   "one": "Tu n'as pas besoin de tout contrôler : il suffit de vérifier ce qui ferait mal si c'était faux.",
+   "how": [
+    "Repère les points à risque : les chiffres, les dates, les noms, les citations, les lois et les liens.",
+    "Demande la source, puis ouvre-la vraiment. Un lien qui existe ne prouve pas qu'il dit ce que l'IA affirme.",
+    "Cherche une deuxième source indépendante. Deux sites qui recopient le même article ne comptent que pour un."
+   ],
+   "ex": "L'IA te donne un chiffre du chômage pour ta dissertation. Trente secondes sur le site de l'Insee suffisent pour savoir s'il est juste, et de quelle année il date.",
+   "try": [
+    "Reprends une réponse que tu as reçue cette semaine.",
+    "Colle la demande ci-dessous.",
+    "Ouvre deux des sources et cherche le chiffre dans la page."
+   ],
+   "prompt": "Relis ta réponse précédente comme un vérificateur sévère. Fais un tableau : chaque affirmation vérifiable, ton niveau de certitude, une source que je peux ouvrir, et ce qui pourrait la rendre fausse. Cherche sur le web si tu le peux.",
+   "trap": "Demander « tu es sûr ? » ne vérifie rien. L'IA peut changer d'avis juste pour te faire plaisir, même si elle avait raison.",
+   "src": [
+    {
+     "n": "OpenAI : pourquoi les IA inventent (en anglais)",
+     "u": "https://openai.com/index/why-language-models-hallucinate/"
+    },
+    {
+     "n": "CNIL : IA générative et vie privée",
+     "u": "https://www.cnil.fr/fr/ia-generative-et-vie-privee-affiche-coproduite-pipc-cnil"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "date": "2026-12-27",
+   "ch": "T'en servir",
+   "title": "Ce que tu ne dois pas lui confier",
+   "one": "Écris à une IA comme si quelqu'un d'autre pouvait lire un jour : ça évite presque tous les problèmes.",
+   "how": [
+    "Ce que tu envoies part sur les serveurs d'une entreprise. Selon le service et tes réglages, ça peut servir à améliorer ses modèles.",
+    "La CNIL conseille d'éviter les mots de passe, les coordonnées bancaires, l'adresse, l'école et les problèmes personnels.",
+    "Les infos des autres comptent aussi : le numéro d'un ami ou la photo d'un camarade ne t'appartiennent pas."
+   ],
+   "ex": "Pour faire corriger un mail, remplace les vrais noms par « Personne A » et « Entreprise B ». Le conseil sera aussi bon, et personne ne sera exposé.",
+   "try": [
+    "Ouvre les réglages de confidentialité de ton IA.",
+    "Cherche l'option sur l'utilisation de tes conversations pour l'entraînement.",
+    "Choisis ce que tu veux, en sachant ce que tu acceptes."
+   ],
+   "prompt": "Voici un texte : [texte sans mot de passe ni numéro de carte]. Remplace tous les noms, adresses, numéros et détails qui permettraient de reconnaître quelqu'un par des étiquettes neutres. Donne-moi ensuite la liste des types d'infos que tu as remplacés.",
+   "trap": "Un code reçu par SMS ou par mail ne se donne à personne, pas même à une IA qui le demande gentiment.",
+   "src": [
+    {
+     "n": "CNIL : IA générative et vie privée",
+     "u": "https://www.cnil.fr/fr/ia-generative-et-vie-privee-affiche-coproduite-pipc-cnil"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "date": "2026-12-28",
+   "ch": "Brancher",
+   "title": "Les connecteurs : brancher l'IA sur tes applis",
+   "one": "Un connecteur donne à l'IA un accès à une appli, comme ta messagerie ou ton agenda, pour qu'elle lise tes infos et parfois agisse.",
+   "how": [
+    "Sans connecteur, tu fais le facteur : tu copies, tu colles, tu recopies le résultat.",
+    "Avec un connecteur, tu te connectes une fois et tu acceptes des permissions. L'IA peut ensuite chercher dans l'appli.",
+    "Beaucoup de connecteurs utilisent une norme commune appelée MCP. C'est l'équivalent d'une prise standard : une appli qui la respecte peut se brancher sur plusieurs IA."
+   ],
+   "ex": "Avec Gmail connecté, tu peux demander « quels colis dois-je envoyer cette semaine ? » au lieu d'ouvrir vingt mails.",
+   "try": [
+    "Regarde la liste des connecteurs dans les réglages de ton IA.",
+    "Choisis-en un seul, utile, et lis les permissions avant d'accepter.",
+    "Commence par une question de lecture, sans rien modifier."
+   ],
+   "prompt": "Regarde dans [appli connectée], sans rien modifier ni envoyer. Trouve [ce que tu cherches] sur les 7 derniers jours. Fais un tableau court, avec la date et ce que je dois faire. Dis-moi si tu n'as pas pu tout lire.",
+   "trap": "Un mail peut contenir un texte caché destiné à piéger l'IA. Donne le moins d'accès possible, et garde la validation pour tout envoi ou toute suppression.",
+   "src": [
+    {
+     "n": "Aide de Claude : les connecteurs",
+     "u": "https://support.claude.com/fr/articles/11176164-utiliser-les-connecteurs-pour-etendre-les-capacites-de-claude"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "date": "2026-12-29",
+   "ch": "Brancher",
+   "title": "Qu'est-ce qu'un agent IA ?",
+   "one": "Un chatbot te répond. Un agent reçoit un but et choisit lui-même les étapes pour l'atteindre.",
+   "how": [
+    "Il tourne en boucle : il réfléchit, utilise un outil, regarde le résultat, puis décide de la suite.",
+    "Les outils font toute la différence : chercher sur le web, lire un fichier, lancer du code, cliquer dans un navigateur.",
+    "Une automatisation classique suit toujours le même chemin. Un agent s'adapte, donc il est plus souple, mais moins prévisible."
+   ],
+   "ex": "Cette appli a été fabriquée comme ça : l'agent a écrit le code, joué un quiz pour le tester, trouvé des erreurs, puis les a corrigées avant de la mettre en ligne.",
+   "try": [
+    "Choisis une petite mission avec un résultat facile à vérifier.",
+    "Colle la demande ci-dessous.",
+    "Lis le plan avant de dire oui."
+   ],
+   "prompt": "But : [résultat précis]. Avant d'agir, donne-moi ton plan en 5 étapes maximum et les outils que tu vas utiliser. Demande mon accord avant tout ce qui est public, payant ou impossible à annuler. À la fin, dis-moi ce que tu as vérifié et ce que tu n'as pas pu vérifier.",
+   "trap": "Une petite erreur au début peut se propager à toutes les étapes. Plus la mission est longue, plus il faut des points de contrôle.",
+   "src": [
+    {
+     "n": "Anthropic : construire des agents (en anglais)",
+     "u": "https://www.anthropic.com/research/building-effective-agents"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "date": "2026-12-30",
+   "ch": "Brancher",
+   "title": "Faire travailler l'IA à heure fixe",
+   "one": "Une tâche planifiée est une demande enregistrée que l'IA relance toute seule, chaque jour ou chaque semaine.",
+   "how": [
+    "Tu écris une bonne demande une seule fois, puis tu choisis l'heure.",
+    "À chaque passage, l'IA repart de zéro. La consigne doit donc tout dire : où regarder, quoi faire, et quoi faire s'il n'y a rien.",
+    "Si l'IA peut travailler dans le cloud, ton téléphone peut rester éteint."
+   ],
+   "ex": "Les nouvelles questions de cette appli arrivent comme ça : une tâche les écrit la nuit, une autre les copie sur le site le matin.",
+   "try": [
+    "Pense à une chose que tu vérifies chaque semaine.",
+    "Fais-la faire une fois à la main par l'IA, et corrige la demande.",
+    "Programme-la seulement quand le résultat est bon."
+   ],
+   "prompt": "Aide-moi à écrire la consigne d'une tâche automatique. But : [but]. Fréquence : [quand]. Pose-moi les questions qui manquent, puis écris une consigne complète qui précise où chercher, quoi produire, quoi faire s'il n'y a rien de nouveau, et ce qui est interdit.",
+   "trap": "Chez Claude, il faut un forfait payant, et chaque passage consomme une partie de ton usage. Coupe les tâches que tu ne lis plus.",
+   "src": [
+    {
+     "n": "Aide de Claude : les tâches planifiées (en anglais)",
+     "u": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "date": "2026-12-31",
+   "ch": "Brancher",
+   "title": "Les skills : apprendre ta méthode à l'IA",
+   "one": "Un skill est un dossier de consignes que l'IA ouvre toute seule quand le sujet s'y prête.",
+   "how": [
+    "Tu y décris ta façon de faire : les étapes, le format, les erreurs à éviter, avec des exemples.",
+    "L'IA voit d'abord un court résumé du skill. Elle ne lit le reste que si elle en a besoin, ce qui évite de remplir son contexte.",
+    "Différence simple : le connecteur donne un accès, le skill donne une méthode."
+   ],
+   "ex": "Un skill « fiche de révision » peut contenir tes règles : suivre le plan du cours, mots-clés en gras, tableaux. Plus besoin de tout répéter à chaque chapitre.",
+   "try": [
+    "Repère une consigne que tu répètes souvent.",
+    "Colle la demande ci-dessous à la fin d'une conversation réussie.",
+    "Teste le skill sur un nouveau cas avant de lui faire confiance."
+   ],
+   "prompt": "On vient de réussir [tâche]. Transforme notre méthode en skill réutilisable : quand l'utiliser, les étapes, le format attendu, un bon exemple et les erreurs que j'ai corrigées. Montre-le-moi avant de l'enregistrer.",
+   "trap": "Un skill trouvé sur internet peut contenir des instructions ou du code malveillants. Lis-le avant de l'installer, comme pour n'importe quel logiciel.",
+   "src": [
+    {
+     "n": "Aide de Claude : les skills (en anglais)",
+     "u": "https://support.claude.com/en/articles/12512176-what-are-skills"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "date": "2027-01-01",
+   "ch": "Créer",
+   "title": "GitHub : le carnet de bord des applis",
+   "one": "GitHub est un site où l'on range le code d'un projet, avec l'historique complet de ses modifications.",
+   "how": [
+    "Un projet s'appelle un dépôt. Chaque enregistrement s'appelle un commit : c'est une photo du projet, avec l'auteur et la date.",
+    "Si une modification casse tout, on peut revenir à une version d'avant. C'est pour ça que les développeurs, et les agents IA, travaillent avec.",
+    "GitHub peut aussi publier gratuitement un petit site à partir d'un dépôt public. Le service compte plus de 225 millions de comptes de développeurs en 2026."
+   ],
+   "ex": "L'appli que tu lis est rangée là. Quand une question est corrigée, un commit est ajouté, et le site se met à jour en une minute environ.",
+   "try": [
+    "Ouvre un projet public connu sur github.com.",
+    "Cherche la liste des commits, puis le fichier README, qui présente le projet.",
+    "Demande à ton IA de te l'expliquer."
+   ],
+   "prompt": "Voici un projet GitHub public : [lien]. Explique-moi en langage simple à quoi il sert, comment il est rangé, s'il est encore entretenu, et ce que sa licence m'autorise à faire. Signale ce que tu n'as pas pu lire.",
+   "trap": "Public veut dire visible par tous, historique compris. Un mot de passe ou un mail ajouté puis effacé peut rester trouvable.",
+   "src": [
+    {
+     "n": "GitHub : rapport Octoverse 2026 (en anglais)",
+     "u": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "date": "2027-01-02",
+   "ch": "Créer",
+   "title": "Créer une appli sans savoir coder",
+   "one": "Tu décris ce que tu veux, l'IA écrit le code, et toi tu testes et tu décides : c'est un travail de chef de projet.",
+   "how": [
+    "Commence minuscule : une appli qui fait une seule chose, mais qui marche.",
+    "Avance par petits tours : tu demandes, tu essaies sur ton téléphone, tu dis précisément ce qui ne va pas.",
+    "Une page web simple s'installe sur l'écran d'accueil. L'App Store demande un compte développeur payant et une validation, donc garde ça pour plus tard."
+   ],
+   "ex": "Cette appli a commencé par « des quiz le matin ». Les couleurs, les niveaux et cette rubrique sont arrivés ensuite, un par un, après essai.",
+   "try": [
+    "Choisis un petit problème que tu as vraiment.",
+    "Colle la demande ci-dessous.",
+    "Montre le résultat à une personne et regarde où elle bloque, sans l'aider."
+   ],
+   "prompt": "Je veux une petite appli web pour [problème], utilisable sur téléphone. Avant de coder, pose-moi 5 questions. Propose ensuite la version la plus simple qui soit utile, puis construis-la. Dis-moi comment la tester et ce qu'elle ne fait pas encore.",
+   "trap": "Dès qu'il y a des comptes, des paiements ou des données d'autres personnes, les erreurs coûtent cher. Fais relire par quelqu'un qui s'y connaît avant d'ouvrir au public.",
+   "src": [
+    {
+     "n": "GitHub : rapport Octoverse 2026 (en anglais)",
+     "u": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
+    }
+   ]
+  }
+ ]
+}

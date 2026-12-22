@@ -1,5 +1,5 @@
 /* Le réseau d'abord, la dernière copie gardée si on est hors ligne. */
-const C = 'culture-v1';
+const C = 'culture-v2';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'donnees.js', 'data/index.json']))); });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
