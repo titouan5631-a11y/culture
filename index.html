@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Culture du matin</title>
+<meta name="description" content="Quiz de culture générale pour comprendre comment fonctionne le monde.">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icone-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Culture du matin">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f4f4f4);--mut:light-dark(#6b6b6b,#a0a0a0);--line:light-dark(#ececec,#2a2a2a);--soft:light-dark(#f1f1f1,#222)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+main{max-width:600px;margin:auto;padding:36px 24px 24px}
+h1{font-size:42px;line-height:1.06;letter-spacing:-.025em;font-weight:600;margin:10px 0 24px;overflow-wrap:break-word}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.015em;font-weight:600;margin:0 0 10px}h3{font-size:18px;font-weight:600;margin:40px 0 8px}
+p{margin:0 0 16px}.tag,.mut,.src{color:var(--mut)}.tag{font-size:16px;margin:0}.src{font-size:15px;margin-top:20px}.src a{color:inherit;display:inline-block;padding:5px 10px 5px 0;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;text-align:left}:focus-visible{outline:2px solid var(--ink);outline-offset:2px}[hidden]{display:none!important}
+article{margin-bottom:56px}ul,ol{padding-left:1.2em;margin:0}li{margin:0 0 14px}li::marker{color:var(--mut)}
+.list{margin-top:44px}.go{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;width:100%;padding:20px 0;border-bottom:1px solid var(--line)}
+.go b{font-size:22px;font-weight:600;letter-spacing:-.01em;line-height:1.25}.go i{font-style:normal;color:var(--mut);font-size:16px}.go span{color:var(--mut);font-size:16px;line-height:1.4;grid-column:1}
+.bar{margin:16px 0}.bar div:first-child{display:flex;justify-content:space-between;gap:16px;font-size:16px;line-height:1.35}.bar b{flex:none;font-weight:600}.bar div+div{height:4px;background:var(--ink);margin-top:8px}
+.cta{display:block;width:100%;min-height:60px;border-radius:30px;background:var(--ink);color:var(--bg);font-size:18px;font-weight:600;text-align:center;margin-top:32px;flex:none}.cta:disabled{background:var(--soft);color:var(--mut);cursor:default}
+#hist{display:flex;align-items:center;gap:12px;color:var(--mut);font-size:15px;margin-bottom:28px}select{font:16px "Inter Tight",sans-serif;color:var(--ink);background:var(--bg);border:0;min-height:44px;flex:1}
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}#tabs{max-width:600px;margin:auto;padding:0 8px;display:grid;grid-template-columns:repeat(6,auto);justify-content:space-between}nav button{min-height:60px;padding:0 5px;text-align:center;white-space:nowrap;font-size:clamp(13px,3.9vw,15px);color:var(--mut)}nav [aria-current]{color:var(--ink);font-weight:600}
+.inq{padding:0}.inq nav{display:none}.inq main{padding-block:16px 28px}.quiz{min-height:calc(100dvh - 44px);display:flex;flex-direction:column}
+.top{display:flex;align-items:center;justify-content:space-between;font-size:16px;font-weight:500}.top em{font-style:normal;color:var(--mut)}#x{width:44px;height:44px;margin-left:-12px;padding:0;display:grid;place-items:center}
+.line{height:2px;background:var(--line);margin:12px 0 40px}.line div{height:2px;background:var(--ink)}.quiz h1{font-size:clamp(28px,8.4vw,38px)}
+.opts{margin:auto -8px 0;display:grid;gap:4px}.opts button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;border-radius:16px;padding:12px 20px;font-size:19px;line-height:1.3;font-weight:500}.opts svg{flex:none}.opts [aria-pressed=true],.opts .y{background:var(--soft);font-weight:600}.opts button:disabled{cursor:default;color:var(--mut)}.opts .y:disabled{color:var(--ink)}.opts .n:disabled span{text-decoration:line-through}
+.hint{font-size:16px;margin:-6px 0 14px}.num{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:15px;font-weight:600}[aria-pressed=true] .num{background:var(--ink);color:var(--bg);border-color:var(--ink)}.ord{margin-top:10px}.ord li{font-weight:600;margin:0 0 8px;line-height:1.35}.ord .mut{font-weight:400}.why{margin:20px 0 0;font-size:17px}.end{margin-top:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.home{min-height:calc(100dvh - 156px);display:flex;flex-direction:column}.big{font-size:clamp(42px,14vw,56px)}
+.prog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin-bottom:16px}.prog button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;padding:6px 0;min-height:44px;font-size:15.5px;font-weight:500}.home .big{margin-bottom:14px}.prog i{font-style:normal;font-weight:400;color:var(--mut)}.prog u{grid-column:1/3;height:3px;background:var(--line)}.prog s{display:block;height:3px;background:var(--ink)}
+.mid{text-align:center;margin:16px 0 0}.go:disabled{cursor:default;opacity:.55}.go span:empty{display:none}
+.quiz h1:not(.big){font-size:clamp(23px,6.6vw,30px);line-height:1.14;margin-bottom:16px}.line{margin-bottom:22px}.opts{gap:2px}.opts button{min-height:48px;padding:9px 20px;font-size:17px}.quiz .cta{margin-top:16px}.quiz .end{margin-top:auto}
+.res{border-top:1px solid var(--line);padding:22px 0 28px}.ans{font-size:26px;font-weight:600;line-height:1.2;letter-spacing:-.015em;margin:6px 0 10px}.why{font-size:18px;margin:18px 0 0}.rev{border-top:1px solid var(--line);padding:14px 0}.rev p{margin:0;font-size:17px;line-height:1.4}
+.first .big{font-size:clamp(30px,9.4vw,40px);margin:6px 0 8px}.first .cta{position:sticky;bottom:calc(72px + env(safe-area-inset-bottom,0px));margin-top:auto}
+@media(max-height:700px){.first{margin-top:-14px}.first .prog button{min-height:40px;padding:4px 0}.first .prog{margin-bottom:12px}.first .mid{margin-top:10px}}
+main{padding-top:calc(36px + env(safe-area-inset-top,0px))}.inq main{padding-top:calc(16px + env(safe-area-inset-top,0px))}
+</style></head><body>
+<main><div id="hist" hidden><label for="ed">Édition</label><select id="ed"></select></div><div id="view"></div></main>
+<nav aria-label="Parties"><div id="tabs"></div></nav>
+<script src="donnees.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/ ([%?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T=[['jour','Jour'],['culture','Culture','Culture générale'],['geo','Géo','Géopolitique'],['news','Actu','Actualité'],['sais','Savais-tu']];
+const serie=()=>{let n=0,i=P.days?.[iso()]?0:1;while(P.days?.[plus(-i)]){n++;i++}return n};
+const TH=[['histoire','Histoire'],['geo','Géopolitique'],['societe','Société'],['pouvoir','Pouvoir et institutions','Pouvoir'],['psycho','Psychologie et influence','Psychologie'],['argent','Argent'],['eco','Économie et entreprises','Économie'],['energie','Énergie et ressources','Énergie'],['geocachee','Géographie cachée','Géographie'],['guerre','Guerre et stratégie','Guerre'],['droit','Droit et justice','Droit'],['medias','Médias et algorithmes','Médias'],['religions','Religions et civilisations','Religions'],['sciences','Sciences et technologies','Sciences'],['arts','Arts, littérature, philo','Arts et philo']],N=20;
+let db,eds=[],ed,bank={},chains={},descs=[],dq={},facts=[],fi=null,P={ans:{}},ready=false,saving=false,dirty=false,msg='';
+const iso=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const plus=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)};
+const D=s=>{const[a,b,c]=String(s).split('-').map(Number);return new Date(a,b-1,c)};
+const long=s=>D(s).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
+const tab=()=>location.hash==='#quiz'||T.some(t=>t[0]===location.hash.slice(1))?location.hash.slice(1):'jour';
+const para=a=>(a||[]).map(x=>`<p>${E(x)}</p>`).join('');
+const list=(a,t='ul')=>`<${t}>${(a||[]).map(x=>`<li>${E(x)}</li>`).join('')}</${t}>`;
+const src=a=>{a=(a||[]).filter(s=>/^https:\/\//.test(s.u));return a.length?`<p class="src">Lire : ${a.map(s=>`<a href="${E(s.u)}" target="_blank" rel="noopener">${E(s.n)}</a>`).join(' ')}</p>`:''};
+const chart=c=>{if(!c?.rows?.length)return'';const m=Math.max(...c.rows.map(r=>+r.v||0))||1;return`<h3>${E(c.title)}</h3>${c.rows.map(r=>`<div class="bar"><div><span>${E(r.l)}</span><b>${E(String(r.v).replace('.',','))} ${E(c.unit)}</b></div><div style="width:${(+r.v||0)/m*100}%"></div></div>`).join('')}${c.note?`<p class="src">${E(c.note)}</p>`:''}`};
+const qs=(e,s)=>(s==='culture'?(e.culture||[]).flatMap(c=>c.quiz||[]):e[s]?.quiz||[]);
+const id=(e,s,i)=>e.date+'-'+s+'-'+i;
+const mix=(k,o)=>{let h=7;for(const c of k+(Q?.seed||''))h=(h*31+c.charCodeAt())>>>0;return o.map((x,i)=>[(h=(h*1103515245+12345)>>>0)>>>8,x,i]).sort((a,b)=>a[0]-b[0]).map(x=>[x[1],x[2]])};
+const all=()=>({...bank,...chains,...dq});
+const find=k=>{const b=bank[k]||chains[k]||dq[k];if(b)return b;const m=k.match(/^(\d{4}-\d\d-\d\d)-(\w+)-(\d+)$/),e=m&&eds.find(x=>x.date===m[1]);return e&&qs(e,m[2])[+m[3]]};
+let Q=null;
+const has=k=>k in Q.got;
+const ofT=t=>{const a=all();return Object.keys(a).filter(k=>a[k].t===t)},good=t=>ofT(t).filter(k=>P.st?.[k]).length,tot=t=>ofT(t).length;
+const right=x=>{const g=Q.got[x.k];return x.q.s?!!g&&g.every((v,i)=>v===i):g===x.q.a};
+const recent=()=>{const lim=plus(-7);return eds.filter(e=>e.date>=lim).flatMap(e=>qs(e,'news').map((q,i)=>({k:id(e,'news',i),q})))};
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+/* presque toujours des questions jamais vues ; de temps en temps une ancienne, vue il y a plus de 3 jours */
+const seen=x=>P.st?.[x.k];
+function pick(L,n){L=shuf(L);const neu=L.filter(x=>!seen(x)),old=L.filter(seen).sort((a,b)=>(seen(a).d||0)-(seen(b).d||0));let src=neu.length?neu:old;const want={1:Math.round(n/4),2:n/2|0,3:Math.round(n/4)},out=[];for(const d of[1,2,3])out.push(...src.filter(x=>(x.q.d||2)===d).slice(0,want[d]));for(const x of src){if(out.length>=n)break;if(!out.includes(x))out.push(x)}
+const back=old.find(x=>Date.now()-(seen(x).d||0)>2592e5);if(neu.length&&back&&Math.random()<.5){if(out.length>=n)out.pop();out.push(back)}
+return out.sort((a,b)=>(a.q.d||2)-(b.q.d||2)).slice(0,n)}
+/* 20 questions : 2 ou 3 chaînes de causes réparties, une descente de 5 questions à la fin */
+const nextOf=L=>{L=shuf(L);const n=L.filter(x=>!seen(x)),o=L.filter(x=>seen(x)&&Date.now()-(seen(x).d||0)>2592e5).sort((a,b)=>seen(a).d-seen(b).d);return[...n,...o]};
+function mixed(t){const okT=x=>t==='tout'||x.t===t,c=nextOf(Object.keys(chains).filter(k=>okT(chains[k])).map(k=>({k,q:chains[k]}))).slice(0,Math.random()<.5?2:3),d=nextOf(descs.filter(okT).map(x=>({k:x.ks[0],x})))[0];
+const tail=d?d.x.ks.map((k,i)=>({k,q:dq[k],lab:`Descente, ${i+1} sur 5 : ${d.x.title}`})):[],out=pick(pool(t),N-c.length-tail.length);
+c.forEach((x,i)=>out.splice(Math.min(out.length,4+i*5),0,{...x,lab:'Chaîne de causes'}));return[...out,...tail]}
+const fresh=L=>L.filter(x=>!seen(x)).length;
+const pool=s=>Object.keys(bank).filter(k=>s==='tout'||bank[k].t===s).map(k=>({k,q:bank[k]}));
+const quiz=s=>{const a=qs(ed,s),c=a.filter((q,i)=>P.ans[id(ed,s,i)]!==undefined).length;return a.length?`<button class="cta" data-z="${s}">${c===a.length?'Refaire le quiz':c?'Reprendre le quiz':'Commencer le quiz'}</button>`:''};
+const row=(at,t,d,n)=>`<button class="go" ${at}><b>${t}</b><i>${n}</i><span>${E(d)}</span></button>`;
+const V={
+jour(){const st=serie(),n=TH.reduce((x,[t])=>x+good(t),0);
+return`<div class="home first"><p class="tag">${n?'Tu as découvert':E(long(iso()))}</p><h1 class="big">${n?`${n} chose${n>1?'s':''}`:'Prêt à apprendre ?'}</h1><div class="prog">${TH.map(([t,l,c])=>{const p=tot(t)?Math.round(good(t)/tot(t)*100):0;return`<button data-z="t:${t}" aria-label="Quiz ${l}, ${p} % découvert"><span>${c||l}</span><i>${p} %</i><u><s style="width:${p}%"></s></u></button>`}).join('')}</div><button class="cta end" data-t="quiz">Lancer un quiz</button><p class="src mid">${st?`${Object.keys(all()).length} questions dans l'appli, ${st} jour${st>1?'s':''} de suite`:`${Object.keys(all()).length} questions dans l'appli`}</p></div>`},
+quiz(){const a=recent(),nb=L=>{const n=fresh(L);return n?`${n} nouvelle${n>1?'s':''}`:'tout vu'};return`<p class="tag">${N} questions, 8 réponses possibles</p><h1>Quel quiz ?</h1><div class="list">${row('data-z="t:tout"','Quiz général','Tous les thèmes, des chaînes de causes et une descente',nb(Object.keys(all()).map(k=>({k}))))}${TH.map(([t,l])=>row(`data-z="t:${t}"`,l,'',nb(ofT(t).map(k=>({k}))))).join('')}${a.length?row('data-z="t:actu"','Actu de la semaine','',nb(a)):''}</div>`},
+sais(){if(!facts.length)return'<p>Chargement…</p>';if(fi===null||!facts[fi]){const u=facts.findIndex(f=>!P.sv?.[f.k]);fi=u<0?0:u}const f=facts[fi];return`<div class="home"><p class="tag">Le savais-tu ? ${E(f.tag)}</p><h1>${E(f.title)}</h1>${para(f.text)}<h3>Ce que ça explique</h3><p>${E(f.why)}</p>${src(f.src)}<button class="cta end" id="more">Suivant</button><p class="src mid">${fi+1} sur ${facts.length}</p></div>`},
+culture(){return(ed.culture||[]).map(c=>`<article><p class="tag">${E(c.theme)}</p><h1>${E(c.title)}</h1>${para(c.text)}${chart(c.chart)}<h3>À retenir</h3><p>${E(c.key)}</p>${src(c.src)}</article>`).join('')+quiz('culture')},
+geo(){const g=ed.geo||{};return`<p class="tag">${E(g.where)}</p><h1>${E(g.title)}</h1>${para(g.text)}${chart(g.chart)}<h3>Qui veut quoi</h3>${list(g.actors)}<h3>À retenir</h3><p>${E(g.key)}</p>${src(g.src)}${quiz('geo')}`},
+news(){const n=ed.news||{},it=a=>a.map(x=>`<article><h2>${E(x.title)}</h2><p>${E(x.what)}</p><p class="mut">${E(x.why)}</p>${src(x.src)}</article>`).join('');
+const w=n.week?.length?ed:eds.find(e=>e.date<ed.date&&e.news?.week?.length);
+return`<p class="tag">Actualité</p><h1>Aujourd'hui</h1>${it(n.items||[])}${w?`<p class="tag">${w===ed?'Récap':'Récap du '+E(long(w.date))}</p><h1>La semaine</h1>${it(w.news.week)}`:''}${quiz('news')}`},};
+const X='<button id="x" aria-label="Quitter le quiz"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>';
+const OK='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.500 4.500L19 7.500"/></svg>';
+function open(s){let L,n,got={};if(s.startsWith('t:')){const t=s.slice(2);L=t==='actu'?pick(recent(),N):mixed(t);n=t==='actu'?'Actu de la semaine':t==='tout'?'Quiz général':TH.find(x=>x[0]===t)[1]}
+else{L=qs(ed,s).map((q,i)=>({k:id(ed,s,i),q}));n=T.find(t=>t[0]===s)[2];const old=L.filter(x=>P.ans[x.k]!==undefined);if(old.length<L.length)old.forEach(x=>got[x.k]=P.ans[x.k])}
+if(!L.length)return;const i=Math.max(0,L.findIndex(x=>!(x.k in got)));Q={L,i,sel:null,n,got,seed:Date.now()+'',s};draw();scrollTo(0,0)}
+const nameOf=q=>Q.s==='t:tout'?TH.find(x=>x[0]===q.t)?.[1]||Q.n:Q.n;
+function qview(){const n=Q.L.length;if(Q.i>=n){const g=Q.L.filter(right).length;return`<div class="quiz"><p class="tag" style="margin-top:36px">${E(Q.n)}, terminé</p><h1 class="big">${g} sur ${n}</h1><h3>Ce que tu viens de voir</h3>${Q.L.map(({q})=>`<div class="rev"><p class="mut">${E(q.q)}</p><p><b>${q.s?q.s.map(E).join(' → '):E(q.o[q.a])}</b></p></div>`).join('')}<button class="cta end" id="fin">Terminer</button></div>`}
+const x=Q.L[Q.i],{k,q}=x,d=has(k),got=Q.got[k];
+const head=`<div class="quiz"><div class="top">${X}<span>${Q.i+1} <em>sur ${n}</em></span></div><div class="line"><div style="width:${(Q.i+(d?1:0))/n*100}%"></div></div><p class="tag">${E(x.lab||nameOf(q))}</p>`;
+if(q.s){let m=mix(k,q.s);if(m.every(([,i],j)=>i===j))m=[...m.slice(1),m[0]];const sel=Q.sel||[];
+return head+`<h1>${E(q.q)}</h1>`+(d?`<div class="res"><p class="tag">${right(x)?'Juste':'Le bon ordre'}</p><ol class="ord">${q.s.map((t,i)=>`<li>${E(t)}${got[i]===i?'':` <span class="mut">(tu l'avais mis en ${got.indexOf(i)+1})</span>`}</li>`).join('')}</ol><p class="why">${E(q.e)}</p></div><button class="cta end" id="next">Continuer</button></div>`
+:`<p class="mut hint">Touche les étapes dans l'ordre, de la cause à la conséquence.</p><div class="opts">${m.map(([t,i])=>{const p=sel.indexOf(i);return`<button data-i="${i}" aria-pressed="${p>=0}" ${p>=0?`aria-label="${E(t)}, position ${p+1}"`:''}><span>${E(t)}</span><b class="num">${p>=0?p+1:''}</b></button>`}).join('')}</div><button class="cta" id="check" ${sel.length<q.s.length?'disabled':''}>Vérifier</button></div>`)}
+const m=mix(k,q.o||[]);
+return head+`<h1>${E(q.q)}</h1>${d?`<div class="res"><p class="tag">${got===q.a?'Juste':'La bonne réponse'}</p><p class="ans">${E(q.o[q.a])}</p>${got===q.a?'':`<p class="mut">Ta réponse : ${E(q.o[got])}</p>`}<p class="why">${E(q.e)}</p></div>`:`<div class="opts">${m.map(([t,i])=>`<button data-i="${i}" aria-pressed="${Q.sel===i}"><span>${E(t)}</span>${Q.sel===i?OK:''}</button>`).join('')}</div>`}<button class="cta ${d?'end':''}" id="${d?'next':'check'}" ${!d&&Q.sel===null?'disabled':''}>${d?'Continuer':'Vérifier'}</button></div>`}
+function draw(){const t=tab();document.body.classList.toggle('inq',!!Q);if(Q){$('hist').hidden=true;$('view').innerHTML=qview();return}
+$('tabs').innerHTML=T.map(([k,n])=>`<button data-t="${k}" ${k===t||k==='jour'&&t==='quiz'?'aria-current="page"':''}>${n}</button>`).join('');
+if(!ed){$('view').innerHTML=`<p>${E(msg||"Chargement de l'édition…")}</p>`;return}
+$('hist').hidden=eds.length<2||t==='jour'||t==='quiz'||t==='sais';
+$('ed').innerHTML=eds.map(e=>`<option value="${E(e.date)}" ${e===ed?'selected':''}>${E(long(e.date))}</option>`).join('');
+$('view').innerHTML=(msg?`<p class="note">${E(msg)}</p>`:'')+V[t]()}
+async function save(){dirty=true;if(saving||!ready)return;saving=true;try{while(dirty){dirty=false;await db.doc('progress/main').set(JSON.parse(JSON.stringify(P)))}msg=''}catch(e){msg="Ta progression n'a pas pu être enregistrée. Vérifie ta connexion, elle repartira à la prochaine réponse.";draw()}saving=false}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.t){if(location.hash==='#'+b.dataset.t)scrollTo(0,0);location.hash=b.dataset.t;return}
+if(b.dataset.z)return open(b.dataset.z);
+if(b.id==='more'){const k=facts[fi].k;(P.sv??={})[k]=1;(P.days??={})[iso()]=1;const u=facts.findIndex((f,i)=>i>fi&&!P.sv[f.k]),v=facts.findIndex(f=>!P.sv[f.k]);fi=u>=0?u:v>=0?v:(fi+1)%facts.length;draw();scrollTo(0,0);save();return}
+if(!Q)return;
+if(b.id==='x'||b.id==='fin'){Q=null;if(b.id==='fin'){location.hash='jour'}draw();scrollTo(0,0);return}
+if(b.id==='next'){Q.i++;Q.sel=null;draw();scrollTo(0,0);return}
+if(b.dataset.i){const i=+b.dataset.i,c=Q.L[Q.i].q.s;if(c){const l=Q.sel||[];Q.sel=l.includes(i)?l.filter(v=>v!==i):[...l,i]}else Q.sel=i;draw();document.querySelector(`.opts [data-i="${i}"]`)?.focus({preventScroll:true});return}
+if(b.id==='check'&&Q.sel!==null){const x=Q.L[Q.i],{k,q}=x,i=Q.sel;Q.got[k]=i;const ok=right(x);(P.days??={})[iso()]=1;
+if(P.ans[k]===undefined&&/^\d/.test(k)&&!bank[k])P.ans[k]=i;(P.st??={})[k]={ok:ok?1:0,d:Date.now()};
+draw();scrollTo(0,0);$('next').focus({preventScroll:true});save()}});
+$('ed').addEventListener('change',e=>{ed=eds.find(x=>x.date===e.target.value);draw()});
+addEventListener('hashchange',()=>{Q=null;draw();scrollTo(0,0)});
+async function start(){draw();const tm=setTimeout(()=>{if(!ed){msg="Le contenu met du temps à arriver. Vérifie ta connexion et rouvre l'appli.";draw()}},12000);
+try{db=await window.claude?.use('db');if(!db)throw 0;
+db.collection('editions').orderBy('date','desc').limit(60).onSnapshot(s=>{clearTimeout(tm);const cur=ed?.date,top=eds[0]?.date;eds=s.docs.map(d=>d.data()).filter(e=>e?.date);ed=(cur&&cur!==top&&eds.find(e=>e.date===cur))||eds[0];msg=ed?'':"Aucune édition pour l'instant. La prochaine arrive demain matin vers 8h.";draw()},()=>{clearTimeout(tm);if(!ed){msg="Impossible de charger l'édition. Rouvre l'appli.";draw()}});
+db.collection('bank').limit(400).onSnapshot(s=>{const b={};for(const d of s.docs)(d.data().qs||[]).forEach((q,i)=>{if(q?.o?.length)b[d.id+':'+i]=q});bank=b;if(!Q)draw()},()=>{});
+db.collection('chains').limit(400).onSnapshot(s=>{const c={};for(const d of s.docs)(d.data().items||[]).forEach((q,i)=>{if(q?.s?.length>2)c['c:'+d.id+':'+i]=q});chains=c;if(!Q)draw()},()=>{});
+db.collection('descentes').limit(400).onSnapshot(s=>{const m={},l=[];for(const d of s.docs)(d.data().items||[]).forEach((x,i)=>{if(!x?.qs?.length)return;const ks=x.qs.map((q,j)=>{const k='d:'+d.id+':'+i+':'+j;m[k]={...q,t:x.t};return k});l.push({t:x.t,title:x.title,ks})});dq=m;descs=l;if(!Q)draw()},()=>{});
+db.collection('sais').limit(400).onSnapshot(s=>{facts=s.docs.map(d=>[d.id,d.data().items||[]]).sort((a,b)=>/^\d/.test(a[0])-/^\d/.test(b[0])?(/^\d/.test(a[0])?-1:1):b[0].localeCompare(a[0])).flatMap(([i,L])=>L.map((f,n)=>({...f,k:i+':'+n})));fi=null;if(!Q&&tab()==='sais')draw()},()=>{});
+db.doc('progress/main').onSnapshot(s=>{if(s.metadata?.fromCache&&!s.exists)return;if(ready&&(saving||dirty))return;if(s.exists){const d=JSON.parse(JSON.stringify(s.data()));P=ready?d:{...d,ans:{...d.ans,...P.ans},sv:{...d.sv,...P.sv},st:{...d.st,...P.st},days:{...d.days,...P.days}}}P.ans??={};delete P.cards;const was=ready;ready=true;draw();if(!was&&dirty)save()},()=>{})}
+catch(e){clearTimeout(tm);msg="Impossible de charger l'appli. Vérifie ta connexion et rouvre-la.";draw()}}
+start();
+}
+</script></body></html>

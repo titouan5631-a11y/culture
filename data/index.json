@@ -1,0 +1,31 @@
+{
+ "bank": [
+  "base-argent",
+  "base-arts",
+  "base-droit",
+  "base-eco",
+  "base-energie",
+  "base-geo",
+  "base-geocachee",
+  "base-guerre",
+  "base-histoire",
+  "base-medias",
+  "base-pouvoir",
+  "base-psycho",
+  "base-religions",
+  "base-sciences",
+  "base-societe"
+ ],
+ "chains": [
+  "base"
+ ],
+ "descentes": [
+  "base"
+ ],
+ "sais": [
+  "base"
+ ],
+ "editions": [
+  "2026-12-22"
+ ]
+}
