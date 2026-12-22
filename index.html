@@ -75,7 +75,7 @@ nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(
 details{border-top:1px solid var(--line)}summary{list-style:none;cursor:pointer;padding:15px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;font-size:17px;line-height:1.35}summary::-webkit-details-marker{display:none}summary b{font-weight:600;grid-column:1}summary span{color:var(--mut);font-size:16px;grid-column:1}summary svg{grid-area:1/2/3/3;color:var(--mut);transition:transform .2s}details[open] summary svg{transform:rotate(180deg)}details>p{padding-bottom:18px}
 .note{padding:12px 16px;border-radius:16px;background:var(--soft);margin-bottom:16px;font-size:16px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.two2{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}.niv{display:flex;align-items:center;gap:8px;flex:none;color:var(--ink);font-weight:600}.bars{display:flex;align-items:flex-end;gap:3px;height:16px}.bars i{width:5px;border-radius:2px;background:var(--line);height:6px}.bars i:nth-child(2){height:9px}.bars i:nth-child(3){height:12px}.bars i:nth-child(4){height:15px}.bars .on{background:var(--ink)}
+.two2{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}.niv{flex:none;border-radius:99px;padding:3px 11px;font-size:14px;line-height:1.45;font-weight:600}.n1{background:#15803d;color:#fff}.n2{background:#ffd23f;color:#10121c}.n3{background:#fb8c1e;color:#10121c}.n4{background:#cf2a2a;color:#fff}
 </style></head><body>
 <main><div id="view"></div></main>
 <nav aria-label="Parties"><div id="tabs"></div></nav>
@@ -117,7 +117,7 @@ const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i]
 const seen=x=>P.st?.[x.k];
 function pick(L,n){L=shuf(L);const neu=L.filter(x=>!seen(x)),old=L.filter(seen).sort((a,b)=>(seen(a).d||0)-(seen(b).d||0));let src=neu.length?neu:old;const want={1:Math.round(n*.25),2:Math.round(n*.35),3:Math.round(n*.25),4:Math.round(n*.15)},out=[];for(const d of[1,2,3,4])out.push(...src.filter(x=>(x.q.d||2)===d).slice(0,want[d]));for(const x of src){if(out.length>=n)break;if(!out.includes(x))out.push(x)}
 const back=old.find(x=>Date.now()-(seen(x).d||0)>2592e5);if(neu.length&&back&&Math.random()<.5){if(out.length>=n)out.pop();out.push(back)}
-return out.sort((a,b)=>(a.q.d||2)-(b.q.d||2)).slice(0,n)}
+return shuf(out.slice(0,n))}
 /* 20 questions : 2 ou 3 chaînes de causes réparties, une descente de 5 questions à la fin */
 const nextOf=L=>{L=shuf(L);const n=L.filter(x=>!seen(x)),o=L.filter(x=>seen(x)&&Date.now()-(seen(x).d||0)>2592e5).sort((a,b)=>seen(a).d-seen(b).d);return[...n,...o]};
 function mixed(t){const okT=x=>t==='tout'||x.t===t,c=nextOf(Object.keys(chains).filter(k=>okT(chains[k])).map(k=>({k,q:chains[k]}))).slice(0,Math.random()<.5?2:3),d=nextOf(descs.filter(okT).map(x=>({k:x.ks[0],x})))[0];
@@ -150,7 +150,7 @@ if(!L.length)return;const i=Math.max(0,L.findIndex(x=>!(x.k in got)));Q={L,i,sel
 const nameOf=q=>Q.s==='t:tout'?TH.find(x=>x[0]===q.t)?.[1]||Q.n:Q.n;
 const seg=(n)=>`<div class="seg20" role="img" aria-label="Question ${Q.i+1} sur ${n}">${Q.L.map((x,i)=>`<i class="${has(x.k)&&(i<Q.i||!Q.flash)?right(x)?'g':'b':i===Q.i?'c':''}"></i>`).join('')}</div>`;
 const KO='<path d="M6 6l12 12M18 6L6 18"/>',OKP='<path d="M5 12.500l4.500 4.500L19 7.500"/>';
-const NV=['','Facile','Moyen','Difficile','Expert'],niv=x=>{const d=x.q.d||[1,2,3,3,4][+x.lab?.match(/^Descente, (\d)/)?.[1]-1];return!d?'':`<span class="niv"><span class="bars" aria-hidden="true">${[1,2,3,4].map(i=>`<i class="${i<=d?'on':''}"></i>`).join('')}</span>${NV[d]}</span>`};
+const niv=x=>{const d=x.q.d||[1,2,3,3,4][+x.lab?.match(/^Descente, (\d)/)?.[1]-1];return d?`<span class="niv n${d}">Niveau ${d}</span>`:''};
 function qview(){const n=Q.L.length;if(Q.i>=n){const g=Q.L.filter(right).length;return`<div class="quiz"><div class="fin">${sky(g/n,'',250)}</div><p class="mut">${E(Q.n)}</p><h1 class="big">${g} sur ${n}</h1><p style="margin-top:10px">Touche une question pour relire l'explication.</p><div class="two"><button class="cta" id="fin">Terminer</button><button class="cta alt" id="encore">Refaire un quiz</button></div>${Q.L.map(x=>`<details><summary><span>${E(x.q.q)}</span><b>${x.q.s?'La chaîne dans l\'ordre':E(x.q.o[x.q.a])}</b>${I('<path d="M6 9.500l6 6 6-6"/>',20)}</summary><p>${x.q.s?x.q.s.map((t,i)=>`${i+1}. ${E(t)}`).join('<br>')+'<br><br>':''}${E(x.q.e)}</p></details>`).join('')}</div>`}
 const x=Q.L[Q.i],{k,q}=x,d=has(k)&&!Q.flash,got=Q.got[k],ok=has(k)&&right(x);
 const head=`<div class="quiz"><div class="top">${X}${seg(n)}<em>${Q.i+1}</em></div><p class="lab two2"><span>${E(x.lab||nameOf(q))}</span>${niv(x)}</p><h1>${E(q.q)}</h1>`,ver=(t,a)=>`<div class="ver"><p>${I(OKP,20)}${t}</p><b>${E(a)}</b></div>`,go=`<button class="cta go" id="next">${Q.i+1===n?'Voir mon score':'Continuer'}</button></div>`;
