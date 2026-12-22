@@ -3,7 +3,10 @@ import json, pathlib, sys
 R = pathlib.Path(__file__).resolve().parent.parent / 'data'
 T = {'histoire','geo','societe','pouvoir','psycho','argent','eco','energie','geocachee','guerre','droit','medias','religions','sciences','arts'}
 err, idx, n = [], {}, 0
+def niv(q, w):
+    if q.get('d') not in (1, 2, 3, 4): err.append(f'{w} : niveau d absent ou hors de 1 à 4 : {q.get("q")}')
 def qcm(q, w):
+    niv(q, w)
     if len(set(q.get('o', []))) != 8 or q.get('a') not in range(8) or not q.get('q') or len(q.get('e', '')) < 80: err.append(f'{w} : question invalide : {q.get("q")}')
 for c in ('bank', 'chains', 'descentes', 'sais', 'editions'):
     idx[c] = sorted(f.stem for f in (R / c).glob('*.json'))
@@ -17,7 +20,7 @@ for c in ('bank', 'chains', 'descentes', 'sais', 'editions'):
                 if q.get('t') not in T: err.append(f'{w} : thème inconnu {q.get("t")}')
         elif c == 'chains':
             for q in d['items']:
-                n += 1
+                n += 1; niv(q, w)
                 if len(set(q.get('s', []))) != 5 or q.get('t') not in T or not q.get('e'): err.append(f'{w} : chaîne invalide : {q.get("q")}')
         elif c == 'descentes':
             for x in d['items']:
