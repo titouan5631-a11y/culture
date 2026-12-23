@@ -1,5 +1,6 @@
 {
  "bank": [
+  "2026-12-23",
   "base-argent",
   "base-arts",
   "base-droit",
@@ -17,16 +18,20 @@
   "base-societe"
  ],
  "chains": [
+  "2026-12-23",
   "base"
  ],
  "descentes": [
+  "2026-12-23",
   "base"
  ],
  "sais": [
+  "2026-12-23",
   "base"
  ],
  "editions": [
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "ia": [
   "base"
