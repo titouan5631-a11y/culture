@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "Une chaîne de contagion s'arrête quand elle tombe sur des gens immunisés. C'est vital pour ceux qu'on ne peut pas vacciner : nourrissons ou malades aux défenses affaiblies. Cela suppose que le vaccin réduise la transmission, ce qui varie d'une maladie à l'autre. Il y a aussi un piège : si chacun compte sur les autres, la protection s'effondre. C'est un bien commun, comme l'air propre, et chacun peut être tenté d'en profiter sans y participer.",
+     "o": [
+      "Le microbe trouve moins de personnes à infecter",
+      "Les anticorps se transmettent en serrant la main",
+      "Le vaccin détruit les microbes présents dans l'air",
+      "Les vaccinés tombent malades à la place des autres",
+      "Le microbe devient bénin pour tout le monde",
+      "Les hôpitaux ont plus de lits pour les autres",
+      "Le vaccin circule dans l'eau et dans l'alimentation",
+      "Les non-vaccinés développent les mêmes anticorps"
+     ],
+     "q": "Pourquoi un vaccin protège-t-il aussi, en partie, des gens qui ne sont pas vaccinés ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Dans une population sans défense, un cas de rougeole en provoque en général 12 à 18 : le virus reste en suspension dans l'air d'une pièce. Pour que l'épidémie recule, chaque malade doit contaminer moins d'une personne en moyenne. Plus un microbe est contagieux, plus il faut de gens immunisés pour y arriver. D'où un effet trompeur : passer de 95 à 85 % de vaccinés semble peu, mais cela suffit à faire revenir des épidémies, surtout dans des quartiers mal couverts.",
+     "o": [
+      "Un malade contamine beaucoup plus de personnes",
+      "Son vaccin est l'un des moins efficaces connus",
+      "Le virus change de forme à chaque saison",
+      "La maladie est transmise par des animaux sauvages",
+      "Elle touche uniquement les adultes déjà affaiblis",
+      "Le vaccin ne protège que pendant quelques mois",
+      "Le virus survit des années dans le sol",
+      "Le traitement par antibiotiques échoue souvent"
+     ],
+     "q": "Pourquoi faut-il vacciner environ 95 % des gens contre la rougeole, bien plus que pour d'autres maladies ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Sur 5 contacts, il faut qu'au moins 4 soient protégés pour qu'il n'en reste qu'un : 4 sur 5, soit 80 %. La formule générale est 1 moins 1 divisé par le nombre de contaminés. Avec 2, on trouve 50 %. En vrai, on vise plus haut, car aucun vaccin n'est parfait et les gens ne se croisent pas au hasard. C'est la beauté des seuils : juste au-dessus, tout s'éteint ; juste en dessous, tout repart. Rumeurs et modes suivent une logique proche.",
+     "o": [
+      "80 %",
+      "20 %",
+      "40 %",
+      "50 %",
+      "60 %",
+      "70 %",
+      "90 %",
+      "95 %"
+     ],
+     "q": "Un malade contamine en moyenne 5 personnes si personne n'est immunisé. À partir de quelle part d'immunisés l'épidémie commence-t-elle à reculer ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Des missionnaires reliés par radio signalent les malades, puis on protège un anneau de contacts autour d'eux. La vaccination de masse visait un pourcentage ; ici, on coupe les chaînes de transmission. Cela marche car la variole se voit sur la peau, n'infecte que l'humain et se transmet assez lentement. La maladie est déclarée éradiquée en 1980. Cette méthode a aussi servi contre Ebola. Une information précise peut donc remplacer une énorme quantité de moyens.",
+     "o": [
+      "Vacciner l'entourage de chaque cas repéré",
+      "Diviser chaque dose entre dix villageois",
+      "Vacciner seulement les enfants de moins de cinq ans",
+      "Fermer les marchés et les écoles du pays entier",
+      "Réserver les doses aux médecins et aux soldats",
+      "Vacciner d'abord les grandes villes côtières",
+      "Tirer au sort les villages à protéger",
+      "Exposer les adultes à une forme bénigne du virus"
+     ],
+     "q": "Fin 1966, au Nigeria, l'équipe de William Foege manque de vaccins contre la variole. Quelle stratégie change alors l'histoire de cette maladie ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Le vaccin oral contient un virus vivant affaibli. Là où peu d'enfants sont vaccinés, il peut circuler longtemps, muter et redevenir dangereux. Le type 2 sauvage ayant disparu, garder la souche faisait plus de mal que de bien. Mais le pari a mal tourné : l'immunité a baissé et des virus dérivés ont touché des dizaines de pays. En 2024, la version provisoire d'une évaluation commandée par le programme mondial parlait d'échec total. Sortir d'une solution demande parfois plus de préparation qu'y entrer.",
+     "o": [
+      "Cette souche vivante causait désormais les derniers cas de type 2",
+      "Cette souche coûtait plus cher que les deux autres réunies",
+      "Le virus de type 2 était devenu résistant à ce vaccin",
+      "Elle rendait inefficace le vaccin contre la rougeole donné au même âge",
+      "Les parents refusaient de donner trois souches le même jour",
+      "Le brevet de cette souche venait d'expirer dans tous les pays riches",
+      "Elle ne pouvait pas être conservée dans les pays chauds",
+      "Une version en comprimé, plus simple à donner, venait d'être approuvée"
+     ],
+     "q": "En 2016, tous les pays qui utilisent le vaccin oral contre la polio en retirent la souche de type 2. Pourquoi enlever une protection ?"
+    }
+   ],
+   "t": "sciences",
+   "title": "Vaincre une épidémie"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "Une révolution mobilise des foules et veut souvent changer la société. Un putsch vient de militaires ou de responsables qui utilisent les outils de l'État contre son chef. Il n'a donc pas besoin d'être populaire, seulement d'être rapide. La limite est parfois floue : en Égypte en 2013, l'armée renverse le président après d'immenses manifestations, et les deux camps se disputent encore le mot. Le choix du mot n'est pas neutre, car certains pays doivent couper leur aide après un « coup d'État ».",
+     "o": [
+      "Il est mené par un petit groupe déjà placé dans l'État",
+      "Il fait toujours beaucoup plus de victimes",
+      "Il est toujours organisé par un pays étranger",
+      "Il ne peut réussir que dans une monarchie",
+      "Il change toujours le système économique du pays",
+      "Il commence toujours par une grève générale des ouvriers",
+      "Il est toujours validé ensuite par un référendum",
+      "Il dure en général plusieurs années avant d'aboutir"
+     ],
+     "q": "Qu'est-ce qui distingue surtout un coup d'État d'une révolution ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "La plupart des militaires ne sont ni pour ni contre : ils attendent de voir qui va l'emporter, car se tromper de camp coûte cher. Annoncer calmement qu'on contrôle le pays pousse les hésitants à suivre, ce qui rend l'annonce vraie. Le politologue Naunihal Singh compare le putsch à un jeu de coordination plus qu'à une bataille. Avec les téléphones, ce monopole est cassé : en Turquie, en 2016, le président a pu appeler ses partisans en visio. Le pouvoir repose beaucoup sur ce que chacun croit que les autres croient.",
+     "o": [
+      "Pour faire croire que la partie est déjà gagnée",
+      "Pour empêcher les journalistes de quitter le pays",
+      "Pour négocier en direct avec le chef de l'État",
+      "Pour appeler la population à prendre les armes",
+      "Pour récupérer un matériel qui se revend très cher",
+      "Pour y cacher leurs troupes loin des casernes",
+      "Pour prévenir les ambassades de leur arrivée",
+      "Pour couper le téléphone de tous les ministères"
+     ],
+     "q": "Pourquoi les putschistes du XXe siècle foncent-ils si souvent vers la radio et la télévision ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Le lieutenant-colonel Tejero et le général Milans del Bosch affirmaient agir avec l'accord du roi. En apparaissant vers une heure du matin en chef des armées, Juan Carlos détruit cette croyance, et les régions militaires restent loyales. Le putsch s'effondre en moins d'un jour. L'Espagne n'était démocratique que depuis quelques années, et le roi y gagne une énorme légitimité. Son rôle exact a longtemps nourri des soupçons, mais la leçon demeure : une institution tient quand quelqu'un d'écouté dit non, vite et en public.",
+     "o": [
+      "Le roi condamne le putsch à la télévision, en uniforme",
+      "L'armée française masse des troupes aux Pyrénées",
+      "Les députés votent la loi réclamée par les putschistes",
+      "Les syndicats bloquent les routes vers Madrid",
+      "Le pape menace les officiers d'excommunication",
+      "L'OTAN annonce l'arrivée d'une force aérienne",
+      "Les putschistes manquent de carburant pour leurs chars",
+      "La foule reprend le Parlement pendant la nuit"
+     ],
+     "q": "En Espagne, le 23 février 1981, des gardes civils prennent les députés en otage et des chars sortent à Valence. Qu'est-ce qui fait basculer la nuit ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Un général brillant et populaire est utile à la guerre, mais dangereux pour le chef. Alors on nomme des proches, on crée des gardes rivales et on limite les exercices communs. La politologue Caitlin Talmadge le montre avec l'Irak de Saddam Hussein : son armée peine contre l'Iran, puis progresse quand il relâche ce contrôle, à la fin des années 1980. Le chef choisit donc entre deux dangers. Beaucoup d'entreprises connaissent la même chose : un patron qui craint ses adjoints s'entoure de gens faibles.",
+     "o": [
+      "Il promeut les fidèles et divise ses propres troupes",
+      "Il refuse d'acheter des armes modernes trop chères",
+      "Il recrute seulement des soldats étrangers payés cher",
+      "Il interdit aux officiers de porter l'uniforme en ville",
+      "Il confie la défense du pays à la police locale",
+      "Il garde ses soldats occupés à cultiver des terres",
+      "Il change de pays allié tous les deux ou trois ans",
+      "Il publie ses plans pour prouver qu'il n'a rien à cacher"
+     ],
+     "q": "Un dictateur qui craint un putsch se retrouve souvent avec une armée mauvaise face à un ennemi extérieur. Par quel mécanisme ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Pendant la guerre froide, un putschiste trouvait facilement un parrain à Washington ou à Moscou, et gardait la place. Ensuite, l'aide occidentale dépend davantage du retour aux urnes, surtout pour les pays qui en vivent. Leur étude, parue en 2014, s'arrête au milieu des années 2000. Cela ne rend pas les putschs bons : ils restent, selon eux, la première cause de chute des démocraties, et une élection peut être organisée par le vainqueur. Le contexte mondial change donc ce qu'un même acte produit.",
+     "o": [
+      "La plupart sont suivis d'élections disputées",
+      "La plupart installent une dictature plus durable",
+      "La plupart échouent en moins d'une semaine",
+      "La plupart sont menés par des civils sans l'armée",
+      "La plupart ramènent l'ancien dirigeant au pouvoir",
+      "La plupart mènent à la division du pays",
+      "La plupart déclenchent une intervention de l'ONU",
+      "La plupart sont précédés d'un référendum"
+     ],
+     "q": "Selon Marinov et Goemans, qu'est-ce qui change dans les suites des coups d'État réussis après 1991 ?"
+    }
+   ],
+   "t": "pouvoir",
+   "title": "Les coups d'État"
+  }
+ ]
+}

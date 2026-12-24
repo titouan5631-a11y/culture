@@ -1,0 +1,429 @@
+{
+ "qs": [
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Près d'un enfant sur deux mourait avant l'âge adulte. Une moyenne mélange donc des bébés et des gens de 60 ans, sans décrire presque personne. Celui qui passait ses 20 ans pouvait espérer vivre encore plusieurs décennies. L'eau propre, les vaccins et l'alimentation ont surtout sauvé des enfants, et c'est de là que vient le gros du progrès avant 1950. Réflexe à garder : devant une moyenne, demande toujours comment les cas sont répartis.",
+   "o": [
+    "Les morts d'enfants font chuter la moyenne",
+    "Les registres oublient les morts des campagnes",
+    "Les épidémies ne touchent que les villes",
+    "Les vieux mentent sur leur âge réel",
+    "Les guerres tuent surtout les jeunes hommes",
+    "Le chiffre ne concerne que les paysans pauvres",
+    "Les années étaient plus courtes à l'époque",
+    "Le calcul exclut la noblesse et le clergé"
+   ],
+   "q": "Au XVIIIe siècle, l'espérance de vie à la naissance tourne autour de 30 ans en France. Pourquoi croise-t-on quand même beaucoup de sexagénaires ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Dans un village, « Ali fils de Mehmet » suffit : tout le monde se connaît. Pour un fonctionnaire venu de loin, c'est illisible. Le politologue James Scott appelle cela rendre la société « lisible » : noms fixes, cadastre, recensement, adresses. Cela sert à taxer et à recruter, mais aussi à vacciner ou à verser des aides. En Turquie, la loi servait en plus à unifier la nation, en écartant les noms étrangers. Tout fichier donne à la fois un pouvoir d'aider et un pouvoir de contrôler.",
+   "o": [
+    "Pour identifier chacun et mieux lever impôt et armée",
+    "Pour empêcher les mariages entre familles rivales",
+    "Pour faire disparaître les titres de propriété orale",
+    "Pour distinguer les habitants des villes et des villages",
+    "Pour permettre aux femmes de transmettre leur propre nom",
+    "Pour obéir à une règle de la Société des Nations",
+    "Pour réserver les prénoms aux registres religieux",
+    "Pour faciliter le travail des facteurs et des journaux"
+   ],
+   "q": "Pourquoi des États modernes ont-ils imposé un nom de famille fixe à toute la population, comme la Turquie en 1934 ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "C'est l'effet de l'option par défaut, étudié par Johnson et Goldstein en 2003 : la plupart des gens gardent le choix déjà coché. Changer demande un effort, et le défaut ressemble à un conseil. Attention, l'écart de greffes réelles est bien plus faible, car il faut aussi des équipes et l'accord des proches. Le même ressort sert à l'épargne retraite, aux cookies ou aux abonnements. Celui qui choisit la case déjà cochée décide donc souvent pour des millions de gens.",
+   "o": [
+    "En Autriche, il fallait s'inscrire pour refuser",
+    "En Autriche, les donneurs recevaient une prime",
+    "En Allemagne, la religion interdisait ce don",
+    "En Allemagne, les hôpitaux manquaient de chirurgiens",
+    "En Autriche, l'école enseignait le don d'organes",
+    "En Allemagne, un scandale avait fait fuir les donneurs",
+    "En Autriche, la famille décidait toujours à la place du mort",
+    "En Allemagne, le don était limité aux moins de 40 ans"
+   ],
+   "q": "Au début des années 2000, presque tous les Autrichiens étaient comptés comme donneurs d'organes, contre environ 12 % des Allemands. Quelle est la cause principale ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "McGuire copie l'idée du vaccin dans les années 1960 : une petite dose d'attaque pousse l'esprit à fabriquer ses défenses. Une croyance jamais contestée est fragile, car on n'a jamais appris à la défendre. Des chercheurs s'en servent contre la désinformation, avec des jeux où l'on apprend les ficelles des manipulateurs. Limite : l'effet s'use avec le temps et demande des rappels. Prévenir marche souvent mieux que corriger, car une idée installée laisse des traces.",
+   "o": [
+    "L'exposer avant à une version faible, puis la démonter",
+    "Lui répéter chaque jour le bon message sans rien ajouter",
+    "Lui cacher l'existence de l'argument trompeur",
+    "Attendre qu'il y croie, puis le corriger fermement",
+    "Lui faire signer un engagement devant ses amis",
+    "Le récompenser à chaque fois qu'il doute d'une info",
+    "Lui donner toutes les statistiques sur le sujet",
+    "Lui faire défendre lui-même l'argument trompeur"
+   ],
+   "q": "Selon la théorie de l'« inoculation » de William McGuire, comment rendre quelqu'un plus résistant à une manipulation ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Enfant, le roi a vécu la Fronde, une révolte où de grands nobles ont pris les armes. À la cour, ils se disputent pensions, postes et honneurs au lieu de lever des troupes chez eux. Pendant ce temps, des intendants nommés par le roi administrent les provinces. Des historiens nuancent : la plupart des nobles ne vivaient pas à Versailles, et beaucoup y gagnaient aussi. Occuper ses rivaux à se concurrencer coûte souvent moins cher que les combattre.",
+   "o": [
+    "Il la surveille et la rend dépendante de ses faveurs",
+    "Il lui fait payer les travaux du château",
+    "Il l'oblige à voter les nouveaux impôts",
+    "Il partage avec elle la direction des armées",
+    "Il la remplace en province par des évêques",
+    "Il la prépare à élire son successeur",
+    "Il lui apprend à gérer ses domaines agricoles",
+    "Il l'éloigne des ambassadeurs étrangers"
+   ],
+   "q": "Quel avantage politique Louis XIV tire-t-il de la présence de la grande noblesse à Versailles ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Face à ce qui va mal, on peut partir (« exit ») ou protester (« voice »). Si les plus en colère s'en vont, la contestation perd ses meneurs : c'est ainsi qu'on a souvent analysé les vagues d'émigration cubaines. Mais Hirschman a lui-même étudié un cas inverse : en Allemagne de l'Est, en 1989, les départs massifs ont encouragé les manifestations. L'idée marche ailleurs : quand les familles exigeantes quittent une école, il reste moins de monde pour demander qu'elle s'améliore.",
+   "o": [
+    "Ceux qui partent ne protestent plus sur place",
+    "Ceux qui partent deviennent des espions fiables",
+    "Leur départ fait monter les salaires des fidèles",
+    "Leur départ rassure les investisseurs étrangers",
+    "Les pays d'accueil paient une taxe au régime",
+    "Les exilés finissent toujours par revenir convaincus",
+    "L'opinion internationale oublie vite les exilés",
+    "Les places libérées vont à une nouvelle élite"
+   ],
+   "q": "Selon Albert Hirschman, pourquoi un régime autoritaire peut-il avoir intérêt à laisser partir ses mécontents ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Si les prix et les salaires baissent, ta mensualité de crédit, elle, ne bouge pas : ta dette grossit en valeur réelle. On vend alors pour rembourser, ce qui fait encore baisser les prix. L'économiste Irving Fisher a décrit cette spirale en 1933, pendant la Grande Dépression. Attention, un ordinateur moins cher grâce au progrès n'a rien d'inquiétant. Le danger vient d'une baisse générale causée par un manque de demande. Voilà pourquoi les banques centrales visent un peu d'inflation plutôt que zéro.",
+   "o": [
+    "Les dettes pèsent plus lourd et on reporte ses achats",
+    "Les billets en circulation perdent leur valeur légale",
+    "Les importations deviennent interdites par les traités",
+    "Les banques doivent rembourser les épargnants en or",
+    "Les magasins sont obligés de vendre à perte par la loi",
+    "Les impôts doublent automatiquement à chaque baisse",
+    "Les salaires montent trop vite pour les entreprises",
+    "Les touristes étrangers achètent toute la production"
+   ],
+   "q": "Pourquoi une baisse générale et durable des prix peut-elle être une mauvaise nouvelle ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Les obligations relevaient du droit de New York. Le juge Griesa s'appuie sur une clause d'égalité entre créanciers : impossible de payer ceux qui ont accepté la perte sans payer aussi les fonds. En 2014, l'Argentine se retrouve en défaut alors qu'elle a l'argent. Elle signe un accord en 2016. Pour les uns, un contrat est un contrat ; pour les autres, cela rend tout sauvetage plus difficile. Depuis, les nouveaux emprunts contiennent des clauses où une majorité s'impose à tous.",
+   "o": [
+    "Un juge new-yorkais bloque le paiement des autres",
+    "Le FMI saisit les réserves de la banque centrale",
+    "La Cour de La Haye ordonne un nouveau vote",
+    "L'OMC autorise des taxes sur la viande argentine",
+    "Un tribunal suisse gèle les comptes des ministres",
+    "Washington menace de fermer son ambassade",
+    "Les agences de notation interdisent tout nouvel emprunt",
+    "La Banque mondiale reprend la dette à leur place"
+   ],
+   "q": "Après le défaut de l'Argentine en 2001, des fonds refusent l'accord accepté par la plupart des créanciers. Comment finissent-ils par la faire céder ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Le dimanche, la demande est faible, mais le vent et le soleil ne s'arrêtent pas. Couper puis rallumer une grosse centrale coûte cher et prend du temps, donc son exploitant accepte de perdre un peu pendant quelques heures. Certains producteurs aidés continuent aussi, car ils touchent une subvention. Ta facture ne devient pas négative : elle comprend le réseau, les taxes et un prix souvent fixé à l'avance. Un prix négatif est un signal : il manque du stockage et des consommateurs flexibles.",
+   "o": [
+    "Des centrales préfèrent payer plutôt que s'arrêter",
+    "L'État rembourse les ménages les plus économes",
+    "Les barrages rendent l'eau qu'ils ont empruntée",
+    "Les réseaux voisins sont obligés de tout racheter",
+    "Les compteurs tournent à l'envers dans les usines",
+    "Les fournisseurs soldent leurs invendus de l'année",
+    "Les batteries revendent toutes en même temps",
+    "Les taxes sont suspendues les jours fériés"
+   ],
+   "q": "Comment le prix de gros de l'électricité peut-il devenir négatif certains dimanches ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Le pétrole n'est pas un produit unique : il existe des bruts légers, lourds, plus ou moins soufrés. Le schiste américain donne surtout du léger. Or beaucoup de raffineries ont investi des milliards pour traiter du lourd, venu du Canada ou d'Amérique latine. Il est donc plus rentable d'échanger que de tout reconstruire. Conséquence : même un pays qui produit autant qu'il consomme reste lié au marché mondial. Une usine construite hier décide longtemps des fournisseurs de demain.",
+   "o": [
+    "Leurs raffineries sont faites pour un brut plus lourd",
+    "Leurs réserves stratégiques doivent venir de l'étranger",
+    "Leurs lois interdisent de brûler le pétrole de schiste",
+    "Leurs puits ferment pendant les mois d'hiver",
+    "Leurs pétroliers doivent revenir chargés pour être rentables",
+    "Leurs contrats avec l'OPEP imposent des quotas d'achat",
+    "Leur pétrole est réservé à l'armée et à la chimie",
+    "Leur production part surtout payer la dette fédérale"
+   ],
+   "q": "Les États-Unis extraient énormément de pétrole. Pourquoi continuent-ils à importer du brut tout en exportant le leur ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "La mousson souffle dans un sens une partie de l'année, puis dans l'autre. On part avec un vent et on ne rentre qu'avec le suivant. Pendant cette attente, des marchands arabes, persans ou indiens s'installent, se marient et construisent des mosquées ou des temples. La culture swahilie, sur la côte est de l'Afrique, est née en partie de ces rencontres : langue bantoue, mots arabes, islam. Un simple rythme climatique a donc créé des sociétés mélangées, sans conquête.",
+   "o": [
+    "Ils attendaient que le vent de mousson s'inverse",
+    "Ils devaient payer une taxe par jour de présence",
+    "Ils réparaient des coques détruites par le sel",
+    "Ils apprenaient la langue avant de pouvoir vendre",
+    "Ils fuyaient les pirates actifs en pleine lune",
+    "Ils restaient en quarantaine contre la peste",
+    "Ils attendaient les ordres écrits de leur souverain",
+    "Ils cultivaient eux-mêmes les épices sur place"
+   ],
+   "q": "Pourquoi les marchands de l'océan Indien médiéval passaient-ils souvent plusieurs mois dans un port étranger ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Cette mouche transmet un parasite souvent mortel pour les bœufs et les chevaux. Sans eux, pas de charrue, pas de fumier, pas de transport lourd, donc peu de surplus à stocker et à taxer. L'étude de 2015 compare les zones plus ou moins favorables à l'insecte : là où il prospère, la population était moins dense et les États moins centralisés. Ce n'est pas un destin : de grands États ont existé en Afrique, et l'esclavage ou la colonisation comptent aussi. Un État a d'abord besoin d'un surplus à prélever.",
+   "o": [
+    "La mouche tsé-tsé, qui tue le bétail",
+    "Le criquet pèlerin, qui détruit les récoltes",
+    "Le manque de fer dans les sols tropicaux",
+    "Le Sahara, qui bloque l'arrivée du cheval",
+    "Le paludisme, qui vide les grandes villes",
+    "Les crues soudaines des grands fleuves",
+    "L'absence de sel loin des côtes",
+    "Les volcans actifs de la vallée du Rift"
+   ],
+   "q": "Selon l'économiste Marcella Alsan, quel obstacle naturel a freiné l'apparition d'États centralisés dans une partie de l'Afrique avant la colonisation ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Le chemin le plus court est aussi le plus prévisible : l'ennemi y avait mis ses meilleures défenses. Les Alliés ont renforcé cette erreur avec l'opération Fortitude, faite de fausses armées, de chars gonflables et d'agents doubles. Même après le 6 juin, l'état-major allemand a gardé des troupes au nord, persuadé que le vrai assaut allait venir. La surprise ne consiste donc pas seulement à cacher son plan. Elle consiste à nourrir ce que l'adversaire croit déjà.",
+   "o": [
+    "Les Allemands attendaient l'attaque au Pas-de-Calais",
+    "Les plages du Pas-de-Calais étaient trop courtes",
+    "La Normandie avait déjà été libérée par la Résistance",
+    "Les Normands parlaient mieux l'anglais que les autres",
+    "Le Pas-de-Calais appartenait à la Belgique neutre",
+    "La Manche y était trop profonde pour les navires",
+    "L'armée allemande avait quitté la Normandie en 1943",
+    "La Normandie était plus proche de Berlin"
+   ],
+   "q": "Pourquoi les Alliés débarquent-ils en 1944 en Normandie plutôt que dans le Pas-de-Calais, pourtant plus proche de l'Angleterre ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Deux fois plus de soldats tirent deux fois plus, et chacun reçoit deux fois moins de tirs : les deux effets se multiplient. Lanchester, un ingénieur anglais, publie ce calcul pendant la Première Guerre mondiale. Conséquence : une armée deux fois moins nombreuse devrait être quatre fois plus efficace pour compenser. D'où l'intérêt de concentrer ses forces et de battre l'ennemi morceau par morceau. C'est un modèle simplifié : le terrain, le moral et la surprise le démentent souvent. On utilise la même logique en marketing et en écologie.",
+   "o": [
+    "Elle est multipliée par quatre",
+    "Elle est multipliée par deux",
+    "Elle est multipliée par trois",
+    "Elle est multipliée par huit",
+    "Elle est multipliée par dix",
+    "Elle augmente de moitié",
+    "Elle reste la même",
+    "Elle diminue légèrement"
+   ],
+   "q": "Selon la « loi du carré » de Frederick Lanchester, si une armée équipée d'armes à distance double ses effectifs, que devient sa force de combat ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "C'est l'inamovibilité, inscrite dans la Constitution. Si un ministre pouvait éloigner un juge gênant avec un beau poste à l'autre bout du pays, la pression serait discrète mais bien réelle. La règle protège donc surtout les gens jugés, pas le confort du magistrat. Les procureurs, eux, n'ont pas cette garantie et dépendent du ministre de la Justice, ce qui nourrit un vieux débat français. Pour savoir si une institution est libre, regarde qui peut nommer, déplacer ou renvoyer ses membres.",
+   "o": [
+    "Pour que le pouvoir ne puisse pas se débarrasser de lui",
+    "Pour qu'il connaisse personnellement les habitants",
+    "Pour éviter des frais de déménagement à l'État",
+    "Pour que les avocats puissent choisir leur juge",
+    "Pour qu'il termine toutes ses affaires avant la retraite",
+    "Pour empêcher les juges de faire de la politique",
+    "Pour garantir le même salaire dans tout le pays",
+    "Pour laisser les maires donner leur avis avant"
+   ],
+   "q": "En France, pourquoi un juge du siège ne peut-il pas être muté sans son accord, même pour une promotion ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "On l'appelle terra nullius, « terre de personne ». Les Britanniques n'avaient signé aucun traité global avec les Aborigènes : leur présence était traitée comme si elle ne créait aucun droit. Eddie Mabo, des îles Murray, conteste cela pendant dix ans et meurt quelques mois avant la victoire. Dès 1993, une loi organise des demandes de reconnaissance de terres. Mais il faut prouver un lien continu, ce qui est dur pour ceux qu'on a chassés. Une fiction juridique peut donc justifier une conquête entière, sans une seule bataille officielle.",
+   "o": [
+    "La terre n'appartenait à personne avant les colons",
+    "La Couronne britannique peut dissoudre le Parlement",
+    "Les îles éloignées relèvent du droit de la mer",
+    "Un traité signé sous la contrainte reste valable",
+    "Les tribus peuvent rendre leur propre justice pénale",
+    "Les ressources du sous-sol sont un bien mondial",
+    "Les États fédérés peuvent quitter la fédération",
+    "La citoyenneté dépend du lieu de naissance"
+   ],
+   "q": "Quel principe la Haute Cour d'Australie rejette-t-elle en 1992 dans l'arrêt Mabo ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un livre a des chapitres, un journal a une dernière page : ces fins te rendent la décision. Sans elles, continuer ne demande rien, alors qu'arrêter demande un effort. Aza Raskin, l'un des concepteurs de ce système en 2006, a dit publiquement le regretter. Le modèle s'explique : plus tu restes, plus on te montre de publicités. L'astuce marche aussi dans l'autre sens : remets une limite visible, comme une alarme ou un nombre de pages, et tu récupères le choix.",
+   "o": [
+    "Il supprime le moment où l'on se demanderait si l'on arrête",
+    "Il réduit la quantité de publicités vues à chaque visite",
+    "Il classe les messages du plus ancien au plus récent pour tous",
+    "Il empêche les faux comptes de publier trop souvent",
+    "Il économise beaucoup la batterie et les données du téléphone",
+    "Il montre à chacun exactement les mêmes contenus au même moment",
+    "Il oblige les créateurs à publier des vidéos beaucoup plus longues",
+    "Il permet aux utilisateurs de retrouver facilement un ancien message"
+   ],
+   "q": "Quel est l'effet principal du défilement infini sur les réseaux sociaux ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Un journal coûtait environ 80 francs par an, bien trop pour un ouvrier. À 40 francs, il attire plus d'abonnés, donc plus d'annonceurs, qui paient la différence. Il ajoute des romans-feuilletons pour que les gens reviennent chaque jour. Mais le journal a désormais deux clients : le lecteur et l'annonceur. Pour plaire à beaucoup de monde, il devient aussi moins militant. Radio, télé et réseaux sociaux ont repris ce modèle : quand le prix baisse, cherche qui paie le reste.",
+   "o": [
+    "Il fait payer une partie du coût par la publicité",
+    "Il reçoit une aide secrète du roi Louis-Philippe",
+    "Il imprime ses pages en Belgique sans payer de taxe",
+    "Il recopie les articles des journaux anglais",
+    "Il remplace les journalistes par des étudiants bénévoles",
+    "Il réduit le journal à une seule page par semaine",
+    "Il fait distribuer les numéros par la poste militaire",
+    "Il vend le papier usagé à des fabricants de cartons"
+   ],
+   "q": "En 1836, comment Émile de Girardin peut-il vendre son journal La Presse deux fois moins cher que ses concurrents ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Douze mois lunaires font environ 354 jours, soit 11 de moins que l'année solaire. Le ramadan recule donc et fait le tour des saisons en 33 ans environ. Le judaïsme utilise aussi la Lune, mais ajoute parfois un mois pour garder ses fêtes à la bonne saison. L'islam ne le fait pas. Résultat : le jeûne tombe tantôt en hiver, tantôt en été, et personne n'est favorisé à vie par son climat. Un calendrier n'est jamais neutre : il dit ce qu'une société veut suivre.",
+   "o": [
+    "Le calendrier musulman suit la Lune, son année est plus courte",
+    "La date est votée chaque année par les pays musulmans",
+    "Il commence toujours le jour le plus chaud de l'année",
+    "Il suit la date de Pâques, qui change elle aussi",
+    "Le calendrier musulman compte treize mois une année sur deux",
+    "Il dépend du jour de la première pluie à La Mecque",
+    "Chaque croyant choisit librement le mois qui lui convient",
+    "Il se décale pour éviter les grandes fêtes des autres religions"
+   ],
+   "q": "Pourquoi le ramadan ne tombe-t-il pas à la même période chaque année dans notre calendrier ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "L'idée religieuse : l'argent ne doit pas rapporter tout seul, le gain doit venir d'un commerce ou d'un risque réel. La banque fait donc une vente, avec une marge connue dès le départ. Critique fréquente, y compris chez des savants musulmans : cela ressemble beaucoup à un intérêt déguisé. Le christianisme médiéval condamnait aussi l'usure, et les marchands inventaient déjà des contrats pour contourner la règle. Quand une norme gêne un besoin économique fort, on change souvent la forme avant de changer la règle.",
+   "o": [
+    "Elle l'achète, puis la revend plus cher en plusieurs fois",
+    "Elle prête sans intérêt et vit seulement des dons",
+    "Elle demande à un autre établissement de percevoir l'intérêt",
+    "Elle attend que la maison prenne de la valeur pour se payer",
+    "Elle prête en or, dont le cours évolue avec le temps",
+    "Elle devient propriétaire à vie et loue à la famille",
+    "Elle fait garantir le crédit par la mosquée du quartier",
+    "Elle fixe un taux qui baisse si le client est croyant"
+   ],
+   "q": "L'islam interdit le prêt à intérêt. Avec un contrat de mourabaha, comment une banque islamique finance-t-elle l'achat d'une maison ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "L'argent traverse le pays sans y rester : il rembourse des banquiers de Gênes ou d'Augsbourg et paie des soldats en Flandre. En Espagne, les prix montent, donc les produits étrangers deviennent plus attirants que ceux des ateliers locaux. Malgré ses mines, Philippe II suspend plusieurs fois le paiement de ses dettes. Les historiens débattent du poids exact de chaque cause. La leçon ressemble à celle du pétrole : recevoir de l'argent et savoir produire sont deux choses différentes.",
+   "o": [
+    "Il paie guerres et importations, et fait monter les prix",
+    "Il est presque entièrement volé par les pirates anglais",
+    "Il est gardé en Amérique pour bâtir des villes nouvelles",
+    "Il est distribué aux paysans, qui le cachent sous terre",
+    "Il est de trop mauvaise qualité pour frapper des pièces",
+    "Il est versé au pape selon le traité de Tordesillas",
+    "Il est interdit de circulation par les Cortes de Castille",
+    "Il est échangé en secret contre des terres portugaises"
+   ],
+   "q": "Aux XVIe et XVIIe siècles, pourquoi l'argent des mines américaines n'enrichit-il pas durablement l'Espagne ?",
+   "t": "histoire"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Presque chaque pays aurait pu réclamer un bout de son voisin. L'Organisation de l'unité africaine choisit donc le moindre mal, au Caire. Le Maroc et la Somalie, qui avaient des revendications, contestent ce choix. Le résultat est mitigé : assez peu de guerres entre États pour conquérir un territoire, mais de nombreux conflits internes, là où des peuples ont été réunis ou coupés. L'Amérique latine avait fait un choix proche au XIXe siècle. Une règle imparfaite mais claire évite parfois pire que l'injustice qu'elle fige.",
+   "o": [
+    "Les rouvrir risquait de déclencher des conflits partout",
+    "Elles suivaient presque toujours les limites des langues",
+    "L'ONU menaçait d'exclure les pays qui les changeraient",
+    "Les anciennes puissances payaient pour leur maintien",
+    "Les cartes précises avaient été perdues par les colons",
+    "Les populations les avaient approuvées par référendum",
+    "Les États-Unis et l'URSS les avaient garanties par traité",
+    "Les grandes entreprises minières refusaient tout autre tracé"
+   ],
+   "q": "En 1964, les États africains s'engagent à respecter les frontières héritées de la colonisation. Pourquoi garder des tracés si critiqués ?",
+   "t": "geo"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Une usine produit toujours plus par heure, donc elle peut augmenter ses salaires. Si le coiffeur ne suit pas, plus personne ne voudra faire ce métier. Son coût monte alors sans que sa productivité bouge. Baumol prenait l'exemple d'un quatuor à cordes : il faut toujours quatre musiciens et le même temps qu'à l'époque de Beethoven. Cette « maladie des coûts » aide à comprendre pourquoi l'école, l'hôpital ou le théâtre pèsent de plus en plus lourd, même bien gérés.",
+   "o": [
+    "Son salaire doit suivre celui des secteurs plus productifs",
+    "Ses ciseaux et ses produits coûtent de plus en plus cher",
+    "Ses clients exigent des coupes bien plus compliquées",
+    "Les coiffeurs sont devenus trop nombreux dans les villes",
+    "Les grandes chaînes se sont entendues sur les prix",
+    "Les impôts visent surtout les métiers de service",
+    "Les clients viennent moins souvent qu'autrefois",
+    "Les diplômes obligatoires ont fait fuir les apprentis"
+   ],
+   "q": "Un coiffeur coupe à peu près autant de têtes par jour qu'il y a cent ans. Selon William Baumol, pourquoi son tarif a-t-il pourtant augmenté plus vite que la plupart des prix ?",
+   "t": "eco"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un médecin convaincu rassure davantage, note les progrès avec plus d'optimisme et peut trahir l'information par son attitude, sans tricher. Le patient, de son côté, peut aller mieux simplement parce qu'il croit être soigné. Cacher l'information aux deux permet d'isoler l'effet du produit. On tire aussi les groupes au sort, pour qu'ils se ressemblent. L'idée dépasse la médecine : des profs corrigent des copies anonymes pour la même raison. Une bonne méthode ne suppose pas les gens malhonnêtes, elle les protège de leurs attentes.",
+   "o": [
+    "Ses attentes pourraient fausser ses soins et ses mesures",
+    "Il pourrait revendre le médicament à d'autres patients",
+    "La loi lui interdit de connaître le nom de ses malades",
+    "Il doit ignorer le nom du laboratoire qui le paie",
+    "Le secret permet de réduire le nombre de patients",
+    "Le médicament agit mieux quand personne n'en parle",
+    "Il risquerait de se tromper dans les doses prescrites",
+    "Le brevet doit rester confidentiel pendant l'étude"
+   ],
+   "q": "Dans un essai « en double aveugle », pourquoi cache-t-on aussi au médecin qui reçoit le vrai médicament ?",
+   "t": "sciences"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "L'habitude nous fait reconnaître les choses sans les regarder. L'art ralentit la perception pour nous les rendre. Chklovski cite Tolstoï, qui raconte une histoire du point de vue d'un cheval : la propriété privée paraît soudain bizarre. Le dramaturge Bertolt Brecht développera une idée voisine, la distanciation, pour pousser le public à réfléchir ; les chercheurs débattent du lien entre les deux. Montesquieu faisait déjà cela avec ses Persans visitant Paris. L'outil sert partout : décris une règle normale comme si tu venais d'ailleurs.",
+   "o": [
+    "Rendre étrange ce qu'on ne voit plus par habitude",
+    "Copier le réel avec le plus de précision possible",
+    "Éduquer le peuple avec des messages politiques clairs",
+    "Révéler les désirs inconscients de l'artiste",
+    "Produire de belles formes sans aucun rapport au monde",
+    "Transmettre intactes les traditions d'un peuple",
+    "Purger le spectateur de ses peurs par la catastrophe",
+    "Exprimer l'esprit d'une époque et de sa classe dominante"
+   ],
+   "q": "En 1917, le critique russe Viktor Chklovski invente le mot « ostranénie ». Selon lui, quel est le rôle de l'art ?",
+   "t": "arts"
+  }
+ ]
+}

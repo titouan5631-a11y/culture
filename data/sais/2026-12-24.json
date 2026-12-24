@@ -1,0 +1,65 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "État du Delaware, rapport 2024",
+     "u": "https://corp.delaware.gov/stats/2024-annual-report/"
+    },
+    {
+     "n": "État du Delaware, rapport 2025",
+     "u": "https://corp.delaware.gov/2025-annual-report/"
+    }
+   ],
+   "tag": "Droit",
+   "text": [
+    "Une entreprise américaine choisit l'État où elle est enregistrée, même si elle n'y travaille pas. En 2024, 66,7 % des 500 plus grandes l'étaient au Delaware, un État d'environ un million d'habitants. Il comptait plus de 2,1 millions de sociétés : deux fois plus que d'habitants.",
+    "Ce choix décide de la loi qui règle les conflits entre patrons et actionnaires. Le Delaware offre un tribunal spécialisé, sans jury, avec des juges experts et plus d'un siècle de décisions. En échange, il encaisse environ 1,8 milliard de dollars de taxes par an."
+   ],
+   "title": "Les deux tiers des géants américains ont leur adresse légale dans le minuscule Delaware",
+   "why": "Quand on peut choisir sa loi, les États deviennent des vendeurs de règles. Pour certains juristes, c'est une course vers le bas : on attire les dirigeants avec des règles qui les arrangent. Pour d'autres, c'est une course vers le haut, car des investisseurs fuiraient un droit injuste. Le même mécanisme joue avec les pavillons des bateaux ou les sièges européens en Irlande. Un petit territoire peut ainsi peser énorme, sans armée ni usine."
+  },
+  {
+   "src": [
+    {
+     "n": "The Diplomat",
+     "u": "https://thediplomat.com/2017/08/70-years-of-the-radcliffe-line-understanding-the-story-of-indian-partition"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2022/8/12/infographic-how-were-the-india-pakistan-partition-borders-drawn"
+    }
+   ],
+   "tag": "Histoire",
+   "text": [
+    "En juillet 1947, Londres confie à un avocat, Cyril Radcliffe, le soin de partager le Pendjab et le Bengale. Il n'était jamais venu en Inde et avait environ cinq semaines.",
+    "Le tracé était prêt vers le 12 août. Il n'a été publié que le 17, deux jours après l'indépendance de l'Inde. Des villages ont donc fêté la liberté sans savoir dans quel pays ils se trouvaient. Plus de dix millions de personnes ont changé de côté, dans de terribles violences."
+   ],
+   "title": "L'Inde et le Pakistan sont devenus indépendants sans connaître leur frontière",
+   "why": "Une ligne tracée vite peut durer très longtemps : elle sert encore de base aux relations tendues entre deux puissances nucléaires. Les historiens ne sont pas d'accord sur la faute. Les uns accusent la hâte britannique, les autres rappellent que les dirigeants indiens et pakistanais voulaient aussi aller vite, et que les violences avaient déjà commencé. Dans tous les cas, l'incertitude a nourri la peur. Quand un État se retire, le calendrier compte autant que la carte."
+  },
+  {
+   "src": [
+    {
+     "n": "UNFPA (ONU)",
+     "u": "https://www.unfpa.org/sites/default/files/resource-pdf/3_Infographic_Macro_factsheet_web.pdf"
+    },
+    {
+     "n": "ThePrint, rapport UNFPA 2020",
+     "u": "https://theprint.in/india/india-accounts-for-45-8-million-of-worlds-missing-females-over-last-50-years-un-report/451545/"
+    },
+    {
+     "n": "NBER, Corée du Sud",
+     "u": "https://www.nber.org/papers/w18679"
+    }
+   ],
+   "tag": "Population",
+   "text": [
+    "Sans intervention, il naît environ 105 garçons pour 100 filles, et les femmes vivent plus longtemps. Là où l'on préfère les fils, des filles ne naissent pas ou sont moins bien soignées. L'agence de l'ONU pour la population estimait en 2020 ce manque à 142,6 millions, dont plus de 80 % en Chine et en Inde.",
+    "Ce n'est pas une fatalité. La Corée du Sud comptait 116,5 garçons pour 100 filles à la naissance en 1990. En 2007, elle était presque revenue à la normale."
+   ],
+   "title": "Selon l'ONU, il manque environ 142 millions de femmes dans le monde",
+   "why": "Le chiffre est une estimation, calculée en comparant la population réelle à celle qu'on attendrait. Il montre que le développement seul ne suffit pas : l'échographie a d'abord aggravé le problème. Le fils était souvent la retraite des parents et l'héritier du nom. En Corée, des chercheurs expliquent surtout le retour en arrière par un changement des mentalités, aidé par la ville, les études et la loi. Des choix privés, répétés des millions de fois, finissent par changer un pays entier."
+  }
+ ]
+}
