@@ -1,0 +1,429 @@
+{
+ "qs": [
+  {
+   "a": 0,
+   "d": 2,
+   "e": "En Angleterre, le vent dominant vient de l'ouest. Au XIXe siècle, ceux qui en avaient les moyens ont fui la fumée du charbon, et les autres sont restés dessous. Les chercheurs Heblich, Trew et Zylberberg ont recréé la pollution de 5 000 cheminées : elle expliquerait jusqu'à 20 % de la ségrégation entre quartiers en 2011. Or cette pollution a disparu dans les années 1970. Logements, écoles et réputation ont pris le relais. Une cause peut mourir et son effet continuer tout seul.",
+   "o": [
+    "Le vent y poussait la fumée des usines",
+    "Les gares y ont été construites en premier",
+    "Le sol y était trop humide pour bâtir solide",
+    "Les rois y avaient interdit les commerces",
+    "Les bombardements de 1940 n'ont touché qu'eux",
+    "Les ports y attiraient surtout des marins",
+    "Les impôts locaux y étaient bien plus élevés",
+    "Les écoles y ont ouvert un siècle plus tard"
+   ],
+   "q": "Dans beaucoup d'anciennes villes industrielles anglaises, pourquoi les quartiers est sont-ils encore plus pauvres que ceux de l'ouest ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Des chaussures ne sont pas sales en soi, mais sur la table de la cuisine, elles le deviennent. Dans « De la souillure » (1966), Mary Douglas en tire une idée : le sale révèle le classement caché d'une société. Ce qui brouille les catégories dérange, d'où beaucoup d'interdits alimentaires ou rituels. L'hygiène compte aussi, bien sûr, mais ces règles existaient avant la découverte des microbes. Quand un groupe parle de « pureté », cherche quelle frontière il défend.",
+   "o": [
+    "Elle n'est pas à la place prévue",
+    "Elle contient des microbes dangereux",
+    "Elle appartient à une classe pauvre",
+    "Elle a une odeur que le cerveau rejette",
+    "Elle rappelle à chacun sa propre mort",
+    "Elle vient toujours d'un pays étranger",
+    "Elle coûte trop cher à faire nettoyer",
+    "Elle a été touchée par trop de monde"
+   ],
+   "q": "Selon l'anthropologue Mary Douglas, qu'est-ce qui fait qu'une chose est jugée « sale » dans une société ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "C'est l'effet de leurre. Seul, le grand à 7 € semble cher ; à côté d'un moyen à 6,50 €, il devient une affaire. On juge rarement un prix dans l'absolu : on compare avec ce qui est posé à côté. Le vendeur gagne donc en ajoutant une option que presque personne ne prend. Les abonnements en ligne à trois formules jouent souvent là-dessus. Le bon réflexe : décider ce que tu veux avant de regarder la carte.",
+   "o": [
+    "À faire paraître le grand avantageux",
+    "À écouler les restes de la séance d'avant",
+    "À satisfaire les clients qui hésitent peu",
+    "À respecter une loi sur le choix des tailles",
+    "À faire baisser le prix moyen de la vente",
+    "À attirer les familles vers le petit format",
+    "À compenser les pertes sur les boissons",
+    "À tester une nouvelle recette moins chère"
+   ],
+   "q": "Au cinéma, le petit pop-corn coûte 4 €, le moyen 6,50 € et le grand 7 €. À quoi sert surtout le moyen ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "« Parce que je dois faire des photocopies » n'explique rien, et pourtant ça marchait presque aussi bien que « parce que je suis pressé ». Selon Ellen Langer, on réagit en pilote automatique à la forme d'une excuse, sans vérifier le fond. Mais quand la demande devient coûteuse, la fausse raison ne sert plus à rien : le cerveau se réveille. L'étude est ancienne et petite, donc prudence sur les chiffres. L'idée utile : on filtre mal ce qui semble ne rien coûter.",
+   "o": [
+    "Donner une raison, même vide de sens",
+    "Proposer une petite pièce en échange",
+    "Sourire sans rien expliquer du tout",
+    "Venir accompagné de deux collègues",
+    "Demander d'abord l'heure poliment",
+    "Porter un badge officiel de la fac",
+    "Répéter la demande une seconde fois",
+    "Promettre de rendre le service plus tard"
+   ],
+   "q": "En 1978, des chercheurs demandent à doubler quelqu'un à la photocopieuse pour 5 pages. Qu'est-ce qui fait passer les accords de 60 % à plus de 90 % ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Tu peux prendre l'argent, puis voter comme tu veux. Payer devient donc un mauvais calcul. Avant, le vote se faisait souvent à voix haute ou avec des bulletins reconnaissables : le patron ou le propriétaire savait. L'Australie adopte le bulletin secret moderne en 1856, le Royaume-Uni en 1872, et la France impose l'isoloir en 1913. C'est aussi pour ça qu'on limite les photos de bulletin dans plusieurs pays. Parfois, protéger une liberté, c'est empêcher quelqu'un de pouvoir prouver ce qu'il a fait.",
+   "o": [
+    "L'acheteur ne peut pas vérifier le vote",
+    "Les bulletins portent le nom du votant",
+    "Le vote devient obligatoire pour tous",
+    "Les pauvres n'ont plus le droit de voter",
+    "Le dépouillement se fait à l'étranger",
+    "Les candidats ignorent la date du scrutin",
+    "L'électeur doit voter plusieurs fois",
+    "La police garde les bulletins un an"
+   ],
+   "q": "Pourquoi le vote à bulletin secret rend-il l'achat de voix beaucoup plus difficile ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Quand la rue gronde, l'élite promet. Mais une fois le calme revenu, rien ne l'oblige à tenir parole, et le peuple le sait. Donner le vote rend la promesse crédible, car elle transfère le pouvoir de décider. C'est la théorie de ces deux économistes, publiée en 2000. D'autres, comme Lizzeri et Persico, pensent que l'élite y trouvait aussi son intérêt : obtenir de meilleurs services publics, sans menace de révolution. À retenir : une promesse vaut ce que vaut le moyen de la faire respecter.",
+   "o": [
+    "Une promesse pouvait être reprise plus tard",
+    "Les aides coûtaient plus cher que des élections",
+    "Les pauvres refusaient toute forme d'aumône",
+    "Les Églises gardaient le monopole de la charité",
+    "Les nouveaux électeurs votaient comme leur patron",
+    "Les rois exigeaient des parlements plus nombreux",
+    "Les usines manquaient de citoyens instruits",
+    "Les impôts étaient déjà réservés à la guerre"
+   ],
+   "q": "Selon Acemoglu et Robinson, pourquoi les élites du XIXe siècle ont-elles élargi le droit de vote au lieu de promettre des aides aux pauvres ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "C'est la loi de Gresham : la mauvaise monnaie chasse la bonne. Si la loi oblige à accepter les deux au même prix, autant se débarrasser de la moins précieuse et cacher ou exporter l'autre. Les pièces pleines disparaissent donc des marchés. Si les vendeurs peuvent refuser, l'effet s'inverse : dans les pays à forte inflation, on finit par exiger des dollars. Quand un prix officiel ignore la vraie valeur, la bonne qualité quitte le jeu.",
+   "o": [
+    "On dépense la mauvaise et on garde la bonne",
+    "On refuse la mauvaise et elle disparaît vite",
+    "Les deux pièces finissent par valoir plus cher",
+    "La bonne circule plus vite que la mauvaise",
+    "Les marchands fondent surtout la mauvaise",
+    "L'État rachète aussitôt toutes les bonnes",
+    "Les prix baissent car il y a plus de pièces",
+    "Les gens échangent les deux sans distinction"
+   ],
+   "q": "Deux pièces ont la même valeur officielle, mais l'une contient moins d'argent que l'autre. Que se passe-t-il en général ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Les prêteurs étrangers exigent des dollars ou des euros, même de pays bien gérés. Le piège se referme en cas de crise : la monnaie locale chute, donc la dette en dollars grossit, donc la confiance baisse encore. L'Indonésie ou l'Argentine l'ont payé cher vers 2000. Pour ces auteurs, c'est surtout la petite taille d'une économie qui joue, pas ses fautes ; d'autres insistent sur l'inflation passée. Des pays émergents y échappent en partie aujourd'hui. Regarde toujours dans quelle monnaie une dette est écrite.",
+   "o": [
+    "Ne pas pouvoir emprunter dehors dans sa monnaie",
+    "Avoir fait défaut au moins une fois dans son histoire",
+    "Avoir imprimé des billets pour payer une guerre",
+    "Dépendre d'une seule matière première à l'export",
+    "Avoir hérité des dettes de l'ancien colonisateur",
+    "Laisser ses banques privées fixer les taux",
+    "Avoir abandonné trop tôt la convertibilité en or",
+    "Taxer davantage le travail que les héritages"
+   ],
+   "q": "En économie, qu'appelle-t-on le « péché originel » d'un pays, selon Eichengreen et Hausmann ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "L'eau en hauteur est une batterie géante. On pompe quand le courant est abondant et bon marché, puis on la laisse redescendre dans les turbines au moment du pic. On perd environ un quart de l'énergie au passage, mais on gagne au bon moment, ce qui vaut plus cher. Grand'Maison, en Isère, fonctionne ainsi. C'est encore l'une des principales façons de stocker l'électricité dans le monde. La limite, c'est la géographie : il faut du relief et de l'eau.",
+   "o": [
+    "Pour stocker du courant et le rendre plus tard",
+    "Pour empêcher l'eau du bas de geler en hiver",
+    "Pour nettoyer les turbines avant le matin",
+    "Pour irriguer les champs situés en altitude",
+    "Pour produire plus d'énergie qu'on en dépense",
+    "Pour refroidir les câbles à haute tension",
+    "Pour laisser passer les poissons migrateurs",
+    "Pour vider le lac du bas avant les crues"
+   ],
+   "q": "La nuit, certaines centrales remontent de l'eau d'un lac du bas vers un lac du haut. Pourquoi dépenser ainsi de l'électricité ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Une machine n'intéresse un patron que si elle coûte moins cher que les bras qu'elle remplace. Selon Allen, la même machine à filer était rentable en Angleterre, mais pas en France ni en Inde. L'invention suit donc les prix, pas seulement le génie. Des historiennes comme Jane Humphries contestent un point clé : les fileuses anglaises étaient en fait mal payées. Le débat reste ouvert. La question vaut toujours pour les robots : ils arrivent d'abord là où le travail coûte cher.",
+   "o": [
+    "Les salaires y étaient hauts et le charbon peu cher",
+    "Les savants y étaient bien plus nombreux qu'ailleurs",
+    "Les ouvriers y acceptaient des salaires très bas",
+    "L'État y offrait les machines aux fabricants",
+    "Les forêts y donnaient un bois presque gratuit",
+    "Les religions y interdisaient le travail manuel",
+    "Les Anglais avaient volé les plans de Lyon",
+    "Le climat y rendait le travail à la main impossible"
+   ],
+   "q": "Selon l'historien Robert Allen, pourquoi les machines de la révolution industrielle naissent-elles en Grande-Bretagne plutôt qu'en France ou en Inde ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Rio et Lagos étaient sur la côte, tournées vers la mer, comme beaucoup de villes grandies avec le commerce colonial. Une capitale centrale pousse routes et emplois vers l'intérieur. Au Nigeria, Abuja devait aussi n'appartenir à aucun des grands groupes du pays. Washington ou Canberra sont nées d'un compromis semblable. Il y a un revers : le pouvoir s'éloigne des grandes foules, ce qui peut arranger les dirigeants. L'emplacement d'une capitale est déjà un message politique.",
+   "o": [
+    "Pour peupler l'intérieur et calmer les rivalités",
+    "Pour fuir la montée rapide du niveau de la mer",
+    "Pour se rapprocher de gisements de pétrole",
+    "Pour obéir à une demande des Nations unies",
+    "Pour échapper aux tremblements de terre",
+    "Pour loger les ouvriers des grandes plantations",
+    "Pour rapprocher la capitale des ports de commerce",
+    "Pour respecter le tracé d'un ancien royaume"
+   ],
+   "q": "Pourquoi le Brésil, avec Brasília, ou le Nigeria, avec Abuja, ont-ils bâti une nouvelle capitale au milieu du pays ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Le blé mûrit d'un coup, au grand jour, et se stocke : le percepteur sait quand venir et combien prendre. Le manioc, lui, attend sous terre pendant des mois, invisible. Pour Scott, l'État naît donc là où la nourriture est lisible, et des populations ont pu choisir les tubercules pour lui échapper. Des archéologues trouvent l'idée trop générale, car les Andes ont bâti des États avec la pomme de terre, à côté du maïs. Le réflexe à garder : un pouvoir préfère ce qu'il peut compter.",
+   "o": [
+    "Leur récolte est facile à voir et à taxer",
+    "Ils nourrissent beaucoup mieux que le manioc",
+    "Ils poussent sans eau et sans surveillance",
+    "Ils viennent tous de la même région du monde",
+    "Ils demandent bien moins de travail aux paysans",
+    "Les prêtres jugeaient les racines impures",
+    "Les tubercules étaient encore inconnus partout",
+    "Les tubercules épuisent les sols en deux ans"
+   ],
+   "q": "Selon James C. Scott, pourquoi les premiers États s'appuient-ils presque tous sur le blé, l'orge, le riz ou le maïs, et pas sur les tubercules ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Des milliers d'hommes entassés, de l'eau sale et des latrines trop proches : un camp était un piège à typhus et à dysenterie. Pendant la guerre de Sécession, environ deux morts sur trois viennent de la maladie. Un général pouvait donc perdre son armée sans bataille. Hygiène, vaccins et logistique ont changé la donne au XXe siècle, au point de devenir des armes. Voilà pourquoi une armée qui sait durer bat souvent une armée plus courageuse. Regarde d'abord l'intendance.",
+   "o": [
+    "Les maladies",
+    "L'artillerie",
+    "Les exécutions",
+    "Les noyades",
+    "Les baïonnettes",
+    "Le froid seul",
+    "Les désertions",
+    "Les embuscades"
+   ],
+   "q": "Avant le XXe siècle, qu'est-ce qui tuait en général le plus de soldats pendant une longue guerre ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "C'est le « fil-piège ». Leur force n'est pas de gagner, mais d'être là : s'ils meurent, le président américain ne peut plus rester à l'écart. Leur présence rend la menace crédible. On retrouve cette logique avec des troupes alliées en Corée du Sud ou dans les pays baltes. Des politologues, comme Dan Reiter et Paul Poast, en doutent : de petites troupes n'arrêteraient guère un adversaire décidé, seules de vraies forces le feraient. En stratégie, se lier les mains peut être une façon de convaincre.",
+   "o": [
+    "Les attaquer entraînerait leur pays dans la guerre",
+    "Ils peuvent repousser seuls une armée soviétique",
+    "Ils préparent en secret l'invasion de la Pologne",
+    "Ils protègent surtout les réserves d'or de la ville",
+    "Ils surveillent les anciens officiers allemands",
+    "Ils forment la future police de la ville",
+    "Ils occupent la place pour empêcher les Français",
+    "Ils servent de monnaie d'échange contre Cuba"
+   ],
+   "q": "Pendant la guerre froide, quelques milliers de soldats américains stationnent à Berlin-Ouest, impossibles à défendre. À quoi servent-ils, selon Thomas Schelling ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "C'est une fiction utile. Si l'ignorance excusait, le plus malin serait celui qui ne lit rien. En échange, l'État a une obligation : publier la loi avant de l'appliquer, au Journal officiel. Le droit français prévoit une petite porte de sortie, l'erreur sur le droit qu'on ne pouvait pas éviter, mais elle est très rarement admise. Le problème grandit quand les textes se multiplient : ceux qui peuvent payer un conseil sont mieux protégés. Une règle égale pour tous peut donc peser inégalement.",
+   "o": [
+    "Sinon, chacun pourrait dire qu'il ne savait pas",
+    "Car l'école enseigne chaque loi aux élèves",
+    "Car les lois sont peu nombreuses en France",
+    "Pour obliger chacun à consulter un avocat",
+    "Pour punir plus fort ceux qui ont étudié",
+    "Car les juges non plus ne les connaissent pas",
+    "Pour éviter de publier les lois trop longues",
+    "Car seules les lois anciennes sont appliquées"
+   ],
+   "q": "« Nul n'est censé ignorer la loi ». Pourquoi cette règle existe-t-elle, alors que personne ne connaît toutes les lois ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "La France contestait à la Turquie le droit de juger un officier français pour un accident en haute mer. Elle a perdu : à elle de montrer une règle l'interdisant, or il n'y en avait pas. Le jugement est passé à égalité, par la voix du président. Sur les collisions, une convention de 1958 a ensuite donné raison à la France. Mais l'idée générale pèse encore, pour les armes ou l'espace par exemple. Sans parlement mondial, le silence du droit profite à celui qui agit.",
+   "o": [
+    "Un État peut faire ce qui ne lui est pas interdit",
+    "Un capitaine répond toujours devant l'ONU",
+    "Un navire coulé appartient à son sauveteur",
+    "Un traité s'impose même aux pays non signataires",
+    "Un pays battu doit payer les dégâts en mer",
+    "Un marin est jugé par le pays le plus proche",
+    "Un accident en mer n'est jamais un crime",
+    "Un État doit demander l'accord avant de juger"
+   ],
+   "q": "En 1927, un tribunal international tranche une collision entre un navire français, le Lotus, et un navire turc. Quel principe en a-t-on tiré ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Il l'appelle le « syndrome du grand méchant monde ». La télé montre bien plus de crimes que la réalité, et à force, on prend l'écran pour un échantillon du réel. Ce n'est pas un message précis qui persuade, c'est la dose. La critique est sérieuse : l'effet mesuré est faible, et des gens déjà inquiets restent peut-être plus chez eux devant la télé. Un fil de réseau social pose la même question. Demande-toi ce qui a été choisi pour arriver jusqu'à toi.",
+   "o": [
+    "Que le monde est plus dangereux qu'il ne l'est",
+    "Que les hommes politiques disent toujours vrai",
+    "Que leur propre vie est meilleure que les autres",
+    "Que la publicité n'a aucun effet sur leurs choix",
+    "Que les catastrophes arrivent toujours ailleurs",
+    "Que la science peut résoudre tous les problèmes",
+    "Que les histoires de fiction sont toutes réelles",
+    "Que leur ville est la plus sûre de leur pays"
+   ],
+   "q": "Selon le chercheur George Gerbner, que finissent par croire ceux qui regardent énormément la télévision ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Sans journaliste au conseil municipal, plus personne ne surveille les contrats. Les prêteurs le savent et demandent un taux un peu plus élevé. Gao, Lee et Murphy, qui ont étudié les fermetures de 1996 à 2015, trouvent 5 à 11 centièmes de point en plus : peu en apparence, mais environ 650 000 dollars par emprunt moyen. C'est le contribuable qui paie, sans faire le lien. L'information locale agit donc comme un service public invisible : on découvre son prix quand elle disparaît.",
+   "o": [
+    "Les collectivités empruntent plus cher",
+    "Les impôts locaux baissent nettement",
+    "Les habitants lisent davantage de livres",
+    "Les maires sont battus plus souvent",
+    "Les élections attirent plus d'électeurs",
+    "Les services publics coûtent moins cher",
+    "Les procès pour diffamation explosent",
+    "Les écoles privées ferment les premières"
+   ],
+   "q": "Aux États-Unis, que constatent des chercheurs dans les zones dont le journal local a fermé ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Luther traduit la Bible en allemand et réclame des écoles, pour les filles aussi. Le but était religieux, l'effet a été économique : savoir lire sert à tenir des comptes ou à apprendre un métier. Selon les économistes Becker et Woessmann, qui ont étudié la Prusse du XIXe siècle, cette avance scolaire explique l'essentiel de la richesse des zones protestantes. Ce serait donc l'école, plus que la morale du travail chère à Max Weber. Une grande conséquence est souvent un effet secondaire.",
+   "o": [
+    "Chaque fidèle devait lire la Bible lui-même",
+    "Les pasteurs payaient ceux qui savaient lire",
+    "Le latin est devenu la langue de tous",
+    "Les images et les livres furent interdits",
+    "Les moines ont ouvert toutes les écoles",
+    "Le pape a imposé l'école aux protestants",
+    "Les illettrés n'avaient pas droit au baptême",
+    "Les princes ont fermé les écoles de village"
+   ],
+   "q": "Pourquoi la Réforme protestante a-t-elle fait progresser la lecture dans beaucoup de régions d'Europe ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "À la mort d'un associé, la société était dissoute et sa part divisée entre beaucoup d'héritiers. Mieux valait donc rester petit et bref. Le paradoxe : cette règle était plus juste que le droit d'aînesse européen, notamment pour les filles, qui recevaient une part. En Europe, des formes de sociétés survivant à leurs membres sont apparues. La thèse est discutée : d'autres insistent sur le colonialisme, les États ou les routes commerciales. Une règle juste pour les familles peut avoir un coût inattendu ailleurs.",
+   "o": [
+    "Le partage de l'héritage entre de nombreux proches",
+    "L'interdiction de vendre à des marchands étrangers",
+    "L'obligation de fermer les boutiques le vendredi",
+    "Le refus de reconnaître les contrats écrits",
+    "L'interdiction faite aux femmes d'avoir des biens",
+    "Le monopole des mosquées sur le grand commerce",
+    "L'interdiction de voyager pendant le ramadan",
+    "La limite du nombre d'employés par marchand"
+   ],
+   "q": "Selon l'économiste Timur Kuran, quelle règle du droit musulman classique a freiné la naissance de grandes entreprises durables au Moyen-Orient ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "La terre est toujours là, mais les travailleurs sont devenus rares : ils peuvent négocier ou partir. Les puissants résistent. En Angleterre, une loi de 1351 tente de bloquer les salaires, et la colère nourrit la révolte de 1381. À l'est de l'Europe, la même rareté finit au contraire par renforcer le servage, car les seigneurs y sont plus forts. Un choc identique donne donc des résultats opposés selon le rapport de force. La rareté donne un pouvoir, encore faut-il pouvoir s'en servir.",
+   "o": [
+    "Il manque de bras, donc on les paie mieux",
+    "Les rois leur distribuent les terres d'Église",
+    "Les récoltes augmentent grâce à un climat doux",
+    "Les seigneurs renoncent d'eux-mêmes à l'impôt",
+    "Les villes se vident au profit des campagnes",
+    "Les armées cessent de recruter pendant un siècle",
+    "De nouvelles plantes arrivent d'Amérique",
+    "Le pape annule toutes les dettes des vivants"
+   ],
+   "q": "Après la peste noire, pourquoi la vie de beaucoup de paysans survivants s'améliore-t-elle en Europe de l'Ouest ?",
+   "t": "histoire"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Personne ne renonce, personne ne gagne, et aucune nouvelle revendication n'est acceptée. En pleine guerre froide, Washington et Moscou ont tous deux signé, car chacun craignait surtout que l'autre s'installe avec des armes. Le continent est donc réservé à la science et aux activités pacifiques. Un protocole de 1991 y interdit aussi l'exploitation minière. On peut coopérer sans être d'accord sur le fond, à condition de mettre la question de côté. Plus l'enjeu est faible au départ, plus c'est facile.",
+   "o": [
+    "Il gèle les revendications sans les trancher",
+    "Il partage le continent en sept parts égales",
+    "Il donne tout le territoire à l'ONU",
+    "Il vend les terres au plus offrant",
+    "Il réserve la région aux deux superpuissances",
+    "Il attribue la terre aux premiers explorateurs",
+    "Il annule pour toujours chaque revendication",
+    "Il confie la région au pays le plus proche"
+   ],
+   "q": "Sept pays revendiquent un morceau de l'Antarctique. Comment le traité de 1959 règle-t-il ce conflit ?",
+   "t": "geo"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Chercher un prestataire, négocier, écrire un contrat, vérifier : tout cela a un prix, même si rien n'est facturé. Embaucher évite de recommencer chaque matin. En 1937, Coase en déduit la taille d'une entreprise : elle grandit tant que faire soi-même coûte moins cher qu'acheter dehors. Internet a réduit certains de ces coûts, d'où les plateformes et la sous-traitance. L'idée lui a valu le prix Nobel d'économie en 1991. Pour comprendre une organisation, cherche les frictions qu'elle évite.",
+   "o": [
+    "Passer sans cesse par le marché coûte cher",
+    "Les salariés travaillent mieux sous la contrainte",
+    "Les lois interdisent de travailler seul",
+    "Les entreprises paient toujours moins d'impôts",
+    "Les machines sont trop lourdes pour un artisan",
+    "Les clients préfèrent les marques connues",
+    "Les banques refusent de prêter aux individus",
+    "Les patrons connaissent toujours mieux les prix"
+   ],
+   "q": "Si les marchés sont si efficaces, pourquoi existe-t-il des entreprises avec des salariés, selon l'économiste Ronald Coase ?",
+   "t": "eco"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Imagine vingt équipes qui testent une idée fausse : par hasard, l'une d'elles trouve un effet. C'est elle qu'on publie, les dix-neuf autres restent dans un tiroir. La carrière dépend des publications, donc chacun est poussé vers le spectaculaire. La fraude existe, mais elle n'est pas nécessaire. En 2015, un grand projet a refait 100 études de psychologie : moins de la moitié ont tenu. Une seule étude est un indice, pas une preuve.",
+   "o": [
+    "Les résultats frappants sont publiés plus souvent",
+    "Les revues interdisent de refaire les expériences",
+    "Les lois de la nature changent avec le temps",
+    "Les chercheurs inventent presque tous leurs chiffres",
+    "Les ordinateurs font des erreurs de calcul",
+    "Les bonnes revues ne relisent pas les articles",
+    "Les échecs sont toujours dus au matériel",
+    "Les expériences sont trop chères pour être justes"
+   ],
+   "q": "Pourquoi des résultats publiés dans de bonnes revues scientifiques ne sont-ils parfois pas retrouvés quand on refait l'expérience ?",
+   "t": "sciences"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "C'est la novlangue : sans le mot « liberté », l'idée devient floue, donc difficile à réclamer. Orwell pousse à bout une observation réelle, car il voyait la propagande maquiller les faits avec des mots neutres. Les linguistes nuancent : une langue influence la pensée, mais ne l'enferme pas, et on invente vite un mot qui manque. Le danger réel est plus discret. Dire « dommage collatéral » plutôt que « civils tués » change ce qu'on ressent. Regarde toujours qui a choisi le mot.",
+   "o": [
+    "Pour rendre la révolte impossible à penser",
+    "Pour aider les enfants à apprendre plus vite",
+    "Pour économiser le papier des journaux",
+    "Pour que les étrangers comprennent le pays",
+    "Pour revenir à la langue des ancêtres",
+    "Pour rendre les poèmes plus faciles à lire",
+    "Pour cacher une défaite militaire récente",
+    "Pour imiter la langue du pays ennemi"
+   ],
+   "q": "Dans « 1984 » de George Orwell, pourquoi le pouvoir supprime-t-il des mots de la langue ?",
+   "t": "arts"
+  }
+ ]
+}

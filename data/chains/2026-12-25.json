@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "d": 1,
+   "e": "C'est l'effet Pygmalion, testé en 1968 par Rosenthal et Jacobson : les élèves « doués » avaient en fait été tirés au sort. La croyance ne change rien par magie, elle change le comportement du prof, puis celui de l'élève. L'étude d'origine est très critiquée, et les travaux suivants trouvent un effet réel mais en général petit. Les profs jugent souvent juste. Le mécanisme inverse existe aussi : on attend peu, on donne peu, on obtient peu. Une prédiction peut fabriquer sa propre preuve.",
+   "q": "Comment une fausse information peut devenir vraie dans une classe",
+   "s": [
+    "On annonce au prof que certains élèves sont doués",
+    "Le prof attend davantage de ces élèves",
+    "Il les interroge et les encourage plus",
+    "Ces élèves prennent confiance et s'investissent",
+    "Leurs résultats montent vraiment"
+   ],
+   "t": "psycho"
+  },
+  {
+   "d": 2,
+   "e": "Le prince avait déjà retiré sa candidature, mais Paris voulait une garantie pour toujours. Le roi refuse poliment. Bismarck n'invente rien : il coupe, et le ton devient une gifle des deux côtés du Rhin. Il espérait qu'une guerre unirait les États allemands autour de la Prusse, et l'Empire allemand naît en 1871. Le télégramme n'explique pas tout : beaucoup de Français voulaient aussi en découdre. On peut manipuler sans mentir, simplement en choisissant ce qu'on enlève.",
+   "q": "Comment un télégramme raccourci aide à déclencher la guerre de 1870",
+   "s": [
+    "Un prince allemand est candidat au trône d'Espagne",
+    "La France exige du roi de Prusse un refus définitif",
+    "Bismarck reçoit le récit du roi et le raccourcit",
+    "Les journaux publient cette version humiliante",
+    "La France déclare la guerre à la Prusse"
+   ],
+   "t": "medias"
+  },
+  {
+   "d": 2,
+   "e": "Chacun a pris une décision raisonnable. Les constructeurs craignaient l'effondrement des ventes, et les confinés achetaient des ordinateurs. Mais une usine de puces ne se réoriente pas en quelques jours, et les constructeurs sont repassés en bout de file. Une pièce à quelques euros a donc bloqué des voitures à 30 000. D'autres causes ont joué, comme les loueurs qui avaient vendu leurs flottes. Travailler sans stock est très rentable, jusqu'au jour où une seule pièce manque.",
+   "q": "Comment le confinement de 2020 a fait flamber les voitures d'occasion",
+   "s": [
+    "Les constructeurs auto annulent leurs achats de puces",
+    "Les fabricants de puces servent l'électronique",
+    "Les ventes de voitures repartent plus vite que prévu",
+    "Des usines automobiles s'arrêtent faute de puces",
+    "Les acheteurs se rabattent sur l'occasion, qui flambe"
+   ],
+   "t": "eco"
+  },
+  {
+   "d": 3,
+   "e": "Nasser voulait payer son barrage avec les péages du canal. Militairement, l'attaque réussit. Mais Eisenhower, furieux de ne pas avoir été prévenu, bloque l'aide du FMI alors que la livre est attaquée : Londres cède en quelques jours. L'URSS menaçait aussi. La France en tire la leçon inverse de Londres : elle accélère vers sa propre bombe, tandis que les Britanniques se collent à Washington. Une armée peut gagner sur le terrain et perdre à la banque.",
+   "q": "Comment un barrage égyptien a révélé la fin de l'Empire britannique, 1956",
+   "s": [
+    "Washington refuse de financer le barrage d'Assouan",
+    "Nasser nationalise le canal de Suez",
+    "Israël, la France et Londres attaquent l'Égypte",
+    "Washington refuse de soutenir la livre sterling",
+    "Londres accepte un cessez-le-feu"
+   ],
+   "t": "geo"
+  },
+  {
+   "d": 2,
+   "e": "En 1853, le commodore Perry arrive avec ses navires de guerre, et le Japon signe ensuite des traités inégaux. Les estampes, images populaires et bon marché chez elles, deviennent un choc à Paris : pas d'ombres, couleurs plates, sujets coupés par le bord. Degas, Monet et Van Gogh s'en nourrissent, puis l'affiche, qui doit frapper de loin. La photographie a aussi poussé vers ces cadrages. Une rencontre imposée par la force peut transformer en retour la culture du plus fort.",
+   "q": "Des canons américains aux affiches de Montmartre",
+   "s": [
+    "Des navires américains forcent le Japon à s'ouvrir",
+    "Des estampes japonaises arrivent en Europe",
+    "Des peintres parisiens se mettent à les collectionner",
+    "Ils copient leurs aplats et leurs cadrages coupés",
+    "Toulouse-Lautrec adapte ce style à l'affiche"
+   ],
+   "t": "arts"
+  }
+ ]
+}

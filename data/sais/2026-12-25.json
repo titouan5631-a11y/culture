@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "Confédération suisse, ch.ch : droit de vote des femmes",
+     "u": "https://www.ch.ch/fr/elections2027/femmes-et-elections/droit-de-vote-des-femmes/"
+    },
+    {
+     "n": "Le Temps : Theresia Rohner et les Appenzellois",
+     "u": "https://www.letemps.ch/suisse/theresia-rohner-femme-plier-irreductibles-appenzellois"
+    }
+   ],
+   "tag": "Droit",
+   "text": [
+    "En Suisse, changer la Constitution exige un vote populaire. Or seuls les hommes votaient : c'était donc à eux de décider s'ils partageaient ce droit. En 1959, ils refusent à 66,9 %. Le 7 février 1971, ils acceptent enfin, à 65,7 %.",
+    "Les cantons gardaient leurs propres règles. En Appenzell Rhodes-Intérieures, les hommes ont encore dit non en 1990. C'est le Tribunal fédéral, la plus haute cour du pays, qui a imposé le vote des femmes en novembre 1990."
+   ],
+   "title": "Les Suissesses n'ont pu voter au niveau national qu'en 1971, après l'accord des hommes par référendum",
+   "why": "Une démocratie très directe peut être très lente à élargir le cercle de ceux qui décident, car les exclus n'ont pas leur mot à dire. Ailleurs, un parlement ou un gouvernement a souvent tranché : en France, c'est une ordonnance de 1944. Certains y voient un défaut du référendum quand il touche aux droits d'une minorité ou d'un groupe exclu. D'autres répondent qu'un droit accepté par le peuple est ensuite plus solide, et que la mentalité conservatrice de l'époque a compté autant que la procédure."
+  },
+  {
+   "src": [
+    {
+     "n": "Unicef, communiqué de décembre 2024",
+     "u": "https://www.unicef.org/press-releases/birth-registration-steadily-increases-worldwide-150-million-children-still-invisible"
+    },
+    {
+     "n": "Unicef Data : The Right Start in Life",
+     "u": "https://data.unicef.org/resources/the-right-start-in-life-2024/"
+    }
+   ],
+   "tag": "Population",
+   "text": [
+    "Selon l'Unicef, en 2024, 77 % des enfants de moins de 5 ans dans le monde avaient été déclarés à la naissance. Les autres, environ 2 sur 10, soit 150 millions, sont inconnus de leur administration. La majorité des pays les plus en retard se trouvent en Afrique subsaharienne.",
+    "Plus de 50 millions d'autres enfants ont été déclarés, mais n'ont pas d'acte de naissance pour le prouver. La situation progresse : le taux mondial était de 75 % en 2019."
+   ],
+   "title": "Environ 150 millions d'enfants de moins de 5 ans n'existent sur aucun registre d'état civil",
+   "why": "Sans papier, il est plus dur d'aller à l'école, d'être soigné, d'hériter, de voter ou de prouver qu'on est mineur. L'État y perd aussi : il ne sait pas combien d'écoles ou de vaccins prévoir. Un bureau trop loin ou des frais trop élevés suffisent souvent à décourager les parents. L'identité numérique peut aider, mais elle inquiète aussi, car un fichier qui protège peut servir à surveiller ou à exclure. Être compté est souvent la première étape pour faire valoir ses droits."
+  },
+  {
+   "src": [
+    {
+     "n": "National Army Museum : Armies of the East India Company",
+     "u": "https://www.nam.ac.uk/explore/armies-east-india-company"
+    },
+    {
+     "n": "World History Encyclopedia : Fall of the East India Company",
+     "u": "https://www.worldhistory.org/article/2096/fall-of-the-east-india-company"
+    }
+   ],
+   "tag": "Histoire",
+   "text": [
+    "La Compagnie anglaise des Indes orientales, fondée en 1600 pour le commerce, avait des actionnaires et des directeurs à Londres. En 1765, l'empereur moghol affaibli lui cède le droit de lever l'impôt au Bengale, région très riche. Au début du XIXe siècle, son armée compte environ 250 000 hommes, surtout des Indiens.",
+    "En 1772, elle frôle la faillite. Le Parlement lui accorde un prêt l'année suivante, en échange d'un contrôle plus strict. La Couronne ne prend directement sa place qu'en 1858, après une grande révolte."
+   ],
+   "title": "C'est une entreprise privée, et pas l'État britannique, qui a d'abord gouverné une grande partie de l'Inde",
+   "why": "La colonisation n'a pas toujours été un plan d'État : elle a souvent commencé par des marchands qui protègent leurs affaires, puis lèvent des impôts pour payer leurs soldats. Comme l'entreprise était liée à trop d'intérêts à Londres, on l'a sauvée plutôt que laissée tomber, un peu comme certaines banques en 2008. Des historiens comme William Dalrymple y voient un avertissement sur les entreprises trop puissantes. D'autres rappellent que l'État britannique la soutenait depuis le début, par sa charte et sa marine."
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-25",
+ "headline": "Taux de la BCE, James Webb, Japon et héritage",
+ "culture": [
+  {
+   "chart": {
+    "note": "Projections de décembre 2026. L'objectif de la BCE est de 2 % à moyen terme.",
+    "rows": [
+     {
+      "l": "2026",
+      "v": 3.1
+     },
+     {
+      "l": "2027",
+      "v": 3.1
+     },
+     {
+      "l": "2028",
+      "v": 2.3
+     },
+     {
+      "l": "2029",
+      "v": 2
+     }
+    ],
+    "title": "Inflation prévue par la BCE en zone euro",
+    "unit": "%"
+   },
+   "key": "Taux plus hauts, donc crédit plus cher, donc moins de demande, donc moins d'inflation. À retenir pour les SES : c'est efficace contre une demande trop forte, beaucoup moins contre une énergie trop chère.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "Emprunter coûte plus, donc on reporte l'achat d'un logement ou d'une machine. Avec moins de clients, les vendeurs hésitent à monter leurs prix. L'épargne devient aussi plus attirante que la dépense. L'effet est lent, donc la BCE doit agir selon l'inflation de demain, pas celle d'aujourd'hui. Idée reçue : la BCE ne fixe pas ton taux de crédit immobilier, elle l'influence seulement.",
+     "o": [
+      "Le crédit plus cher freine la demande",
+      "L'État fixe un prix maximal aux magasins",
+      "Les banques impriment moins de billets",
+      "Les importations deviennent interdites",
+      "Les salaires sont gelés par un règlement",
+      "Les impôts augmentent automatiquement",
+      "Le pétrole est racheté par la BCE",
+      "Les entreprises paient moins de charges"
+     ],
+     "q": "Par quel canal une hausse des taux de la BCE fait-elle baisser l'inflation ?"
+    },
+    {
+     "a": 0,
+     "e": "C'est un choc d'offre : le produit manque ou coûte plus cher, même si les clients ne dépensent pas trop. La BCE agit sur la demande, pas sur les puits de pétrole. Elle monte quand même ses taux pour empêcher la hausse de se diffuser aux autres prix et aux salaires. Dans les années 1970, cette diffusion avait installé une inflation durable. D'où le dilemme : protéger les prix peut affaiblir une croissance déjà faible.",
+     "o": [
+      "Cela n'augmente pas l'offre d'énergie",
+      "Cela fait monter le prix du gaz russe",
+      "Cela ne concerne que les pays hors euro",
+      "Cela oblige les banques à fermer",
+      "Cela rend l'épargne moins rentable",
+      "Cela supprime les taxes sur l'essence",
+      "Cela baisse la valeur de l'euro",
+      "Cela double la consommation d'énergie"
+     ],
+     "q": "Pourquoi monter les taux est-il moins adapté à une inflation venue de l'énergie ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "Banque centrale européenne",
+     "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html"
+    },
+    {
+     "n": "Vie publique",
+     "u": "https://www.vie-publique.fr/en-bref/305807-zone-euro-hausse-du-principal-taux-dun-quart-de-point-275"
+    }
+   ],
+   "text": [
+    "Le 17 décembre, la Banque centrale européenne a relevé ses trois taux directeurs de 0,25 point. Le plus suivi, le taux de dépôt, passe à 2,75 % depuis le 23 décembre. C'est ce que touchent les banques quand elles laissent leur argent à la BCE pour une nuit.",
+    "Le mécanisme est une chaîne. Si une banque gagne 2,75 % sans aucun risque, elle ne prêtera pas à moins. Les crédits deviennent donc plus chers. Les ménages achètent moins, les entreprises investissent moins, et les vendeurs ont plus de mal à augmenter leurs prix. L'effet complet met souvent plus d'un an à arriver.",
+    "Le problème actuel : l'inflation vient d'abord de l'énergie, avec un choc commencé en mars. Une banque centrale ne produit pas de pétrole. Ce qu'elle veut éviter, c'est la contagion : que l'énergie chère se transmette à tous les prix, puis aux salaires, et que tout le monde s'habitue à une inflation forte.",
+    "Le remède a un coût. Freiner le crédit freine aussi l'activité, alors que la croissance prévue n'est que de 1,1 % en 2026. Les États endettés paient aussi plus cher leurs nouveaux emprunts. Une banque centrale choisit donc entre deux risques : agir trop, et casser la croissance, ou pas assez, et laisser filer les prix."
+   ],
+   "theme": "Économie, finance et entreprises",
+   "title": "Pourquoi la BCE monte ses taux quand les prix grimpent"
+  },
+  {
+   "key": "Loin veut dire ancien, et ancien veut dire infrarouge. Webb ne remplace pas Hubble, qui voit surtout la lumière visible et ultraviolette : les deux se complètent.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "L'Univers s'étend, et la longueur d'onde de la lumière s'étire avec lui. Une lumière partie en ultraviolet ou en visible nous arrive donc en infrarouge : c'est le décalage vers le rouge. Plus il est fort, plus la galaxie est lointaine et ancienne. Les astronomes s'en servent comme d'une horloge. Beaucoup de ces premières galaxies étaient pourtant très chaudes et très lumineuses, plus que prévu par certains modèles.",
+     "o": [
+      "Leur lumière a été étirée pendant le trajet",
+      "Leurs étoiles étaient toutes très froides",
+      "Leur lumière visible est bloquée par la Lune",
+      "Leur gaz n'émettait que des ondes radio",
+      "Leur distance change la couleur des miroirs",
+      "Leur lumière est absorbée par le Soleil",
+      "Leur vitesse annule les rayons ultraviolets",
+      "Leur poussière brille plus que les étoiles"
+     ],
+     "q": "Pourquoi faut-il l'infrarouge pour voir les premières galaxies ?"
+    },
+    {
+     "a": 0,
+     "e": "Un seul bouclier peut alors bloquer les trois sources de chaleur, et le télescope reste froid. Idée reçue : la gravité n'y est pas nulle. Celles du Soleil et de la Terre s'y combinent pour que l'engin tourne autour du Soleil au même rythme que nous. Revers de la médaille : à 1,5 million de kilomètres, aucune mission de réparation comme celles de Hubble n'est prévue. Tout devait donc marcher du premier coup.",
+     "o": [
+      "Soleil, Terre et Lune y sont du même côté",
+      "La gravité y est totalement absente",
+      "Les astronautes peuvent y faire l'entretien",
+      "La fusée peut y revenir chaque année",
+      "Le télescope y touche presque les étoiles",
+      "L'atmosphère terrestre y filtre la poussière",
+      "Le Soleil y est caché en permanence",
+      "La Lune y protège des météorites"
+     ],
+     "q": "Quel avantage le point L2 offre-t-il à James Webb ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "Étoile Polaire",
+     "u": "https://www.etoilepolaire.fr/telescope-james-webb/"
+    },
+    {
+     "n": "Universalis",
+     "u": "https://www.universalis.fr/encyclopedie/james-webb-telescope-spatial/4-du-lancement-a-sa-mise-en-service/"
+    },
+    {
+     "n": "Institut Trottier, Université de Montréal",
+     "u": "https://exoplanetes.umontreal.ca/webb-lance-et-arrive-sain-et-sauf-au-point-l2/"
+    }
+   ],
+   "text": [
+    "Le 25 décembre 2021, une fusée Ariane 5 décollait de Kourou, en Guyane, avec le télescope spatial James Webb. Il a cinq ans aujourd'hui. Son miroir de 6,5 mètres, contre 2,4 pour Hubble, était trop grand pour la fusée : il est parti plié, puis s'est ouvert dans l'espace.",
+    "Regarder loin, c'est regarder le passé. La lumière met du temps à voyager : une galaxie située à 13 milliards d'années de trajet de lumière apparaît telle qu'elle était il y a 13 milliards d'années. Webb sert donc de machine à remonter vers les premières galaxies.",
+    "Il observe surtout l'infrarouge, pour deux raisons. L'Univers s'étend, et ce trajet étire la lumière des galaxies lointaines jusqu'à l'infrarouge. Et ces ondes traversent mieux les nuages de poussière où naissent les étoiles. Mais tout objet chaud émet de l'infrarouge : le télescope doit rester glacé pour ne pas s'éblouir lui-même.",
+    "C'est pour cela qu'il se trouve près du point L2, à environ 1,5 million de kilomètres. Là-bas, le Soleil, la Terre et la Lune sont du même côté, et un seul grand bouclier suffit à le garder à l'ombre. Il étudie aussi l'atmosphère de planètes lointaines, où il a repéré de l'eau, du CO2 ou du méthane selon les cas."
+   ],
+   "theme": "Sciences et technologies",
+   "title": "James Webb : cinq ans à regarder le passé"
+  }
+ ],
+ "geo": {
+  "actors": [
+   "Japon : dissuader la Chine et la Corée du Nord, et rester un allié utile aux États-Unis",
+   "Chine : empêcher Tokyo de se mêler de Taïwan, en jouant aussi sur l'économie",
+   "États-Unis : que leurs alliés paient une plus grande part de leur défense",
+   "Taïwan : compter sur des voisins capables de décourager une attaque",
+   "Corée du Sud : contenir Pyongyang, tout en restant méfiante à cause de l'histoire coloniale"
+  ],
+  "chart": {
+   "note": "Un billion = mille milliards. Projet approuvé par le gouvernement, pas encore voté.",
+   "rows": [
+    {
+     "l": "Défense",
+     "v": 13.4
+    },
+    {
+     "l": "Charge de la dette",
+     "v": 34.7
+    },
+    {
+     "l": "Nouveaux emprunts (plafond)",
+     "v": 39.5
+    }
+   ],
+   "title": "Japon : trois chiffres du projet de budget 2027",
+   "unit": "billions de yens"
+  },
+  "key": "Un pays peut changer de rôle sans changer sa Constitution. Pour Tokyo, se réarmer évite de trop dépendre de Washington ; pour Pékin, c'est une menace. C'est le « dilemme de sécurité » : se protéger inquiète le voisin, qui s'arme à son tour.",
+  "quiz": [
+   {
+    "a": 0,
+    "e": "Il date de 1947, sous l'occupation américaine. Pris à la lettre, il interdit même d'entretenir une armée, mais les gouvernements ont jugé que l'autodéfense restait permise. L'interprétation s'est élargie : depuis 2015, le Japon peut aider un allié attaqué dans certains cas. Le texte n'a pourtant jamais été modifié. Réviser la Constitution demande deux tiers des deux chambres puis un référendum, et la question divise les Japonais.",
+    "o": [
+     "Le renoncement à la guerre",
+     "L'alliance avec la Chine",
+     "Le service militaire pour tous",
+     "La neutralité entre deux blocs",
+     "Le droit à l'arme nucléaire",
+     "Le retour de Taïwan au Japon",
+     "Le pouvoir militaire de l'empereur",
+     "Le paiement de l'armée américaine"
+    ],
+    "q": "Que prévoit l'article 9 de la Constitution japonaise ?"
+   },
+   {
+    "a": 0,
+    "e": "Personne ne veut forcément la guerre, mais chacun lit les armes de l'autre comme une menace. Un bouclier vu de Tokyo ressemble à une épée vu de Pékin. Avant 1914, la course navale entre Londres et Berlin en était un bon exemple. Pour en sortir, il faut de la confiance : inspections, lignes directes, traités de limitation. Cette idée est utile en histoire comme en géopolitique.",
+    "o": [
+     "Se protéger pousse le voisin à s'armer aussi",
+     "Choisir entre une armée de terre et une marine",
+     "Hésiter entre deux alliés de même puissance",
+     "Devoir vendre ses armes pour payer sa dette",
+     "Refuser une alliance par peur de l'espionnage",
+     "Attaquer en premier pour éviter une sanction",
+     "Cacher une faiblesse militaire à sa population",
+     "Confier sa défense à une organisation mondiale"
+    ],
+    "q": "Qu'appelle-t-on un « dilemme de sécurité » ?"
+   }
+  ],
+  "src": [
+   {
+    "n": "The Storm Media",
+    "u": "https://world.storm.mg/articles/1194416"
+   },
+   {
+    "n": "TRT World",
+    "u": "https://www.trtworld.com/article/a48548274e6f"
+   },
+   {
+    "n": "Xinhua (agence d'État chinoise)",
+    "u": "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html"
+   }
+  ],
+  "text": [
+   "Ce vendredi, le gouvernement japonais a approuvé un projet de budget record pour 2027 : 151,7 billions de yens, environ 937 milliards de dollars. La défense atteint 13,4 billions, un record aussi. TRT World parle d'une hausse de près de 50 %, mais The Storm Media prévient que la base de calcul a peut-être changé. Le Parlement doit encore voter.",
+   "C'est un tournant pour un pays particulier. Après la défaite de 1945, la Constitution de 1947 a fait renoncer le Japon à la guerre, dans son article 9. Il possède pourtant une armée, appelée Forces d'autodéfense, et compte sur la protection des États-Unis, qui ont de grandes bases sur son sol.",
+   "Pourquoi maintenant ? Tokyo s'inquiète de la montée militaire de la Chine, des missiles nord-coréens et du sort de Taïwan, tout proche de ses îles du sud. Les propos de la Première ministre Sanae Takaichi sur une crise à Taïwan ont gelé les relations avec Pékin. Cette semaine, la Chine a aussi infligé une amende à deux entreprises japonaises pour des exportations de gallium.",
+   "La limite est financière. Le Japon est l'un des pays les plus endettés du monde, et ses taux montent : rembourser et servir la dette coûtera 34,7 billions de yens, bien plus que l'armée. La population vieillit, donc les dépenses sociales augmentent aussi. Chaque missile a un coût politique."
+  ],
+  "title": "Japon : le pays pacifiste qui se réarme",
+  "where": "Japon, Chine, Taïwan"
+ },
+ "news": {
+  "items": [
+   {
+    "src": [
+     {
+      "n": "Yahoo Actualités",
+      "u": "https://fr.news.yahoo.com/guerre-ukraine-russie-accuse-kiev-091733705.html"
+     },
+     {
+      "n": "CNews",
+      "u": "https://cnews.fr/monde/2026-12-24/guerre-en-ukraine-vladimir-poutine-estime-que-la-treve-de-noel-est-respectee-par"
+     }
+    ],
+    "title": "Ukraine : la trêve tient à peu près, elle expire ce soir",
+    "what": "Vladimir Poutine a jugé jeudi la trêve respectée par les deux camps, malgré des violations mineures. Son ministère de la Défense en a pourtant reproché 346 à Kiev, un chiffre donné par un seul camp. L'Ukraine attribue à un drone russe l'incendie du bâtiment de la Croix-Rouge à Kiev. La pause se termine vers 22 h, heure de Paris.",
+    "why": "Volodymyr Zelensky voudrait la prolonger sans interruption au moins jusqu'au 7 janvier, et plusieurs pays européens le soutiennent. Au moment où j'écris, je n'ai pas trouvé d'accord russe sur cette prolongation."
+   },
+   {
+    "src": [
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+     },
+     {
+      "n": "Semafor",
+      "u": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips"
+     }
+    ],
+    "title": "Puces : Trump dit qu'il signera, Pékin menace",
+    "what": "Donald Trump a annoncé qu'il ne mettra pas son veto au texte limitant les ventes de puces d'IA à la Chine, même s'il pense qu'il peut créer des problèmes. La Chine promet des contre-mesures et accuse Washington de violer les règles du commerce mondial.",
+    "why": "Le suspense de mercredi est presque levé. La suite dépend de la riposte chinoise, avec les terres rares comme arme possible, alors qu'une trêve commerciale court jusqu'au 10 juillet."
+   },
+   {
+    "src": [
+     {
+      "n": "The Storm Media",
+      "u": "https://world.storm.mg/articles/1194416"
+     },
+     {
+      "n": "TRT World",
+      "u": "https://www.trtworld.com/article/a48548274e6f"
+     }
+    ],
+    "title": "Japon : un budget record, tiré par la défense et la dette",
+    "what": "Le gouvernement a approuvé vendredi un projet de 151,7 billions de yens pour 2027, environ 24 % de plus que le budget initial de 2026. Une partie de la hausse vient d'un changement de présentation : des dépenses des budgets rectificatifs ont été intégrées au budget principal.",
+    "why": "Il mise sur des recettes fiscales record, qu'un économiste de Daiwa Securities juge très optimistes. Si elles déçoivent, il faudra emprunter plus, avec des taux qui montent."
+   },
+   {
+    "src": [
+     {
+      "n": "Libnanews",
+      "u": "https://libnanews.com/noel-au-liban-et-au-vatican-lessentiel-a-8-h/"
+     }
+    ],
+    "title": "Gaza : l'aide alimentaire recule faute d'argent",
+    "what": "Selon un rapport du Programme alimentaire mondial, repris dans le bilan de l'ONU de jeudi, les distributions touchent 1,1 million de personnes par mois, contre 1,6 million en octobre. Je n'ai lu ces chiffres qu'à travers un média libanais, pas dans le rapport.",
+    "why": "Cette fois, la cause avancée est le manque de financement. De nouvelles baisses sont possibles en 2027 si les États donateurs ne versent pas plus."
+   }
+  ],
+  "quiz": [
+   {
+    "a": 0,
+    "e": "Trois pauses séparées sont prévues, avec des combats possibles entre elles. Les relier donnerait environ deux semaines de calme, assez pour réparer le réseau électrique et tester de vraies négociations. Un camp peut toutefois craindre que l'autre en profite pour se renforcer. C'est aussi un message diplomatique : celui qui refuse paraît responsable de la reprise de la guerre.",
+    "o": [
+     "La prolonger au moins jusqu'au 7 janvier",
+     "L'arrêter avant la date qui était prévue",
+     "La limiter aux grandes villes du pays",
+     "La remplacer par un vote de l'ONU",
+     "La réserver aux échanges de prisonniers",
+     "La faire garantir par l'armée chinoise",
+     "La repousser après le Noël orthodoxe",
+     "La signer seulement avec les Européens"
+    ],
+    "q": "Que demande Volodymyr Zelensky à propos de la trêve de Noël ?"
+   },
+   {
+    "a": 0,
+    "e": "Avec un vote de 331 à 0 à la Chambre et l'unanimité au Sénat, un veto aurait sans doute été annulé par le Congrès. Signer lui évite une défaite politique. Selon Al Jazeera, le texte maintient l'interdiction des puces de type Blackwell pour au moins 18 mois et impose un suivi des puces exportées. Le point à surveiller est la riposte : la Chine domine le raffinage des terres rares.",
+    "o": [
+     "Il le signera malgré ses réserves",
+     "Il mettra son veto avant janvier",
+     "Il le renverra à la Cour suprême",
+     "Il le remplacera par un décret",
+     "Il attendra l'accord de Pékin",
+     "Il demandera un nouveau vote",
+     "Il le limitera aux alliés européens",
+     "Il le soumettra à un référendum"
+    ],
+    "q": "Que répond Donald Trump au texte du Congrès sur les puces ?"
+   },
+   {
+    "a": 0,
+    "e": "D'habitude, Tokyo ajoute beaucoup de dépenses en cours d'année, dans des budgets supplémentaires. En intégrer une partie dès le départ gonfle la comparaison avec 2026. Réflexe à garder pour tout chiffre public : le périmètre est-il le même d'une année à l'autre ? C'est vrai pour un budget d'État comme pour les comptes d'une entreprise. La hausse reste réelle, mais plus faible que le titre ne le suggère.",
+    "o": [
+     "Des dépenses ont changé de budget",
+     "Le yen a été remplacé par le dollar",
+     "Le Parlement a déjà refusé le texte",
+     "Le Japon a cessé de payer sa dette",
+     "Les retraites ont été supprimées",
+     "Le budget couvre deux années pleines",
+     "La défense n'y est pas comptabilisée",
+     "Les impôts sont comptés deux fois"
+    ],
+    "q": "Pourquoi faut-il nuancer la hausse de 24 % du budget japonais ?"
+   },
+   {
+    "a": 0,
+    "e": "Cette agence de l'ONU dépend de contributions volontaires, surtout d'États. Si les donateurs réduisent leurs budgets, elle doit choisir qui aider en premier. Gaza n'est donc pas seulement une question d'accès ou de combats, même si ces obstacles ont beaucoup compté. Le PAM a reçu le prix Nobel de la paix en 2020, ce qui n'a pas réglé son problème de ressources.",
+    "o": [
+     "Le manque de financement",
+     "La fin des besoins sur place",
+     "Le refus des habitants",
+     "Une grève dans les ports",
+     "Une erreur de recensement",
+     "Le retour des récoltes locales",
+     "Une décision du Vatican",
+     "La fermeture de l'ONU"
+    ],
+    "q": "Quelle cause le Programme alimentaire mondial avance-t-il pour la baisse de l'aide à Gaza ?"
+   }
+  ]
+ }
+}

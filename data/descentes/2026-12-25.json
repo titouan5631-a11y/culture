@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "L'accise se compte en centimes par litre, pas en pourcentage : autour de 70 centimes pour l'essence, que le baril monte ou descende. S'y ajoutent la TVA, le raffinage et la distribution. Cette taxe amortit donc les baisses, mais aussi les hausses. Aux États-Unis, où l'on taxe peu, le prix à la pompe suit bien plus le baril, et la politique avec lui. Une taxe fixe rend un prix stable, et rend l'État discret mais très présent.",
+     "o": [
+      "Une grosse part du prix est une taxe fixe",
+      "Les stations revendent toujours à perte",
+      "L'essence n'est pas faite avec du pétrole",
+      "L'État interdit aux stations de baisser",
+      "Les voitures consomment plus à bas prix",
+      "Le baril est payé un an à l'avance",
+      "Les raffineries ferment à chaque baisse",
+      "Le pétrole français coûte plus cher"
+     ],
+     "q": "Quand le prix du baril baisse de moitié, pourquoi l'essence baisse-t-elle beaucoup moins en France ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Même si l'essence augmente, tu dois aller travailler demain, et ta chaudière ne change pas en une nuit. Les économistes parlent de demande peu élastique. Pour que quelqu'un renonce, il faut donc que le prix monte énormément. Le même calcul joue à l'envers : un petit surplus fait plonger les cours. Avec les années, on s'adapte, on isole, on change de voiture. Voilà pourquoi un petit groupe de producteurs peut peser si lourd, mais pas pour toujours.",
+     "o": [
+      "On ne peut pas s'en passer du jour au lendemain",
+      "Les producteurs ferment tous leurs puits ensemble",
+      "Les barils changent de taille pendant les crises",
+      "Les États doublent aussitôt leurs taxes",
+      "Les navires refusent de livrer sous un certain prix",
+      "Le pétrole perd sa qualité quand il est rare",
+      "Les banques cessent de prêter aux raffineries",
+      "Les clients achètent d'un coup moins que prévu"
+     ],
+     "q": "Pourquoi un manque de pétrole de quelques pour cent peut-il faire bondir le prix du baril de 50 % ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "C'est le problème de tout cartel. Si les autres se retiennent, le prix reste haut, et celui qui triche un peu gagne sur les deux tableaux. Mais si tout le monde raisonne ainsi, le prix s'effondre. Il n'existe pas de tribunal pour faire respecter l'accord, et vérifier la production d'un pays est difficile. Un pays pauvre et peuplé est plus tenté qu'un pays riche qui peut attendre. Un accord sans sanction dépend de celui qui accepte d'en payer le prix.",
+     "o": [
+      "Chacun profite du prix élevé en vendant plus",
+      "Leurs puits ne peuvent pas être ralentis",
+      "Les quotas sont fixés par les pays acheteurs",
+      "Leurs clients exigent des volumes secrets",
+      "Ils veulent faire monter encore les prix",
+      "La règle oblige à dépasser en temps de paix",
+      "Ils ignorent combien ils produisent vraiment",
+      "Les compagnies privées décident à leur place"
+     ],
+     "q": "Les pays de l'OPEP se fixent des quotas pour soutenir les prix. Pourquoi beaucoup les dépassent-ils en cachette ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Sa production était tombée d'environ 10 millions de barils par jour à 3,5 : elle se sacrifiait pendant que d'autres trichaient, et que la mer du Nord pompait à fond. En 1986, le baril perd plus de la moitié de sa valeur. L'URSS, qui vivait de ses exportations, en souffre beaucoup ; des historiens y voient une cause parmi d'autres de sa chute. Le Texas aussi plonge. Dans un cartel, le plus gros fait la police en acceptant d'avoir mal avec les autres.",
+     "o": [
+      "Regagner ses clients et punir les tricheurs",
+      "Ruiner sa propre industrie du raffinage",
+      "Aider l'Iran à payer sa guerre contre l'Irak",
+      "Vider ses gisements avant leur épuisement",
+      "Obtenir l'entrée de l'URSS dans l'OPEP",
+      "Financer la reconstruction du Koweït",
+      "Faire monter le prix du gaz en Europe",
+      "Remplacer le dollar par une autre monnaie"
+     ],
+     "q": "Jusqu'en 1985, l'Arabie saoudite réduit sa production pour soutenir les cours. Puis elle ouvre les vannes et le baril s'effondre. Que cherche-t-elle surtout ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Ce prix vient d'un tout petit marché : les cinq bruts du panier étaient tombés sous 700 000 barils par jour, soit moins de 1 % du pétrole mondial. Avec si peu de cargaisons, un seul gros trader peut fausser la mesure. On a donc ajouté le WTI Midland, livré en masse en Europe, et il fixe souvent le cours. Le nom reste anglais, mais le contenu devient américain. Derrière chaque prix « mondial », demande combien de ventes réelles le fabriquent.",
+     "o": [
+      "Les champs d'origine ne livraient plus assez",
+      "Washington l'exigeait en échange de son gaz",
+      "Le pétrole texan était devenu le plus lourd",
+      "Le Royaume-Uni avait quitté l'Union européenne",
+      "L'OPEP refusait d'utiliser un prix européen",
+      "Les raffineries de Rotterdam avaient fermé",
+      "Le dollar avait remplacé la livre à Londres",
+      "Les plateformes norvégiennes étaient en grève"
+     ],
+     "q": "Le « Brent », pétrole de la mer du Nord, sert de référence à une grande partie du brut mondial. Pourquoi y a-t-on ajouté un pétrole texan en 2023 ?"
+    }
+   ],
+   "t": "energie",
+   "title": "Le prix du pétrole"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Grégoire VII n'a presque pas de soldats, mais il délie les sujets du roi de leur serment. Or tout le système féodal repose sur des serments prêtés devant Dieu. Des princes allemands déjà hostiles saisissent l'occasion pour menacer de le remplacer. Henri s'humilie, obtient le pardon, puis reprend la lutte et chasse plus tard le pape de Rome. L'arme spirituelle ne marche donc que si des puissants ont intérêt à la suivre. Le pouvoir d'une autorité dépend de ceux qui y croient.",
+     "o": [
+      "Ses vassaux n'étaient plus tenus de lui obéir",
+      "Le pape disposait d'une armée bien plus grande",
+      "Il perdait aussitôt le droit d'avoir des enfants",
+      "Les marchands refusaient alors sa monnaie",
+      "Il devait céder ses châteaux à la France",
+      "Ses sujets étaient tous baptisés de nouveau",
+      "Il risquait d'être vendu comme esclave",
+      "Le pape pouvait lui couper l'accès à la mer"
+     ],
+     "q": "En 1077, le roi allemand Henri IV attend dans la neige à Canossa le pardon du pape. Pourquoi l'excommunication le menace-t-elle autant ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Un duc transmet son fief à son fils et devient vite indépendant. Un évêque, lui, n'a pas d'héritier légitime : à sa mort, le poste revient en jeu, et le roi peut placer un fidèle. En Allemagne, les évêques étaient donc de vrais administrateurs, avec terres, soldats et impôts. Pour le pape, cela revenait à vendre des fonctions sacrées. Chacun défendait une logique cohérente. Beaucoup de grandes querelles d'idées cachent une question simple : qui nomme qui ?",
+     "o": [
+      "Ils gouvernent des terres sans pouvoir les léguer",
+      "Ils sont les seuls à pouvoir déclarer une guerre",
+      "Ils élisent le pape avec les paysans de la ville",
+      "Ils gardent en secret le testament du souverain",
+      "Ils peuvent marier les princes sans leur accord",
+      "Ils paient à eux seuls toute l'armée du pape",
+      "Ils décident du prix du pain dans l'Empire",
+      "Ils possèdent les seuls moulins du royaume"
+     ],
+     "q": "Au cœur de ce conflit : qui choisit les évêques ? Pourquoi le roi y tient-il autant ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "On coupe la fonction en deux. L'Église remet l'anneau et la crosse, signes du pouvoir religieux ; l'empereur remet un sceptre, signe des biens. En Allemagne, il assiste même à l'élection, donc il garde de l'influence. Chacun peut dire qu'il a gagné. Des historiens y voient un moment clé en Europe : l'idée que le religieux et le politique sont deux domaines séparables. Pour débloquer un conflit, on peut parfois découper l'objet au lieu de choisir un vainqueur.",
+     "o": [
+      "L'Église donne la charge, l'empereur les terres",
+      "Le pape et l'empereur nomment un évêque sur deux",
+      "Les évêques deviennent héréditaires en Allemagne",
+      "L'empereur obtient le droit d'élire le pape",
+      "Un tribunal de juristes choisit chaque évêque",
+      "Le pape rachète toutes les terres des évêques",
+      "Les fidèles votent directement pour leur évêque",
+      "Le roi de France sert d'arbitre à chaque fois"
+     ],
+     "q": "En 1122, comment le concordat de Worms sort-il de l'impasse ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "L'Italie a pris Rome, mais pas le statut du pape. Ce que les États reconnaissent, c'est le Saint-Siège, le gouvernement de l'Église, et non un pays. Aujourd'hui encore, c'est lui qui siège comme observateur à l'ONU. Le Vatican, créé en 1929 par les accords du Latran, sert surtout à garantir son indépendance. Des juristes trouvent ce statut discutable. On croit qu'il faut un territoire pour exister en droit international ; en pratique, il faut surtout être reconnu.",
+     "o": [
+      "Le Saint-Siège est reconnu sans avoir de pays",
+      "L'Italie lui louait une province pour ces accords",
+      "Le pape gardait en secret une colonie en Afrique",
+      "Ces accords étaient signés par le roi d'Italie",
+      "La Société des Nations le représentait à Genève",
+      "Le droit donnait un délai de soixante ans",
+      "La France lui prêtait sa propre nationalité",
+      "Ses ambassadeurs étaient de simples prêtres"
+     ],
+     "q": "De 1870 à 1929, le pape n'a plus de territoire. Pourquoi des États continuent-ils à lui envoyer des ambassadeurs et à signer des accords avec lui ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Des souverains catholiques, d'Autriche, de France et d'Espagne, prétendaient pouvoir écarter un candidat : on parle de « droit d'exclusive ». François-Joseph l'utilise par la voix du cardinal Puzyna, archevêque de Cracovie. Les historiens discutent de son poids réel, car Rampolla n'avait peut-être pas la majorité. L'élu, Pie X, interdit cette pratique dès 1904. Huit siècles après Canossa, la question était toujours la même. Une institution devient indépendante quand elle peut choisir seule son chef.",
+     "o": [
+      "Un cardinal annonce son veto en plein conclave",
+      "Il fait encercler Rome par ses régiments",
+      "Il achète les voix des cardinaux espagnols",
+      "Il menace de se convertir au protestantisme",
+      "Il fait publier de fausses lettres du favori",
+      "Il retient les cardinaux français à la frontière",
+      "Il refuse de laisser partir ses propres évêques",
+      "Il propose au favori de devenir son ministre"
+     ],
+     "q": "Lors du conclave de 1903, le cardinal Rampolla est bien placé. Comment l'empereur d'Autriche pèse-t-il sur l'élection ?"
+    }
+   ],
+   "t": "religions",
+   "title": "Le pouvoir des papes"
+  }
+ ]
+}
