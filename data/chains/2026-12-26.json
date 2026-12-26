@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "d": 3,
+   "e": "Law voulait remplacer une dette étouffante par des parts d'une compagnie coloniale, et l'or par des billets. L'idée n'était pas folle, mais la même main tenait la banque et la compagnie. Quand le cours fléchit début 1720, elle promet de racheter les actions à prix fixe, avec des billets neufs. Des historiens accusent aussi ses ennemis et des décisions brutales, comme la baisse officielle des billets en mai. La méfiance envers les banques a duré longtemps en France. Défendre un prix en créant de la monnaie, c'est déplacer la chute.",
+   "q": "Comment la France a perdu confiance dans le papier-monnaie, 1715-1720",
+   "s": [
+    "Louis XIV laisse un État couvert de dettes",
+    "John Law échange cette dette contre des actions",
+    "Le cours des actions s'envole",
+    "La banque imprime des billets pour soutenir ce cours",
+    "Les billets s'effondrent et Law s'enfuit"
+   ],
+   "t": "argent"
+  },
+  {
+   "d": 2,
+   "e": "L'herbe des plaines retenait la terre avec ses racines. Une fois arrachée, il ne restait rien contre le vent quand la pluie a manqué, dans les années 1930. L'effondrement du prix du blé a aggravé les choses : pour survivre, on labourait encore plus. Environ 2,5 millions de personnes ont quitté ces États. Steinbeck en a tiré « Les Raisins de la colère », et Washington une politique de protection des sols. Une catastrophe « naturelle » est souvent un accident du climat sur un choix économique.",
+   "q": "Comment une guerre en Europe a couvert l'Amérique de poussière",
+   "s": [
+    "La Première Guerre mondiale fait monter le blé",
+    "Des fermiers labourent les Grandes Plaines",
+    "Une longue sécheresse frappe ces terres nues",
+    "Le vent soulève d'énormes tempêtes de poussière",
+    "Des familles ruinées partent vers la Californie"
+   ],
+   "t": "geocachee"
+  },
+  {
+   "d": 2,
+   "e": "Vexés en 1957, les États-Unis créent l'ARPA en 1958 pour ne plus être surpris. Son réseau, Arpanet, démarre en 1969 pour partager des ordinateurs rares, et non, comme on le répète, pour survivre à une guerre nucléaire. Le langage TCP/IP s'impose en 1983, puis le Web arrive vers 1990, depuis un laboratoire européen. L'argent public a pris le risque pendant vingt ans avant que les entreprises en profitent. Une peur peut financer ce qu'aucun marché n'aurait payé.",
+   "q": "D'un satellite soviétique au réseau que tu utilises",
+   "s": [
+    "L'URSS lance Spoutnik, le premier satellite",
+    "Washington crée une agence de recherche de défense",
+    "L'agence relie des ordinateurs d'universités",
+    "Un langage commun unit plusieurs réseaux",
+    "Le Web ouvre ce réseau au grand public"
+   ],
+   "t": "sciences"
+  },
+  {
+   "d": 2,
+   "e": "La junte croyait que Londres laisserait faire et que la fierté nationale ferait oublier la crise et la répression. Cela a marché quelques semaines : la foule applaudissait. Mais un régime qui tire sa légitimité de l'armée ne survit pas à une défaite militaire. L'opposition et les familles de disparus poussaient déjà. En face, la victoire a aidé Margaret Thatcher à être réélue en 1983. Chercher une guerre pour souder son pays est un pari où l'on mise le pouvoir lui-même.",
+   "q": "Comment une guerre pour des îles a fait tomber une dictature, 1982-1983",
+   "s": [
+    "La crise fragilise la junte militaire argentine",
+    "La junte envahit les îles Malouines",
+    "Londres envoie sa flotte de guerre",
+    "L'armée argentine capitule",
+    "Les militaires organisent des élections libres"
+   ],
+   "t": "guerre"
+  },
+  {
+   "d": 1,
+   "e": "Avec un coffre et un parking gratuit, dix kilomètres ne comptent plus. En France, le premier hypermarché ouvre en 1963 près de Paris, à Sainte-Geneviève-des-Bois. Le terrain y est moins cher et les prix sont plus bas, donc les familles y gagnent vraiment. La note arrive plus tard, pour les commerçants, les personnes âgées et ceux qui ne conduisent pas. L'exode des habitants et la vente en ligne ont aussi compté. Un choix pratique devient une obligation quand tout le monde le fait.",
+   "q": "Comment la voiture a vidé des centres-villes",
+   "s": [
+    "La plupart des ménages achètent une voiture",
+    "Des hypermarchés ouvrent en périphérie",
+    "Les clients y font leurs grosses courses",
+    "Les petits commerces du centre ferment",
+    "Vivre sans voiture y devient difficile"
+   ],
+   "t": "societe"
+  }
+ ]
+}

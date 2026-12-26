@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "La mer semble immense, mais les routes se resserrent en quelques couloirs. À cette distance, des mines, des missiles ou de simples vedettes suffisent. Il n'est même pas nécessaire de couler beaucoup de bateaux : si le risque monte, les assureurs augmentent leurs prix et les armateurs évitent la zone. Un acteur modeste gagne ainsi un poids énorme dans une négociation. Le pouvoir ne vient pas toujours de la taille, il vient parfois de l'endroit.",
+     "o": [
+      "Les navires doivent passer tout près de ses côtes",
+      "Les navires y achètent toujours leur carburant",
+      "Les détroits appartiennent en entier à un seul pays",
+      "Les marins étrangers y sont soumis à ses impôts",
+      "Les courants y poussent les bateaux vers ses ports",
+      "Les cartes marines sont imprimées par ce pays",
+      "Les autres pays n'ont pas le droit d'y naviguer",
+      "Les bateaux y ralentissent pour changer d'équipage"
+     ],
+     "q": "Pourquoi un pays sans grande marine peut-il menacer le commerce mondial s'il borde un détroit très fréquenté ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Si la mer Rouge devient dangereuse, on contourne l'Afrique : c'est long et cher, mais on passe. Le golfe Persique, lui, est un cul-de-sac. L'Arabie saoudite et les Émirats ont des oléoducs qui évitent Ormuz, mais ils ne suffisent pas à tout remplacer, et le gaz du Qatar n'a pas cette solution. Bloquer coûte aussi très cher à celui qui bloque, s'il exporte par là. Pour juger un point de passage, demande d'abord : quel est le plan B ?",
+     "o": [
+      "Aucune autre mer ne permet de sortir du golfe Persique",
+      "Le détroit d'Ormuz est le passage le plus étroit de la planète",
+      "La mer Rouge est gelée une partie de l'année",
+      "Le canal de Suez est interdit aux pétroliers",
+      "Les ports du golfe Persique sont tous européens",
+      "La mer Rouge ne sert qu'aux bateaux de pêche",
+      "Le golfe Persique est la route vers l'Amérique",
+      "Les navires y transportent surtout de l'eau douce"
+     ],
+     "q": "Pour le commerce, pourquoi bloquer Ormuz est-il encore plus grave que bloquer l'entrée de la mer Rouge ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Si tu déclares trop peu, tu risques d'être racheté à ce prix ridicule. Si tu déclares trop, tu paies trop de taxe. Le mieux est donc de dire vrai, sans aucun contrôle : la règle rend l'honnêteté rentable. Ce péage a fourni jusqu'aux deux tiers des revenus du royaume. Des économistes s'inspirent encore de l'idée pour taxer des terrains ou des brevets. Les puissances maritimes ont racheté le péage en 1857, contre une grosse somme versée une fois pour toutes.",
+     "o": [
+      "Le roi peut acheter la cargaison au prix déclaré",
+      "Les capitaines laissent un otage au château",
+      "Chaque navire est entièrement vidé puis pesé",
+      "Les marins sont payés pour dénoncer leur chef",
+      "La taxe est la même pour tous les navires",
+      "Un prêtre fait jurer tout l'équipage sur la Bible",
+      "Les ports voisins envoient la liste des achats",
+      "Le navire est gardé un mois avant de repartir"
+     ],
+     "q": "Au XVIe siècle, le Danemark taxe les cargaisons à l'entrée de la Baltique. Comment empêche-t-il les capitaines de mentir sur leur valeur ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Deux ennemis se retrouvent du même côté, car leurs flottes ont besoin de circuler partout. Dans des eaux territoriales ordinaires, un sous-marin doit naviguer en surface et l'État côtier peut suspendre le passage. Avec le « passage en transit », ni l'un ni l'autre ne vaut dans les détroits internationaux. Les États côtiers ont obtenu, eux, de larges zones économiques. Les États-Unis n'ont pourtant jamais ratifié le traité, même s'ils défendent cette règle. Le droit de la mer est un troc entre géographies.",
+     "o": [
+      "Un droit de passage que le riverain ne peut pas suspendre",
+      "Un péage unique versé à toutes les grandes marines",
+      "Des bases militaires permanentes au bord de chaque détroit",
+      "L'interdiction des sous-marins près de toutes les côtes",
+      "Le partage des poissons pêchés dans ces détroits",
+      "Un vote de l'ONU avant chaque passage de navire",
+      "La gestion directe des détroits par les Nations unies",
+      "Le retour de ces détroits à leurs anciens colonisateurs"
+     ],
+     "q": "En 1982, les eaux territoriales passent à 12 milles, ce qui recouvre de nombreux détroits. Qu'exigent Washington et Moscou en échange ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Le Japon s'interdit de posséder, de produire ou de laisser entrer des armes nucléaires. Or il dépend de la protection américaine, et des navires qui pouvaient en porter traversaient ces détroits. En gardant une bande de haute mer au milieu, la règle restait intacte sur le papier. D'anciens diplomates l'ont raconté en 2009 ; officiellement, il s'agissait de faciliter la navigation. Conséquence imprévue : des navires chinois et russes ont emprunté ce couloir en 2021. Une frontière peut servir à ne pas voir.",
+     "o": [
+      "Éviter que des armes nucléaires américaines passent chez lui",
+      "Laisser aux pêcheurs coréens un accès à leurs anciennes zones",
+      "Payer moins de surveillance pour ses gardes-côtes",
+      "Obtenir le retour des îles Kouriles occupées par Moscou",
+      "Permettre aux navires chinois de livrer du pétrole moins cher",
+      "Protéger des câbles sous-marins posés par des compagnies privées",
+      "Respecter une limite imposée par le traité de paix de 1951",
+      "Éviter des disputes avec Taïwan sur le tracé des frontières"
+     ],
+     "q": "Dans cinq détroits, le Japon limite ses eaux à 3 milles au lieu de 12. Selon d'anciens hauts diplomates japonais, quelle était la vraie raison ?"
+    }
+   ],
+   "t": "geocachee",
+   "title": "Le pouvoir des détroits"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "Martine est le prénom le plus donné aux filles en 1955, et Kevin domine chez les garçons au début des années 1990. Un prénom plaît d'abord parce qu'il est neuf, puis il devient courant, donc il lasse. Personne ne décide de la mode, mais chacun la fabrique en croyant suivre son goût. C'est ce qui fascine les sociologues : le choix le plus intime obéit à des courbes très régulières. Tes goûts personnels sont aussi ceux de ta génération.",
+     "o": [
+      "Leur prénom n'a été à la mode que quelques années",
+      "Leur prénom était réservé à certaines professions",
+      "L'État distribuait un prénom différent par année",
+      "Ces prénoms étaient interdits avant et après",
+      "Les parents reprennent toujours celui du grand-père",
+      "Les prénoms changent quand on devient adulte",
+      "Les prêtres choisissaient un saint par décennie",
+      "Leur prénom n'existe que dans une seule région"
+     ],
+     "q": "Pourquoi peut-on souvent deviner l'âge d'une Martine ou d'un Kevin en France ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Avant, une loi de 1803 limitait les choix, et l'employé pouvait refuser. Désormais, les parents sont libres et le contrôle vient après : le procureur peut saisir un juge, qui peut supprimer le prénom. « Titeuf » a été écarté ainsi. La loi a surtout suivi un mouvement déjà lancé, car la diversité augmentait bien avant. Le même changement existe ailleurs : on passe d'une autorisation avant à une sanction après. C'est plus de liberté, avec un juge en dernier recours.",
+     "o": [
+      "Il l'inscrit, puis prévient le procureur",
+      "Il le refuse et en choisit un autre",
+      "Il demande un vote du conseil municipal",
+      "Il l'inscrit seulement comme deuxième prénom",
+      "Il fait payer une amende aux deux parents",
+      "Il attend que l'enfant puisse choisir",
+      "Il consulte la liste officielle des prénoms",
+      "Il transmet la décision au ministre"
+     ],
+     "q": "Depuis 1993, que fait un officier d'état civil français face à un prénom qui lui semble nuire à l'enfant ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Selon le sociologue Baptiste Coulmont, les classes populaires puisent dans les prénoms anglo-saxons dès les années 1960, et les classes dominantes ne suivent pas. Le prénom devient alors une étiquette sociale, et les moqueries visent en fait un milieu. En 2015, environ 2 % des Dylan ont eu mention très bien au bac, contre 22 % des Joséphine. Le prénom n'y est pour rien : il révèle surtout la famille. Se moquer d'un goût est souvent une façon polie de classer les gens.",
+     "o": [
+      "Les milieux populaires l'ont lancée sans copier les élites",
+      "Les élites l'ont imposée en passant par les grandes écoles privées",
+      "Les prénoms anglais étaient d'abord réservés aux nobles",
+      "Les mairies ont encouragé les prénoms venus d'Amérique",
+      "Les enseignants ont choisi ces prénoms pour leurs élèves",
+      "Les campagnes ont copié les beaux quartiers de Paris",
+      "Les pères ont choisi seuls le prénom de leurs enfants",
+      "Les familles ont cherché à cacher leur origine sociale"
+     ],
+     "q": "Longtemps, les nouveaux prénoms descendaient des élites vers les autres. Qu'a de nouveau la vague des Kevin, vers 1990 ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Avec un CV comparable, Emily ou Greg recevaient environ 50 % d'appels de plus que Lakisha ou Jamal, à Boston et à Chicago. On pourrait croire qu'un meilleur dossier efface le doute : au contraire, l'écart s'élargissait. Si l'effort rapporte moins, on a moins de raisons d'en faire, et l'inégalité se nourrit elle-même. Des critiques notent que ces prénoms signalent aussi un milieu social. La méthode a été reprise en France et ailleurs. Pour voir une discrimination, change une seule chose et compare.",
+     "o": [
+      "Le candidat au prénom « blanc » en profite bien plus",
+      "L'écart disparaît dès que le CV devient excellent",
+      "Les deux candidats perdent des chances d'être rappelés",
+      "Le candidat au prénom « noir » passe devant l'autre",
+      "Les recruteurs cessent de regarder les prénoms",
+      "L'écart ne subsiste que dans les petites entreprises",
+      "Les recruteurs demandent une photo aux deux candidats",
+      "L'amélioration ne change rien pour aucun des deux"
+     ],
+     "q": "En 2004, des chercheurs publient un test : des CV identiques, avec un prénom perçu comme blanc ou comme noir. Que se passe-t-il si l'on améliore les CV ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Un cliquet est une roue qui ne tourne que dans un sens. Pour paraître neuf, il faut s'éloigner du passé récent, donc continuer un peu plus loin. Arrivée à l'extrême, la mode doit changer de direction, et l'ancien, oublié, redevient frais : voilà pourquoi Louise est revenue. Lieberson aime les prénoms, car aucune publicité ne les vend : la mode y tourne toute seule. Le goût peut donc bouger sans que la société change. Avant d'expliquer une tendance par « l'époque », pense à ce moteur interne.",
+     "o": [
+      "Reculer ferait ressembler à la mode que l'on vient de quitter",
+      "Les fabricants interdisent de vendre les anciens modèles",
+      "Le cerveau oublie les sons après une dizaine d'années",
+      "Les jeunes finissent toujours par imiter ce que faisaient leurs parents",
+      "Les célébrités signent des contrats pour plusieurs années",
+      "Les lois sur les prénoms ne changent que très rarement",
+      "Chaque génération est plus nombreuse que la précédente",
+      "Les goûts des élites finissent toujours par être interdits"
+     ],
+     "q": "Une mode, comme une sonorité de prénom, avance souvent longtemps dans le même sens. Comment l'« effet de cliquet » du sociologue Stanley Lieberson l'explique-t-il ?"
+    }
+   ],
+   "t": "societe",
+   "title": "Les prénoms"
+  }
+ ]
+}

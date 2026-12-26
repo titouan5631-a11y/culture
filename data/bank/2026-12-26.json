@@ -1,0 +1,429 @@
+{
+ "qs": [
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un urinoir prend moins de place qu'une cabine, donc la même surface accueille plus d'hommes. Et les femmes y passent plus de temps : vêtements, règles, enfants à accompagner. Donner la même chose à tous a l'air juste, mais produit une attente inégale. Certains États américains imposent donc plus de cabines aux femmes dans les nouveaux bâtiments. La question se pose aussi pour l'école ou les transports : veut-on l'égalité des moyens ou l'égalité du résultat ?",
+   "o": [
+    "Elles ont moins de places et y restent plus longtemps",
+    "Elles sont toujours plus nombreuses parmi le public",
+    "Elles attendent presque toutes la fin du spectacle pour y aller",
+    "Leurs toilettes sont nettoyées bien plus souvent",
+    "Leurs toilettes sont plus loin de la salle",
+    "Les hommes ont le droit de sortir plus tôt",
+    "La loi limite le nombre de cabines pour femmes",
+    "Les ouvreurs font passer les hommes en priorité"
+   ],
+   "q": "Dans un théâtre, les toilettes des femmes et des hommes ont la même surface. Pourquoi la file est-elle surtout chez les femmes ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Son livre est une satire qui se passe en 2034. Les postes y sont donnés selon l'intelligence et l'effort, et le résultat est cruel. Les gagnants croient tout mériter, et les perdants n'ont plus d'excuse, même à leurs propres yeux. Le mot a pourtant été repris comme un idéal, ce que Young a regretté publiquement en 2001. Ses défenseurs répondent que choisir par le mérite reste plus juste que choisir par la naissance. Une hiérarchie est plus solide quand ceux du bas la croient méritée.",
+   "o": [
+    "Alerter sur une élite sûre de mériter sa place",
+    "Convaincre les Britanniques d'adopter ce système",
+    "Défendre les privilèges de la vieille noblesse",
+    "Décrire le fonctionnement de l'école soviétique",
+    "Prouver que l'intelligence est héréditaire",
+    "Rendre hommage aux ouvriers devenus patrons",
+    "Proposer un concours unique pour les emplois",
+    "Expliquer la réussite économique américaine"
+   ],
+   "q": "Le mot « méritocratie » devient célèbre grâce à un livre du sociologue Michael Young, en 1958. Que voulait-il faire avec ce livre ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "C'est l'erreur de planification, décrite en 1979. On déroule dans sa tête le film où tout va bien, et on oublie les imprévus, qui arrivent presque toujours. L'Opéra de Sydney devait ouvrir en 1963 : il a ouvert en 1973 et coûté environ quatorze fois le prix prévu. Les promoteurs y gagnent parfois, car un devis optimiste fait accepter le projet. Le remède : demande-toi combien de temps ce genre de tâche a pris les autres fois, et pars de là.",
+   "o": [
+    "Tu imagines un plan sans obstacle au lieu de regarder le passé",
+    "Tu te souviens trop bien de tous les anciens exposés que tu as ratés",
+    "Tu veux surtout impressionner ceux qui vont lire ton travail",
+    "Tu confonds la durée du travail avec sa difficulté réelle",
+    "Tu surestimes toujours la difficulté des tâches ennuyeuses",
+    "Tu copies sans le savoir la durée annoncée par tes amis",
+    "Tu comptes les pauses comme si elles étaient du travail",
+    "Tu travailles plus lentement dès qu'une date est fixée"
+   ],
+   "q": "Tu crois finir ton exposé en deux heures, alors que le dernier t'en a pris cinq. Selon Kahneman et Tversky, quelle erreur fais-tu ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Le prétexte était une préférence pour Klee ou Kandinsky, et les groupes étaient en fait formés au hasard. Aucun conflit, aucun enjeu, pas d'argent pour soi : seulement « nous » et « eux ». Beaucoup ont pourtant favorisé leur groupe, et l'écart comptait souvent plus que le gain. Tajfel en tire que notre estime de soi passe par celle du groupe. Des critiques jugent la situation de laboratoire très artificielle. Retiens l'idée : il suffit parfois de tracer une ligne pour créer deux camps.",
+   "o": [
+    "Gagner moins, pourvu que l'autre groupe ait encore moins",
+    "Partager à égalité, car les deux groupes ne riment à rien",
+    "Donner le plus possible à l'ensemble des deux groupes",
+    "Favoriser l'autre groupe pour paraître généreux",
+    "Garder l'argent pour eux-mêmes sans le dire",
+    "Refuser de choisir tant qu'ils ne se connaissent pas",
+    "Donner davantage à leurs amis de l'autre groupe",
+    "Répartir les sommes au hasard, pour en finir vite"
+   ],
+   "q": "Vers 1970, Henri Tajfel répartit des garçons en deux groupes sous un prétexte futile, puis leur fait partager de l'argent. Que choisissent-ils souvent ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Celui qui est en place a la télévision, les nominations et l'argent public : la course n'est pas égale. Plus il reste, plus il place des fidèles, et plus il est risqué pour lui de partir. Aux États-Unis, la règle ne date que de 1951, après les quatre élections de Roosevelt. L'objection est sérieuse : on empêche le peuple de garder quelqu'un qu'il apprécie. D'où un bon signal à observer : un dirigeant qui change cette règle pour lui-même.",
+   "o": [
+    "Un sortant peut utiliser l'État pour être réélu",
+    "Un président perd vite l'habitude de gouverner",
+    "Une campagne électorale coûte trop cher au pays",
+    "Les électeurs finissent par oublier les anciens présidents",
+    "Les ministres refusent de servir trop longtemps",
+    "Les traités internationaux l'imposent partout",
+    "Un nouveau président connaît mieux les dossiers",
+    "La loi interdit de vieillir pendant un mandat"
+   ],
+   "q": "Pourquoi beaucoup de constitutions limitent-elles le nombre de mandats d'un président ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Lipsky les appelle les « bureaucrates de terrain », dans un livre de 1980. Ils ont trop de dossiers et des règles floues, alors ils trient, simplifient et décident qui passe d'abord. Pour toi, la loi, c'est la personne en face. Un policier qui avertit au lieu de verbaliser change déjà la règle. Cela permet de s'adapter aux cas humains, mais ouvre aussi la porte à l'arbitraire. Pour juger une réforme, regarde les moyens de ceux qui l'appliquent, pas seulement le texte.",
+   "o": [
+    "Les agents de guichet, les profs et les policiers",
+    "Les journalistes qui expliquent la loi au grand public",
+    "Les anciens ministres devenus conseillers privés",
+    "Les entreprises qui impriment les formulaires",
+    "Les députés de l'opposition battus lors du vote",
+    "Les électeurs qui répondent aux sondages",
+    "Les ambassadeurs en poste à l'étranger",
+    "Les historiens qui jugent les gouvernements"
+   ],
+   "q": "Selon le politologue Michael Lipsky, qui fabrique en partie la politique réelle d'un pays, bien après le vote de la loi ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "L'économiste Richard Radford, prisonnier lui-même, l'a raconté en 1945. Une cigarette se compte, se transporte et se conserve, et un non-fumeur la prend parce qu'il pourra la redonner. Quand les colis arrivaient, les prix montaient ; quand on fumait le stock, ils baissaient : l'inflation et la déflation en miniature. Aucun État n'avait décidé cela : une monnaie tient d'abord à ce que les autres en attendent.",
+   "o": [
+    "Chacun sait que les autres les accepteront",
+    "Les gardiens fixent leur valeur officielle",
+    "Elles contiennent un métal devenu très rare",
+    "Elles peuvent être échangées contre la liberté",
+    "La Croix-Rouge interdit l'usage des billets",
+    "Leur nombre reste toujours exactement le même",
+    "Les fumeurs refusent de manger sans tabac",
+    "Elles gagnent de la valeur en vieillissant"
+   ],
+   "q": "Dans les camps de prisonniers de la Seconde Guerre mondiale, les cigarettes servent de monnaie, même entre non-fumeurs. Pourquoi ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Un budget mal reçu fait chuter la valeur de la dette. Or des fonds de pension avaient emprunté en la laissant en garantie : on leur réclame donc du liquide tout de suite. Pour en trouver, ils vendent cette dette, qui baisse encore, et on leur en réclame davantage. La banque centrale promet alors d'en acheter jusqu'à 65 milliards de livres. Le plus étonnant : la hausse des taux améliorait plutôt leur situation à long terme. On peut être solide sur trente ans et tomber en trois jours.",
+   "o": [
+    "Des fonds de pension vendaient leurs titres pour garantir leurs paris",
+    "Des touristes échangeaient leurs livres contre des euros en masse",
+    "Des retraités retiraient leur épargne aux guichets des banques",
+    "Des pays étrangers exigeaient d'être remboursés en or",
+    "Des entreprises refusaient de payer leurs impôts et leurs salaires en livres",
+    "Des banques prêtaient trop d'argent aux acheteurs de maisons",
+    "Des assureurs cessaient de couvrir les navires britanniques",
+    "Des salariés demandaient des hausses de salaire tous les mois"
+   ],
+   "q": "En septembre 2022, la Banque d'Angleterre vient en urgence au secours de la dette britannique. Quel engrenage voulait-elle casser ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Sur l'eau, ni colline ni immeuble ne freine le vent, donc une éolienne y tourne plus souvent à bonne puissance. L'énergie du vent grimpe avec le cube de sa vitesse : un vent deux fois plus rapide en contient huit fois plus. Le Danemark a ouvert le premier parc en mer dès 1991. En énergie, la question n'est pas seulement « combien ça coûte ? », mais « combien d'heures ça produit ? ».",
+   "o": [
+    "Le vent y est plus fort et plus régulier",
+    "L'eau de mer aide les pales à tourner",
+    "L'électricité y est stockée dans l'eau salée",
+    "Les câbles n'y perdent jamais d'énergie",
+    "Les machines n'y tombent presque jamais en panne",
+    "Le courant marin remplace le vent la nuit",
+    "La pêche y rapporte plus grâce aux pylônes",
+    "Aucune autorisation n'y est nécessaire"
+   ],
+   "q": "Installer une éolienne en mer coûte plus cher qu'à terre. Quel avantage attire quand même les électriciens ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Le charbon passait par des mines, des trains et des ports pleins de travailleurs. Une grève bien placée éteignait un pays, donc on écoutait les mineurs. Le pétrole jaillit loin, avec peu de monde, et coule dans des tuyaux ou des navires que l'on peut dérouter. Mitchell y voit une clé de la démocratie sociale puis de son recul. Des critiques trouvent la thèse trop mécanique : les partis et les idées ont compté aussi. Demande-toi toujours qui peut couper le robinet.",
+   "o": [
+    "Il devenait plus difficile de bloquer l'énergie d'un pays",
+    "Le pétrole demandait beaucoup plus de bras pour être extrait",
+    "Les mineurs sont devenus propriétaires de leurs puits",
+    "Le pétrole rendait les usines bien plus dangereuses",
+    "Les syndicats refusaient de défendre les chauffeurs",
+    "Le charbon était extrait par des salariés étrangers",
+    "Les grèves devenaient interdites dans toute l'Europe",
+    "Le pétrole coûtait trop cher pour les petites usines"
+   ],
+   "q": "Selon l'historien Timothy Mitchell, pourquoi le passage du charbon au pétrole a-t-il affaibli les ouvriers européens ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "On trace la ligne de la mine ou de la plantation jusqu'au bateau, au plus court. Relier deux colonies rivales n'intéressait personne. L'effet dure : commercer avec Paris ou Londres a longtemps été plus simple qu'avec le pays voisin. Les villes ont grandi autour de ces ports et de ces gares. Des économistes montrent que ces lignes attirent encore l'activité, même quand les trains ont disparu, par exemple au Ghana ou au Kenya. Une carte des transports dit pour qui un territoire a été organisé.",
+   "o": [
+    "À sortir les matières premières vers l'Europe",
+    "À relier entre elles les grandes villes africaines",
+    "À transporter les touristes vers les parcs",
+    "À préparer l'indépendance des futurs pays",
+    "À éviter les zones de forêt trop humides",
+    "À remplacer les fleuves pendant l'hiver",
+    "À unir les colonies françaises et anglaises",
+    "À apporter l'eau potable dans les déserts"
+   ],
+   "q": "Sur une carte de l'Afrique coloniale, beaucoup de voies ferrées partent d'un port et s'arrêtent dans l'intérieur. À quoi servaient-elles surtout ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Une pente gêne les routes, les champs et le commerce : c'est un handicap partout. Mais du XVe au XIXe siècle, les grottes et les hauteurs servaient aussi à guetter et à se cacher. Les régions plus plates ont été davantage pillées, et les chercheurs y trouvent encore moins de confiance et des institutions plus fragiles. L'effet est surtout net en Afrique, là où les traites ont frappé. Le même terrain peut donc aider ou nuire : la géographie agit à travers l'histoire.",
+   "o": [
+    "Le relief a protégé des habitants contre les razzias d'esclaves",
+    "Les montagnes africaines contiennent presque tout l'or du continent",
+    "Les colons ont surtout construit leurs écoles en altitude",
+    "Les routes de montagne y ont coûté moins cher qu'en plaine",
+    "Les pentes y sont plus faciles à cultiver que les plaines",
+    "Les frontières y suivent mieux le relief que les fleuves",
+    "Le tourisme de montagne y dépasse les autres revenus",
+    "Les plaines y ont toutes été noyées par des barrages"
+   ],
+   "q": "Dans le monde, un relief accidenté rend en général un pays plus pauvre. Pourquoi Nunn et Puga trouvent-ils un effet inverse en Afrique ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un secret s'use dès qu'on s'en sert. Si chaque convoi allemand coulait par miracle, Berlin aurait changé ses codes. Les Britanniques envoyaient donc souvent un avion « découvrir » la cible, pour offrir une explication banale. Il fallait parfois accepter une perte aujourd'hui pour garder l'avantage demain. Le secret a même tenu jusqu'en 1974, bien après la guerre. La règle vaut aussi pour un joueur de poker : savoir ne suffit pas, il faut cacher que l'on sait.",
+   "o": [
+    "Les Allemands auraient compris que leur code était cassé",
+    "Les messages arrivaient toujours après les combats",
+    "Les généraux préféraient presque toujours suivre leur intuition",
+    "Les Américains leur interdisaient de s'en servir",
+    "La traduction de l'allemand prenait trop de temps",
+    "Les informations étaient toutes volontairement fausses",
+    "Les lois de la guerre protégeaient ces messages",
+    "Les machines ne fonctionnaient que quelques jours"
+   ],
+   "q": "Pendant la guerre, les Britanniques lisent les messages allemands codés par Enigma. Pourquoi n'utilisent-ils pas toujours ce qu'ils apprennent ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Il fallait déplacer les rails, kilomètre après kilomètre, ou capturer assez de trains russes. Pendant ce temps, les blindés avançaient plus vite que l'essence et les obus. À l'automne, les munitions passaient avant les vêtements d'hiver, faute de wagons. Cet écartement datait des tsars, et protéger le pays n'en était sans doute pas la raison première. Mais il a servi de rempart. Les amateurs parlent de tactique, dit un vieux proverbe militaire, et les professionnels de logistique.",
+   "o": [
+    "Les rails soviétiques sont plus écartés que les siens",
+    "Les trains soviétiques roulent tous à l'électricité",
+    "Les gares soviétiques sont construites sous terre",
+    "Les ponts soviétiques sont trop bas pour laisser passer ses wagons",
+    "Les voies soviétiques sont réservées aux passagers",
+    "Les horaires soviétiques suivent un autre calendrier",
+    "Les locomotives allemandes ne montent pas les pentes",
+    "Les wagons allemands sont interdits par un traité"
+   ],
+   "q": "En 1941, l'armée allemande envahit l'URSS. Quel détail technique complique aussitôt son ravitaillement par train ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "C'est une règle « d'ordre public » : aucun contrat ne peut y toucher. Celui qui a un loyer à payer n'est pas vraiment libre de refuser. Et si un seul accepte moins, les autres devront suivre pour garder leur place. L'interdiction protège donc tout le groupe, pas seulement celui qui signe. Des économistes objectent qu'un minimum trop haut peut fermer la porte aux moins qualifiés ; le débat porte surtout sur le niveau. La liberté de signer suppose deux personnes capables de dire non.",
+   "o": [
+    "Son accord peut être arraché par le besoin de travailler",
+    "Son contrat devrait être validé par tous ses collègues",
+    "Son employeur paierait alors trop d'impôts à l'État",
+    "Son salaire appartient en partie aux caisses de la Sécurité sociale",
+    "Son diplôme fixe automatiquement ce qu'il doit gagner",
+    "Son accord ne compte qu'après dix ans d'ancienneté",
+    "Son syndicat est le seul à pouvoir signer un contrat",
+    "Son patron doit d'abord demander l'avis d'un juge"
+   ],
+   "q": "En France, pourquoi un salarié ne peut-il pas accepter par contrat d'être payé moins que le SMIC, même s'il est d'accord ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "La convention de 1984 contre la torture oblige à juger un suspect ou à l'extrader. Les juges britanniques en ont conclu qu'un ancien président n'était pas protégé pour ces faits. Pinochet a finalement été renvoyé chez lui en 2000 pour raison de santé, et il est mort en 2006 sans être condamné. Mais la peur a changé de camp : voyager devenait risqué. Les critiques y voient une justice qui vise surtout les faibles. Les défenseurs répondent qu'un début imparfait vaut mieux que rien.",
+   "o": [
+    "Certains crimes peuvent être jugés dans un autre pays",
+    "Un ancien chef d'État dépend du pays où il se fait soigner",
+    "L'Espagne garde une autorité sur ses anciennes colonies",
+    "Le Royaume-Uni pouvait juger tous les dictateurs du monde",
+    "L'ONU avait lancé un mandat d'arrêt contre tout son régime",
+    "Un visiteur étranger perd ses droits en quittant l'aéroport",
+    "Le Chili avait officiellement confié ses procès à l'Europe",
+    "Une dette impayée permet d'arrêter le dirigeant d'un pays"
+   ],
+   "q": "En 1998, l'ancien dictateur chilien Pinochet est arrêté à Londres à la demande d'un juge espagnol. Quelle idée juridique rend cela possible ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "La radio leur prenait des lecteurs et surtout de la publicité. Montrer qu'elle rendait les gens fous était donc tentant. Or, dans un sondage fait le soir même, environ 2 % des foyers interrogés écoutaient cette pièce. Il y a bien eu des gens effrayés, mais pas un pays entier dans la rue. Selon les chercheurs Pooley et Socolow, le mythe a survécu car il arrange tout le monde : il prouve que les médias sont tout-puissants. Quand un média raconte les dangers d'un autre, regarde qui y gagne.",
+   "o": [
+    "Ils voulaient discréditer la radio, leur rivale",
+    "Ils devaient cacher une vraie attaque militaire au pays",
+    "Ils étaient payés par l'auteur de l'émission",
+    "Ils croyaient eux aussi à une invasion",
+    "Ils cherchaient à vendre des postes de radio",
+    "Ils voulaient faire réélire le président",
+    "Ils avaient perdu l'enregistrement original",
+    "Ils espéraient attirer des touristes sur place"
+   ],
+   "q": "En 1938, la radio américaine diffuse « La Guerre des mondes ». Pourquoi les journaux ont-ils beaucoup exagéré la panique ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Un vote à la majorité serait gagné par le camp le plus nombreux ou le mieux organisé. Ici, l'algorithme regarde les votes passés, repère les points de vue, puis cherche ce qui convainc des deux côtés. On parle de système « de pont ». La limite : sur les sujets les plus clivants, l'accord vient rarement, ou trop tard, et beaucoup de notes restent cachées. L'idée dépasse ce réseau. Le même outil peut récompenser la colère ou l'accord : tout dépend de ce qu'on lui demande de compter.",
+   "o": [
+    "L'accord de gens qui d'habitude ne sont pas d'accord",
+    "La majorité simple de tous les votes reçus",
+    "L'avis d'un groupe de journalistes professionnels payés",
+    "Le nombre de partages du message corrigé",
+    "Le vote des comptes qui ont le plus d'abonnés",
+    "L'accord de l'auteur du message visé",
+    "La décision d'un modérateur tiré au sort",
+    "Le soutien des abonnés les plus anciens"
+   ],
+   "q": "Sur Twitter, devenu X, des utilisateurs ajoutent des notes sous les messages trompeurs. Quel vote rend une note visible par tous ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Une famille affamée qui mange sa vache n'a plus de bœufs pour labourer l'année suivante. L'interdit l'aide à résister à la tentation du court terme. La bouse sert d'engrais et de combustible pour la cuisine. Harris pense donc que des règles sacrées gardent parfois une sagesse pratique. Beaucoup d'indianistes le critiquent : il réduit une croyance profonde à un calcul, et l'histoire religieuse et politique a compté aussi. Devant une coutume étrange, cherche à quoi elle sert, sans croire que cela l'explique toute.",
+   "o": [
+    "Vivantes, elles donnent des bœufs, du lait et du combustible",
+    "Mortes, elles attiraient des tigres jusque dans les rues des villages",
+    "Leur viande se conservait trop mal dans un climat humide",
+    "Leur nombre servait à calculer l'impôt dû par le village",
+    "Elles étaient trop rares pour nourrir toute la population",
+    "Elles protégeaient les récoltes contre les oiseaux",
+    "Elles étaient réservées aux armées des princes",
+    "Leur cuir se vendait plus cher après une mort naturelle"
+   ],
+   "q": "Selon l'anthropologue Marvin Harris, pourquoi interdire de tuer les vaches a-t-il pu être utile aux paysans indiens ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Pour le shogun, un chrétien obéit aussi à Rome, donc à une autorité étrangère. Une grande révolte de paysans, en partie chrétiens, en 1637-1638, renforce cette peur. Les Portugais sont expulsés en 1639, et les Néerlandais sont enfermés sur un îlot de Nagasaki, Dejima. Le pays n'était pourtant pas totalement fermé : il échangeait avec la Chine et la Corée. Un pouvoir qui se ferme ne coupe pas tout, il choisit qui passe et il garde la clé.",
+   "o": [
+    "Les Néerlandais commerçaient sans chercher à convertir",
+    "Les Néerlandais avaient promis une armée au shogun",
+    "Les Portugais refusaient de vendre des armes à feu au shogun",
+    "Les Portugais avaient perdu toutes leurs colonies",
+    "Les Néerlandais parlaient mieux la langue japonaise",
+    "Les Néerlandais avaient adopté la religion locale",
+    "Les Portugais payaient leurs achats en fausse monnaie",
+    "Les Néerlandais étaient les seuls à avoir des navires"
+   ],
+   "q": "Au XVIIe siècle, le Japon chasse les Portugais mais garde un comptoir pour les Néerlandais. Qu'est-ce qui fait la différence ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Les plus pauvres vivaient de la pomme de terre qu'ils cultivaient. Quand la maladie la détruit, ils n'ont ni repas ni revenu, alors le grain part là où on le paie. En 1847, les importations dépassent pourtant les exportations, mais elles arrivent tard. Les historiens discutent encore de ce qu'un blocage des exportations aurait changé. Environ un million de personnes meurent. L'économiste Amartya Sen en a fait une idée générale : on peut mourir de faim à côté de la nourriture, faute de moyens pour l'obtenir.",
+   "o": [
+    "Les affamés n'avaient pas d'argent pour l'acheter",
+    "Les paysans ignoraient que l'on pouvait en manger",
+    "Les ports refusaient de décharger de la nourriture",
+    "Le grain irlandais était malade comme les pommes de terre",
+    "Les bateaux étaient attaqués avant leur arrivée",
+    "Les Irlandais exportaient pour payer une guerre",
+    "Le grain appartenait par traité à la France",
+    "Les récoltes de blé avaient été multipliées par dix"
+   ],
+   "q": "En 1847, en pleine famine, l'Irlande continue d'exporter du grain. Comment est-ce possible ?",
+   "t": "histoire"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Putnam parle en 1988 d'un jeu à deux tables. À la première, on discute avec l'étranger ; à la seconde, avec ses propres électeurs et élus. Des mains liées deviennent une arme : « moi, je voudrais bien, mais ils voteront non ». L'autre côté cède parfois plutôt que de tout perdre. Le risque est réel : en 1919, Wilson négocie le traité de Versailles, puis le Sénat américain le rejette. Une faiblesse visible peut donc servir de force, à condition d'être crédible.",
+   "o": [
+    "Il peut dire que son pays refusera de céder plus",
+    "Il peut faire signer le traité par quelqu'un d'autre",
+    "Il obtient plus de temps de parole pendant le sommet",
+    "Il est protégé contre l'espionnage de ses rivaux",
+    "Il peut changer d'avis sans que personne le sache",
+    "Il reçoit l'aide des parlements des autres pays",
+    "Il n'a plus besoin de publier ce qu'il a signé",
+    "Il peut faire payer la négociation par ses députés"
+   ],
+   "q": "Selon le politologue Robert Putnam, pourquoi un dirigeant peut-il gagner à avoir un parlement difficile quand il négocie un traité ?",
+   "t": "geo"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "On t'attire avec l'objet, puis on se rattrape sur ce que tu devras racheter. Une fois l'imprimante chez toi, changer de marque coûte cher : tu es captif. Les consoles de jeu et les machines à café à capsules suivent souvent la même logique. Les fabricants ajoutent parfois des puces pour bloquer les cartouches concurrentes, ce qui finit devant les tribunaux. Le bon réflexe : calcule le coût sur toute la durée de vie, pas le prix affiché.",
+   "o": [
+    "Le fabricant gagne surtout sur les cartouches",
+    "Elles sont fabriquées avec des pièces usées",
+    "L'État rembourse une partie de leur prix",
+    "Elles sont louées et non vraiment vendues",
+    "Leur prix baisse quand le papier augmente",
+    "Les magasins ont le devoir de les vendre à perte",
+    "Elles servent de publicité aux ordinateurs",
+    "Les fabricants ne paient pas leur transport"
+   ],
+   "q": "Pourquoi certaines imprimantes sont-elles vendues si peu cher ?",
+   "t": "eco"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Ces gaz, les CFC, servaient aux frigos et aux aérosols, et une poignée de groupes chimiques les fabriquaient. L'un des plus gros, DuPont, a fini par soutenir l'accord, car il pouvait vendre les remplaçants. Le traité de Montréal aidait aussi les pays pauvres à payer. Le CO2, lui, vient du transport, du chauffage, des usines et des champs : presque tout le monde en émet. Un problème mondial se règle mieux quand il y a peu d'acteurs, une solution prête et des gagnants puissants.",
+   "o": [
+    "Peu d'usines en produisaient et des remplaçants existaient",
+    "Le trou dans la couche d'ozone était visible à l'œil nu",
+    "Les pays pauvres n'avaient pas été invités à le signer",
+    "Ces gaz disparaissaient de l'air au bout de quelques jours",
+    "Les océans absorbaient ces gaz bien mieux que le CO2",
+    "Les scientifiques étaient déjà tous d'accord depuis un siècle",
+    "Une taxe mondiale avait déjà été votée par l'ONU",
+    "Ces gaz ne servaient que dans l'industrie militaire"
+   ],
+   "q": "Le traité de 1987 contre les gaz qui abîment la couche d'ozone a très bien marché. Qu'est-ce qui l'a rendu plus facile que la lutte contre le CO2 ?",
+   "t": "sciences"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Les récipients n'avaient pas de taille standard, donc il fallait calculer vite leur volume. On l'apprenait à l'école, avec des manuels de calcul. Le peintre Piero della Francesca en a même écrit un, et ses personnages ressemblent à des cylindres et à des cônes. Baxandall parle de « l'œil d'une époque » : on regarde avec ce que son métier et sa société ont entraîné. Certains lui reprochent de trop généraliser depuis une petite élite. Demande-toi ce que les écrans, eux, apprennent à ton œil.",
+   "o": [
+    "Estimer à l'œil le contenu d'un tonneau",
+    "Reconnaître les fausses pièces au toucher",
+    "Lire des contrats écrits en latin d'Église",
+    "Comparer les étoffes à la lumière du soir",
+    "Dessiner les plans de ses propres navires",
+    "Marchander longtemps le prix des épices",
+    "Mémoriser les visages de ses débiteurs",
+    "Peser les métaux précieux sur une balance"
+   ],
+   "q": "Selon l'historien Michael Baxandall, quelle habitude de marchand aidait un Italien du XVe siècle à apprécier les volumes d'un tableau ?",
+   "t": "arts"
+  }
+ ]
+}

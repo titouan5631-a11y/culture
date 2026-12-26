@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "USDA, rapport WASDE, décembre 2026 (en anglais)",
+     "u": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.pdf"
+    },
+    {
+     "n": "OCDE : les réserves de céréales de la Chine (en anglais)",
+     "u": "https://www.oecd.org/en/publications/china-s-grain-reserves-price-support-and-import-policies-examining-the-medium-term-market-impacts-of-alternative-policy-scenarios_f813ed01-en.html"
+    }
+   ],
+   "tag": "Ressources",
+   "text": [
+    "Selon les prévisions du ministère américain de l'Agriculture de décembre 2026, elle aurait en réserve, à la fin de la campagne 2026-2027, environ 59 % du maïs stocké dans le monde, 54 % du riz et 42 % du blé. Elle abrite pourtant moins de 20 % de la population mondiale.",
+    "Ce sont des estimations : Pékin ne publie pas le détail de ses réserves. Une grande partie est achetée par l'État, qui la garde pour les mauvaises années et pour éviter les flambées de prix."
+   ],
+   "title": "La Chine détient à elle seule environ la moitié des stocks mondiaux de blé, de riz et de maïs",
+   "why": "En Chine, nourrir le pays est une question de sécurité nationale, et la grande famine de 1959-1961 a laissé une mémoire lourde. Conséquence cachée : quand on lit que « le monde a des réserves », la moitié n'est pas vraiment sur le marché. Des critiques accusent Pékin de stocker trop et de tendre les prix pour les pays pauvres. D'autres répondent que ce stock évite à la Chine d'acheter en panique à l'étranger pendant une crise, ce qui profite à tous."
+  },
+  {
+   "src": [
+    {
+     "n": "GPS.gov : la fin du brouillage volontaire (en anglais)",
+     "u": "https://gps.gov/selective-availability"
+    },
+    {
+     "n": "Agence spatiale européenne : pourquoi Galileo (en anglais)",
+     "u": "https://www.esa.int/Applications/Satellite_navigation/Galileo/Why_Europe_needs_Galileo"
+    }
+   ],
+   "tag": "Technologie",
+   "text": [
+    "Le GPS a été conçu pour les militaires. En 1983, après la destruction d'un avion de ligne sud-coréen égaré au-dessus de l'URSS, Ronald Reagan promet un accès civil gratuit. Mais le signal public est dégradé exprès : l'erreur atteint environ 100 mètres.",
+    "Le 1er mai 2000, Bill Clinton fait arrêter ce brouillage. La précision passe à quelques mètres, et la navigation en voiture devient vraiment pratique. Le système est aujourd'hui exploité par la Force spatiale des États-Unis."
+   ],
+   "title": "Le GPS est géré par l'armée américaine, qui a volontairement brouillé sa précision pour les civils jusqu'en 2000",
+   "why": "Un service gratuit peut être un outil de puissance : le monde entier s'est mis à dépendre d'une infrastructure tenue par un seul pays. C'est pour cela que l'Union européenne a construit Galileo, sous contrôle civil, et que la Russie et la Chine ont leurs propres satellites. Ton téléphone utilise souvent plusieurs systèmes à la fois. Certains voient dans ces copies un gaspillage de milliards. D'autres y voient une assurance, car ces signaux règlent aussi l'heure des réseaux électriques et des télécoms."
+  },
+  {
+   "src": [
+    {
+     "n": "The Conversation : quand on voulait abolir les passeports (en anglais)",
+     "u": "https://theconversation.com/when-world-leaders-thought-you-shouldnt-need-passports-or-visas-64847"
+    },
+    {
+     "n": "John Torpey, L'invention du passeport, Cambridge (en anglais)",
+     "u": "https://www.cambridge.org/core/books/invention-of-the-passport/sweeping-out-augeass-stable-the-nineteenthcentury-trend-toward-freedom-of-movement/441AF3DA302868CB677E73493C37825B"
+    }
+   ],
+   "tag": "Frontières",
+   "text": [
+    "À la fin du XIXe siècle, la plupart des pays d'Europe de l'Ouest n'exigeaient plus de passeport à leurs frontières. L'Empire russe et l'Empire ottoman étaient les grandes exceptions. En 1914, la France, l'Allemagne et l'Italie l'imposent pour surveiller espions et déserteurs.",
+    "La mesure devait être provisoire. En 1920, une conférence de la Société des Nations à Paris espère encore revenir à la liberté d'avant-guerre. En attendant, elle fixe un modèle commun : c'est l'ancêtre du passeport actuel."
+   ],
+   "title": "Avant 1914, on pouvait traverser une grande partie de l'Europe sans passeport",
+   "why": "Une mesure d'urgence survit souvent à l'urgence, car des administrations, des habitudes et des peurs se sont construites autour. La frontière contrôlée nous paraît naturelle, alors qu'elle est récente sous cette forme. Attention à ne pas idéaliser : les colonisés, les pauvres et, aux États-Unis, les Chinois étaient déjà freinés avant 1914. Pour les uns, le contrôle est devenu nécessaire avec les États-providence et les voyages de masse. Pour d'autres, il crée surtout une inégalité entre bons et mauvais passeports."
+  }
+ ]
+}
