@@ -1,0 +1,429 @@
+{
+ "qs": [
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Entre Brest et Strasbourg, le Soleil a près de 50 minutes d'écart. À cheval, personne ne s'en rendait compte. En train, c'est un casse-tête pour les correspondances, et un vrai danger quand deux convois partagent la même voie. Les compagnies ont donc imposé leur heure, puis les États ont suivi : la France unifie la sienne en 1891. Ce qui paraît naturel, comme « il est midi », est souvent une convention née d'un besoin technique. Quand un réseau s'étend, il oblige tout le monde à se mettre d'accord.",
+   "o": [
+    "Les horaires des chemins de fer",
+    "L'invention des montres de poche",
+    "Les ordres du pape aux églises",
+    "La durée du travail des paysans",
+    "Le début des écoles obligatoires",
+    "Les besoins des marchands de blé",
+    "Le passage au calendrier grégorien",
+    "Les horaires des premiers théâtres"
+   ],
+   "q": "Au début du XIXe siècle, chaque ville avait sa propre heure, réglée sur le Soleil. Qu'est-ce qui a poussé à adopter une heure commune ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Pour Durkheim, une société tient par des valeurs partagées, et le crime les blesse. La peine s'adresse donc surtout aux honnêtes gens : elle leur dit que la règle existe toujours. Il en tire une idée choquante : le crime est « normal », car aucune société n'y échappe, et réagir ensemble resserre les liens. Cela aide à comprendre pourquoi un fait divers peut passionner un pays entier. D'autres, comme Foucault, voient plutôt dans la peine un outil de contrôle. Demande-toi toujours à qui parle vraiment une sanction.",
+   "o": [
+    "À réaffirmer les valeurs du groupe",
+    "À rembourser les pertes de la victime",
+    "À isoler les individus les plus dangereux",
+    "À enrichir l'État grâce aux amendes payées",
+    "À faire peur aux futurs criminels isolés",
+    "À rééduquer le coupable par le travail",
+    "À occuper les juges et les policiers",
+    "À satisfaire la vengeance des familles"
+   ],
+   "q": "Selon le sociologue Émile Durkheim, à quoi sert surtout la punition d'un crime, au-delà du coupable ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Une activité choisie pour le plaisir est devenue un travail payé : sans paiement, elle perd son intérêt. Les enfants récompensés par surprise, eux, n'ont pas changé. Ce n'est donc pas le cadeau qui gêne, c'est le marché conclu avant. L'effet dépend du contexte, et les chercheurs débattent encore de son ampleur : pour une tâche ennuyeuse, une récompense peut très bien aider. Avant de payer quelqu'un pour agir, demande-toi s'il ne le faisait pas déjà avec envie.",
+   "o": [
+    "Ils dessinent moins que les autres enfants",
+    "Ils dessinent deux fois plus qu'auparavant",
+    "Ils réclament un diplôme encore plus beau",
+    "Ils dessinent mieux, mais beaucoup plus lentement",
+    "Ils refusent de prêter leurs feutres aux autres",
+    "Ils se mettent à copier les dessins des adultes",
+    "Ils oublient complètement l'expérience et le diplôme",
+    "Ils dessinent autant que les autres enfants"
+   ],
+   "q": "En 1973, des chercheurs promettent un diplôme à des enfants qui aiment déjà dessiner, s'ils dessinent. Que se passe-t-il deux semaines plus tard, sans récompense ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "C'est l'« illusion de profondeur explicative », décrite par Rozenblit et Keil en 2002. On confond savoir utiliser une chose et savoir comment elle marche. L'illusion touche aussi les sujets politiques : quand on demande d'expliquer un impôt en détail, beaucoup se découvrent moins sûrs. Une étude de 2013 concluait même que cela rendait plus modéré, mais des essais plus récents ne retrouvent pas ce point. Pour toi, c'est une méthode de révision gratuite : ferme le cours et explique-le à voix haute.",
+   "o": [
+    "Ils baissent la note donnée à leur savoir",
+    "Ils deviennent encore plus sûrs d'eux qu'avant",
+    "Ils accusent la question d'être mal posée",
+    "Ils se trompent, mais ne changent pas d'avis",
+    "Ils réussissent presque tous sans difficulté",
+    "Ils préfèrent demander l'avis d'un ingénieur",
+    "Ils expliquent mieux que de vrais spécialistes",
+    "Ils refusent de répondre aux questions suivantes"
+   ],
+   "q": "Des gens affirment bien comprendre une fermeture éclair. On leur demande alors d'expliquer, étape par étape, comment elle marche. Que se passe-t-il ensuite ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "C'est la « règle d'évitement ». Un magistrat entouré de cousins et d'amis risque de servir son clan avant l'empereur, ou de bâtir un fief. On le déplaçait aussi au bout de quelques années. Le prix à payer est élevé : arrivé sans connaître les gens ni parfois leur dialecte, il dépendait des employés locaux, qui restaient en place et détenaient le vrai savoir. Tout État affronte ce choix : un agent proche du terrain est bien informé mais influençable, un agent venu d'ailleurs est neutre mais un peu aveugle.",
+   "o": [
+    "Pour l'empêcher de favoriser ses proches",
+    "Pour lui faire découvrir tout le pays",
+    "Pour l'éloigner des tombes de ses ancêtres",
+    "Pour obliger les familles à payer un impôt",
+    "Pour que chaque province parle la même langue",
+    "Pour réserver les bons postes aux militaires",
+    "Pour éviter qu'il ne prépare les examens",
+    "Pour remplacer les nobles par des marchands"
+   ],
+   "q": "Dans la Chine impériale, un magistrat ne pouvait pas être nommé dans sa province d'origine. Pourquoi ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Dans un régime parlementaire, une crise se règle : l'assemblée renverse le chef du gouvernement et on repart. Dans un régime présidentiel, chacun a son propre vote et un mandat fixe. En cas de blocage, personne n'a le dernier mot, et l'armée peut se présenter en arbitre. Linz pensait à l'Amérique latine, notamment au Chili de 1973. José Antonio Cheibub répond que ces pays étaient surtout exposés aux coups d'État par leur histoire militaire. Une bonne règle prévoit la sortie de crise, pas seulement les jours tranquilles.",
+   "o": [
+    "Président et assemblée se disent tous deux élus du peuple",
+    "Le président y est toujours choisi par les chefs de l'armée",
+    "Les électeurs votent trop souvent et finissent par s'abstenir",
+    "Les juges n'ont jamais le droit d'y contrôler les lois",
+    "Le président peut y être renversé à tout moment par un vote",
+    "Les partis politiques y sont en général interdits",
+    "Les ministres y sont élus un par un par la population",
+    "Les régions y refusent presque toujours de payer l'impôt"
+   ],
+   "q": "Selon le politologue Juan Linz, quelle faiblesse cachée rend les régimes présidentiels plus fragiles que les régimes parlementaires ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Si un emprunteur sur vingt ne rembourse pas, les dix-neuf autres doivent couvrir la perte. Le taux est donc en partie le prix du risque. Conséquence injuste : ceux qui ont le moins d'argent paient souvent leur crédit plus cher, ce qui les fragilise encore. Les États vivent la même chose : un pays qui inquiète emprunte plus cher, donc sa dette grossit, donc il inquiète davantage. À l'inverse, si on te promet un placement très rentable, le risque est caché quelque part.",
+   "o": [
+    "Pour compenser les prêts jamais remboursés",
+    "Parce que la loi fixe un taux par métier",
+    "Pour l'encourager à emprunter davantage",
+    "Parce que ses billets valent moins cher",
+    "Pour payer les impôts qu'il doit à l'État",
+    "Parce qu'il rembourse toujours plus vite",
+    "Pour récompenser les clients les plus fidèles",
+    "Parce que son dossier contient plus de pages"
+   ],
+   "q": "Pourquoi une banque demande-t-elle un taux d'intérêt plus élevé à un emprunteur jugé risqué ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Chacun augmentait ses prix parce qu'il s'attendait à ce que les autres le fassent. L'URV, lancée en mars, valait à peu près un dollar et n'existait qu'en chiffres : on y affichait prix et salaires, mais on payait avec l'ancienne monnaie. Peu à peu, les gens ont vu des prix qui ne bougeaient plus. Le 1er juillet, l'URV est devenue une vraie monnaie, le real. Il fallait aussi de la rigueur budgétaire et des taux élevés. Une monnaie est d'abord une croyance partagée, et parfois on peut la reconstruire.",
+   "o": [
+    "Une unité stable pour afficher les prix, sans billets",
+    "Un gel de tous les prix, surveillé par l'armée",
+    "Le remplacement de la monnaie par des pièces d'or",
+    "L'interdiction d'augmenter les salaires pendant dix ans",
+    "Une distribution de dollars à chaque famille brésilienne",
+    "La fermeture de toutes les banques pendant six mois",
+    "Un impôt spécial sur les magasins qui changent leurs prix",
+    "La vente du pétrole brésilien contre des francs suisses"
+   ],
+   "q": "Au début de 1994, le Brésil subit environ 40 % d'inflation par mois. Par quoi commence le plan qui va la casser ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Séparer l'aluminium de l'oxygène demande de l'électrolyse : il faut environ 14 000 kWh pour une tonne, soit plusieurs années de consommation d'un foyer hors chauffage. Il est donc plus rentable de déplacer le minerai par bateau que l'électricité. L'Islande, avec ses barrages et sa géothermie, exporte en réalité du courant sous forme de métal. Le revers, c'est la dépendance à quelques géants et des vallées noyées par les barrages. Pour comprendre où va une usine, cherche ce qui coûte le plus cher à transporter.",
+   "o": [
+    "Son électricité est abondante et bon marché",
+    "Ses ouvriers acceptent des salaires très bas",
+    "Ses volcans rejettent de l'aluminium déjà pur",
+    "Le froid est nécessaire pour refroidir le métal",
+    "Ses habitants achètent beaucoup d'aluminium",
+    "La loi européenne lui réserve cette industrie",
+    "Ses ports sont les plus proches des mines",
+    "Ses glaciers contiennent un minerai très rare"
+   ],
+   "q": "L'Islande n'a pas de mine de bauxite, le minerai de l'aluminium. Pourquoi abrite-t-elle pourtant de grandes usines d'aluminium ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Une turbine de centrale est une masse de centaines de tonnes qui tourne au rythme du réseau. Si une centrale tombe en panne, son élan continue de fournir un peu d'énergie pendant quelques secondes : assez pour que les secours démarrent. Les panneaux passent par de l'électronique et n'ont pas cet élan. Ce n'est pas une fatalité : batteries rapides, volants d'inertie ou onduleurs spéciaux peuvent jouer ce rôle. Mais il faut les prévoir et les payer. Remplacer une technique, c'est aussi remplacer les services invisibles qu'elle rendait.",
+   "o": [
+    "L'élan qui freine les variations brutales",
+    "La possibilité d'exporter du courant la nuit",
+    "Le droit de vendre à des prix différents",
+    "La capacité de transporter à haute tension",
+    "Le moyen de mesurer ce que chacun consomme",
+    "La couleur stable de la lumière des lampes",
+    "L'isolation des câbles contre la foudre",
+    "Le refroidissement des lignes par la vapeur"
+   ],
+   "q": "Que perd un réseau électrique quand des panneaux solaires remplacent les grosses turbines des centrales classiques ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Les navires entre l'océan Indien et la Chine passent presque tous par le détroit de Malacca, juste à côté. Les Britanniques y ont ouvert un port en 1819 pour cette raison. Mais la position ne suffit pas : d'autres villes de la région en profitaient aussi. Singapour a ajouté des ports très efficaces, une administration peu corrompue et beaucoup d'éducation, avec un pouvoir autoritaire en contrepartie. La géographie distribue les cartes, elle ne joue pas la partie.",
+   "o": [
+    "Elle borde une grande route maritime",
+    "Elle possède les plus hautes montagnes d'Asie",
+    "Elle contrôle les sources d'un grand fleuve",
+    "Elle est protégée par un vaste désert",
+    "Elle a le climat le plus froid de la région",
+    "Elle est reliée par train à toute l'Europe",
+    "Elle se trouve au centre du continent africain",
+    "Elle cache d'immenses mines de diamants"
+   ],
+   "q": "Singapour n'a presque ni terres agricoles ni pétrole dans son sol. Quel atout géographique a aidé à sa réussite ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Au Crétacé, une mer peu profonde a déposé de la craie, qui a donné une terre noire et riche, la Black Belt. Au XIXe siècle, les planteurs y ont installé le coton, et donc un très grand nombre d'esclaves. Beaucoup de leurs descendants y vivent encore, et les Noirs américains votent surtout démocrate depuis les années 1960. Le sol n'a rien décidé seul : sans l'esclavage puis la lutte pour les droits civiques, cette carte n'existerait pas. Une carte électorale peut cacher une carte géologique.",
+   "o": [
+    "Son sol fertile a attiré le coton, donc l'esclavage",
+    "Son sable a attiré les touristes venus du nord du pays",
+    "Ses fossiles ont fait venir beaucoup d'universités",
+    "Son sel a créé une industrie aux syndicats puissants",
+    "Son pétrole a enrichi des familles venues d'Europe",
+    "Ses marécages ont repoussé les routes et les colons",
+    "Ses ports ont accueilli les immigrés du XXe siècle",
+    "Ses falaises ont longtemps servi de frontière militaire"
+   ],
+   "q": "Dans le sud des États-Unis, une bande de comtés vote depuis des décennies autrement que ses voisins. Elle suit le rivage d'une mer disparue il y a des millions d'années. Quel est le lien ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "La ligne a rempli une partie de sa mission : elle a dissuadé l'attaque frontale. Les Allemands ont donc percé à Sedan, à travers les Ardennes, une forêt jugée difficile pour des chars et peu défendue. Les meilleures troupes alliées, elles, étaient parties vers la Belgique et ont été encerclées. L'idée reçue d'un mur inutile est donc trop simple : c'est le plan autour du mur qui a échoué. Une défense très forte à un endroit indique surtout à l'adversaire où ne pas aller.",
+   "o": [
+    "Les Allemands sont passés plus au nord, par les Ardennes",
+    "Les canons de la ligne étaient tournés vers la France",
+    "Les soldats français l'avaient quittée avant la guerre",
+    "Les bombes allemandes l'ont détruite en une seule nuit",
+    "Les Britanniques avaient demandé qu'elle soit démontée",
+    "Les Allemands ont creusé de longs tunnels sous ses forts",
+    "Les Allemands ont débarqué par surprise en Bretagne",
+    "Les plans de la ligne avaient été vendus à l'Italie"
+   ],
+   "q": "En 1940, pourquoi la ligne Maginot n'a-t-elle pas empêché l'invasion de la France ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Boyd parle de la boucle « observer, s'orienter, décider, agir ». Celui qui la parcourt plus vite oblige l'autre à répondre à une situation déjà dépassée. Il s'appuyait notamment sur la guerre de Corée, où des avions américains offraient une meilleure vue et passaient plus vite d'une manœuvre à l'autre. Ses idées ont influencé l'armée, puis les entreprises. Des historiens trouvent le modèle trop simple : la masse et la logistique comptent aussi. L'idée utile reste celle-ci : la vitesse d'adaptation vaut parfois plus que la force.",
+   "o": [
+    "S'adapter plus vite que l'adversaire",
+    "Posséder toujours l'arme la plus lourde",
+    "Attendre que l'ennemi attaque en premier",
+    "Suivre le plan de départ sans en dévier",
+    "Concentrer les décisions chez un seul chef",
+    "Garder toutes ses troupes loin du front",
+    "Négocier pendant toute la durée du combat",
+    "Copier exactement les méthodes de l'ennemi"
+   ],
+   "q": "Selon le pilote et stratège américain John Boyd, qu'est-ce qui donne surtout l'avantage dans un combat ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Ce n'est pas un troisième procès : on n'y réentend pas les témoins et on ne rediscute pas des preuves. Si la loi a été mal appliquée, la Cour casse la décision et renvoie en général l'affaire devant d'autres juges. Son vrai rôle dépasse le cas jugé. Avec des dizaines de cours d'appel, la même loi pourrait être comprise différemment à Lille et à Marseille. Une cour unique au sommet garantit que la règle reste la même pour tous. C'est aussi pour cela que ses arrêts sont lus par tous les juristes.",
+   "o": [
+    "Si les juges ont correctement appliqué la loi",
+    "Si les témoins ont bien dit toute la vérité",
+    "Si la peine correspond à l'opinion publique",
+    "Si la loi elle-même respecte la Constitution",
+    "Si l'accusé regrette sincèrement son acte",
+    "Si de nouvelles preuves ont été découvertes",
+    "Si la victime est satisfaite du jugement",
+    "Si la police a dépensé trop pour l'enquête"
+   ],
+   "q": "En France, après un procès et un appel, on peut saisir la Cour de cassation. Que vérifie-t-elle ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Dans un livre de 1970, Calabresi déplace la question : au lieu de chercher seulement le fautif, il demande qui peut réduire les accidents futurs au moindre coût. Pour une machine dangereuse, c'est souvent le fabricant : un capot de sécurité coûte moins cher que l'attention parfaite de milliers d'ouvriers. Faire payer cet acteur le pousse à agir. Des critiques répondent que la justice doit d'abord réparer un tort, pas optimiser des coûts. Une règle de droit ne juge pas que le passé, elle fabrique des comportements.",
+   "o": [
+    "Celui qui pouvait l'éviter au moindre coût",
+    "Celui qui possède le plus d'argent sur son compte",
+    "Celui qui a été blessé le moins gravement",
+    "Celui qui a appelé les secours en dernier",
+    "L'État, quel que soit le type d'accident",
+    "Celui dont la faute morale est la plus lourde",
+    "Toutes les personnes présentes, à parts égales",
+    "Celui qui n'avait pas pris d'assurance privée"
+   ],
+   "q": "Selon le juriste Guido Calabresi, qui la loi devrait-elle faire payer après un accident, pour que la société y gagne le plus ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "La pression est rarement un ordre direct. Un rédacteur sait qui paie, et il peut renoncer de lui-même à une enquête : c'est l'autocensure, presque impossible à prouver. Le problème existe aussi avec un propriétaire puissant ou une subvention de l'État. Aucun financement n'est neutre, même l'abonnement, qui pousse à plaire à ses lecteurs. La vraie protection est d'avoir beaucoup de payeurs différents, pour pouvoir en fâcher un. Devant une information, demande qui la finance, et ce qui n'est pas dit.",
+   "o": [
+    "Il hésite à publier ce qui les fâcherait",
+    "Il doit imprimer beaucoup plus de pages",
+    "Il n'a plus le droit d'embaucher des jeunes",
+    "Il doit donner le nom de tous ses lecteurs",
+    "Il est obligé de soutenir le gouvernement",
+    "Il ne peut plus augmenter son prix de vente",
+    "Il doit partager ses articles avec ses rivaux",
+    "Il perd le droit de publier des photographies"
+   ],
+   "q": "Pourquoi un journal qui dépend surtout de quelques gros annonceurs peut-il perdre une partie de sa liberté ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Kurt et Gladys Lang avaient placé des observateurs dans la foule et d'autres devant l'écran. Dans la rue, beaucoup attendaient, voyaient passer la voiture un instant et repartaient déçus. À la télévision, les gros plans, l'enchaînement des images et le commentaire donnaient un triomphe continu. Personne n'avait menti : choisir un cadre suffit à changer l'événement. Pire, on filme souvent ce qu'on s'attend à voir. Devant une image de foule, demande-toi toujours ce qu'il y a à côté du cadre.",
+   "o": [
+    "L'événement semble bien plus exaltant à l'écran",
+    "Les téléspectateurs s'ennuient plus que la foule",
+    "La télévision montre exactement la même chose",
+    "La foule est surtout venue pour protester",
+    "Les images ont été tournées dans une autre ville",
+    "Les téléspectateurs ne reconnaissent pas le général",
+    "La foule est dix fois plus nombreuse qu'annoncé",
+    "Les commentateurs se moquent du défilé en direct"
+   ],
+   "q": "En 1951, Chicago fête le général MacArthur. Deux sociologues comparent la foule sur place et la retransmission télévisée. Que découvrent-ils ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Des fidèles donnent des terres contre des prières pour leur salut. Chez un seigneur, un domaine se divise entre héritiers, se vend ou se perd. Un monastère, lui, ne meurt pas et n'a pas d'enfants légitimes : ce qui entre ne ressort presque plus. Les rois ont réagi, car ces terres échappaient en partie à leurs taxes ; l'Angleterre limite ces dons dès 1279. Plus tard, saisir ces biens tentera Henri VIII ou la Révolution française. Une organisation immortelle accumule presque sans le vouloir, et c'est vrai aussi des entreprises.",
+   "o": [
+    "Ils reçoivent des dons et n'ont pas d'héritiers",
+    "Ils gagnent beaucoup de batailles contre les seigneurs",
+    "Ils découvrent des mines d'or sous leurs jardins",
+    "Ils obligent les paysans à devenir tous moines",
+    "Ils achètent des terres avec l'argent des croisés",
+    "Ils reçoivent un village à chaque nouveau pape",
+    "Ils sont les seuls à connaître l'agriculture",
+    "Ils louent leurs armées aux rois les plus riches"
+   ],
+   "q": "Au Moyen Âge, pourquoi les terres des monastères ont-elles tendance à grandir siècle après siècle ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Un groupe offre de l'entraide et de la chaleur, et certains voudraient en profiter sans rien donner : ce sont les passagers clandestins. Un interdit alimentaire, un vêtement ou des heures de prière coûtent cher à celui qui fait semblant. Ceux qui restent sont motivés, donc le groupe vaut davantage pour chacun. Iannaccone précise qu'au-delà d'un certain point, l'exigence fait fuir. Des critiques jugent l'analyse trop comptable et rappellent le rôle de la foi. Le mécanisme éclaire aussi des clubs, des gangs ou des unités d'élite.",
+   "o": [
+    "L'effort demandé écarte les profiteurs",
+    "La peur empêche toujours les membres de partir",
+    "Les règles strictes attirent les plus riches",
+    "Les États leur versent davantage d'argent public",
+    "Leurs chefs sont en général mieux formés",
+    "Leurs membres n'ont aucun contact avec l'extérieur",
+    "Leurs croyances sont plus simples à comprendre",
+    "Leurs lieux de culte coûtent moins à entretenir"
+   ],
+   "q": "Selon l'économiste Laurence Iannaccone, pourquoi des groupes religieux aux règles très exigeantes sont-ils souvent plus solides que les autres ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Un fantassin grec devait payer son bouclier et sa lance, ce qui réservait le combat aux citoyens aisés. Une trière demande environ 170 rameurs, et ramer n'exige aucun équipement. La sécurité de la cité repose donc sur les plus modestes, qui peuvent réclamer leur part de pouvoir. Un auteur antique hostile à la démocratie, surnommé le « Vieil Oligarque », faisait déjà ce lien. Attention : les femmes, les esclaves et les étrangers restaient exclus. Pour savoir qui obtient des droits, regarde souvent de qui l'État a besoin pour se défendre.",
+   "o": [
+    "La cité dépend des citoyens pauvres qui rament",
+    "Les marins rapportent des lois des pays étrangers",
+    "Les amiraux sont trop occupés pour gouverner",
+    "Les navires servent de bureaux de vote mobiles",
+    "Les riches sont envoyés en mer et perdent leurs droits",
+    "Les esclaves deviennent citoyens après un voyage",
+    "La flotte transporte les électeurs des villes voisines",
+    "Les pirates vaincus financent les tribunaux de la cité"
+   ],
+   "q": "Au Ve siècle avant J.-C., pourquoi la puissance navale d'Athènes renforce-t-elle sa démocratie ?",
+   "t": "histoire"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "À l'Assemblée générale de l'ONU, Tuvalu a une voix, comme l'Inde. Et chaque île habitée donne droit à une zone économique de 200 milles : Kiribati, avec environ 120 000 habitants, contrôle une zone de mer plus vaste que toute l'Inde. Il y a du thon, peut-être des minerais, et des emplacements utiles pour surveiller l'océan. Ces États en jouent pour obtenir des aides et une voix sur le climat. Leur faiblesse, c'est d'être peu nombreux à négocier. Un petit pays pèse quand il possède une chose que les grands ne peuvent pas fabriquer.",
+   "o": [
+    "Ils ont une voix à l'ONU et d'immenses zones de mer",
+    "Ils possèdent les plus grandes armées de la région",
+    "Ils ont le droit de veto au Conseil de sécurité",
+    "Ils abritent les principales Bourses du monde",
+    "Ils fabriquent la majorité des navires de guerre",
+    "Ils fixent ensemble le prix mondial du pétrole",
+    "Ils sont les premiers clients de l'industrie chinoise",
+    "Ils dirigent à tour de rôle la Banque mondiale"
+   ],
+   "q": "Pourquoi de grandes puissances courtisent-elles des États du Pacifique à peine peuplés, parfois de 10 000 habitants ?",
+   "t": "geo"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Le travail à la chaîne est épuisant et monotone : en 1913, la rotation du personnel atteint environ 370 %, donc il faut sans cesse recruter et former. Avec 5 dollars, les ouvriers ont quelque chose à perdre et restent. Les économistes parlent de « salaire d'efficience » : payer plus que nécessaire peut rapporter. L'idée que Ford voulait surtout créer des clients pour ses voitures est très exagérée. Il y avait aussi des conditions : des inspecteurs contrôlaient la vie privée des ouvriers. Un salaire n'achète pas que du temps, il achète de l'engagement.",
+   "o": [
+    "Les ouvriers quittent l'usine sans arrêt",
+    "Les ouvriers n'ont pas de quoi s'acheter une Ford",
+    "Une loi impose un salaire minimum dans tout le pays",
+    "Les voitures ne se vendent plus depuis un an",
+    "Les syndicats occupent l'usine depuis des mois",
+    "La guerre en Europe a pris tous ses ouvriers",
+    "Les banques refusent de prêter à l'entreprise",
+    "Ses rivaux paient déjà tous 5 dollars par jour"
+   ],
+   "q": "En 1914, Henry Ford double presque la paie de ses ouvriers, à 5 dollars par jour. Quel problème cherche-t-il d'abord à régler ?",
+   "t": "eco"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "En 1961, le météorologue Edward Lorenz relance un calcul en arrondissant un peu un nombre, et obtient au bout de quelque temps une météo totalement différente. L'atmosphère obéit à des lois connues, mais elle amplifie les erreurs : au-delà d'environ deux semaines, la prévision au jour le jour perd son sens. Le climat, lui, est une moyenne, et reste prévisible : on ignore le temps du 14 juillet, mais on sait qu'il fera plus chaud qu'en janvier. Un système peut suivre des règles exactes et rester imprévisible.",
+   "o": [
+    "De minuscules erreurs de mesure finissent par grossir",
+    "Les lois de l'atmosphère changent chaque semaine",
+    "Les satellites ne survolent jamais les océans",
+    "Les pays refusent de partager leurs relevés météo",
+    "Les nuages se déplacent sans obéir à la physique",
+    "Les ordinateurs ne savent pas calculer les vents",
+    "Le Soleil envoie une énergie tirée au hasard",
+    "Les météorologues gardent ces prévisions secrètes"
+   ],
+   "q": "Même avec des ordinateurs énormes, pourquoi ne sait-on pas prévoir le temps précis qu'il fera dans un mois ?",
+   "t": "sciences"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "L'architecture est l'art qu'on ne peut pas éviter : on marche dedans. Devant une façade démesurée, chacun se sent minuscule, et le pouvoir paraît éternel. Hitler rêvait d'une salle pour 180 000 personnes à Berlin, et Ceaușescu a fait raser des quartiers de Bucarest pour son palais. Ces places servent aussi à mettre en scène des foules bien rangées. Les démocraties bâtissent parfois grand elles aussi, donc la taille ne prouve rien toute seule. Demande plutôt : ce lieu est-il fait pour que les gens l'utilisent, ou pour qu'ils admirent le pouvoir ?",
+   "o": [
+    "Pour que l'individu se sente petit face à l'État",
+    "Pour réduire le prix des logements en ville",
+    "Pour imiter les maisons des paysans du pays",
+    "Pour que les habitants se réunissent librement",
+    "Pour économiser les matériaux de construction",
+    "Pour cacher leur richesse aux pays étrangers",
+    "Pour protéger la population des tremblements de terre",
+    "Pour offrir du travail aux architectes étrangers"
+   ],
+   "q": "Pourquoi des régimes autoritaires aiment-ils construire des bâtiments gigantesques et des places immenses ?",
+   "t": "arts"
+  }
+ ]
+}

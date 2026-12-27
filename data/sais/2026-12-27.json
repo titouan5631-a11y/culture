@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "ILOSTAT : l'informalité est partout (en anglais)",
+     "u": "https://ilostat.ilo.org/blog/decent-work-reality-check-informality-is-everywhere/"
+    },
+    {
+     "n": "OIT, communiqué du rapport de 2018 (en anglais)",
+     "u": "https://www.ilo.org/resource/news/more-60-cent-worlds-employed-population-are-informal-economy"
+    }
+   ],
+   "tag": "Travail",
+   "text": [
+    "Selon l'Organisation internationale du travail, près de 58 % des travailleurs de la planète occupent un emploi informel : pas de vrai contrat, ou un travail qui échappe en pratique au droit du travail, à l'impôt et à la protection sociale. Cela représente environ 2 milliards de personnes.",
+    "Ce sont des paysans, des vendeurs de rue, des employés de maison, mais aussi des salariés non déclarés d'entreprises officielles. En Afrique, l'OIT estimait cette part à près de 86 % en 2018."
+   ],
+   "title": "Plus de la moitié des travailleurs du monde ont un emploi informel, sans vraie protection",
+   "why": "Le CDI avec retraite et congés n'est pas la norme mondiale, c'est plutôt une exception. Un État qui ne voit pas ses travailleurs peut difficilement les taxer, donc il manque d'argent pour les écoles et les hôpitaux, et les gens ont peu de raisons de se déclarer. Pour l'économiste Hernando de Soto, le problème vient surtout de démarches trop lourdes. D'autres répondent que beaucoup de ces emplois sont juste de la survie, et que simplifier la paperasse ne suffit pas."
+  },
+  {
+   "src": [
+    {
+     "n": "Code des États-Unis, titre 48, chapitre 8 (en anglais)",
+     "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title48/html/USCODE-2023-title48-chap8.htm"
+    },
+    {
+     "n": "Asia-Pacific Journal : la question d'Olohega (en anglais)",
+     "u": "https://apjjf.org/2021/19/Polk.html"
+    }
+   ],
+   "tag": "Ressources",
+   "text": [
+    "Au XIXe siècle, le guano, ces fientes accumulées, est un engrais très recherché. Le Guano Islands Act du 18 août 1856 prévoit qu'un citoyen américain qui en découvre sur une île sans maître et inoccupée peut en prendre possession. Le président peut alors la considérer comme liée aux États-Unis.",
+    "Des dizaines d'îles ont été réclamées ainsi, et la plupart des demandes ont été abandonnées. Mais le texte figure toujours dans le code américain, et Washington garde quelques îlots, comme Baker, Howland ou Navassa, que Haïti revendique."
+   ],
+   "title": "Une loi américaine de 1856 permet de rattacher des îles aux États-Unis si l'on y trouve des fientes d'oiseaux",
+   "why": "On imagine les empires bâtis par des armées, alors qu'ils avancent aussi par des intérêts privés et un texte de loi. C'est l'un des premiers pas des États-Unis hors de leur continent, quarante ans avant la guerre contre l'Espagne. Le guano a perdu de sa valeur, mais ces cailloux en ont gagné une autre : pistes d'avion, puis immenses zones maritimes. Une ressource peut disparaître et laisser une frontière derrière elle."
+  },
+  {
+   "src": [
+    {
+     "n": "Résolution 50/52 de l'Assemblée générale, 1995 (en anglais)",
+     "u": "https://hrlibrary.umn.edu/resolutions/50/52GA1995.html"
+    },
+    {
+     "n": "ONU Info : le sommet mondial de 2005 (en anglais)",
+     "u": "https://news.un.org/en/story/2005/09/153022"
+    }
+   ],
+   "tag": "Droit",
+   "text": [
+    "Écrite en 1945 par les pays en guerre contre l'Axe, la Charte contient des clauses sur les « États ennemis » aux articles 53, 77 et 107. Elles prévoyaient des exceptions aux règles normales sur l'usage de la force contre ces pays.",
+    "L'Assemblée générale les a jugées dépassées dès 1995, et les dirigeants du monde ont décidé en 2005 de supprimer ces mentions. Le texte n'a pourtant pas été modifié, alors que l'Allemagne et le Japon sont membres de l'ONU depuis des décennies."
+   ],
+   "title": "La Charte de l'ONU parle encore d'« États ennemis », une formule qui visait l'Allemagne et le Japon",
+   "why": "« Nations unies » était d'abord le nom d'une alliance militaire : l'organisation porte la marque des vainqueurs de 1945, comme le montrent les cinq sièges permanents. Changer la Charte demande l'accord de deux tiers des États, dont ces cinq pays, et chacun craint d'ouvrir la porte à d'autres réformes. Pour la plupart des juristes, ces clauses sont mortes. Le Japon réclame quand même leur retrait, car un texte oublié peut resservir comme argument lors d'une dispute."
+  }
+ ]
+}

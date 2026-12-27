@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-27",
+ "headline": "Bretton Woods, Pasteur et le lac Tchad",
+ "culture": [
+  {
+   "key": "L'or a disparu du système, mais le dollar est resté au centre. Et le FMI, privé de son premier rôle, est devenu surtout le prêteur des pays en crise, en échange de réformes.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "L'Amérique avait envoyé énormément de dollars à l'étranger, par ses importations, ses investissements et la guerre du Vietnam. Si tous les pays avaient réclamé de l'or, ses coffres se seraient vidés. La France de De Gaulle avait d'ailleurs déjà échangé une partie de ses dollars. L'économiste Robert Triffin avait décrit ce piège dès 1960. Depuis, une monnaie ne vaut que par la confiance qu'on lui accorde.",
+     "o": [
+      "Trop de dollars pour l'or disponible",
+      "Trop d'or pour les dollars en circulation",
+      "Une demande officielle du FMI",
+      "Une guerre perdue contre le Japon",
+      "Un vote des 44 pays fondateurs",
+      "Une pénurie mondiale de billets",
+      "La création de l'euro en Europe",
+      "La faillite de la Banque mondiale"
+     ],
+     "q": "Pourquoi Nixon suspend-il la conversion du dollar en or en 1971 ?"
+    },
+    {
+     "a": 0,
+     "e": "Quand un pays n'a plus assez de devises pour payer ses importations ou sa dette, le FMI lui prête. En échange, il demande souvent de réduire le déficit ou de réformer l'économie. Ses critiques jugent ces conditions trop dures pour les plus pauvres ; ses défenseurs répondent que sans prêt, la crise serait pire. Ne le confonds pas avec la Banque mondiale, qui finance des projets de long terme, ni avec l'OMC, qui s'occupe du commerce.",
+     "o": [
+      "Prêter aux pays en crise de paiement",
+      "Fixer le cours officiel de l'or",
+      "Imprimer les billets en dollars",
+      "Régler les conflits commerciaux",
+      "Financer les armées de l'OTAN",
+      "Noter la dette des entreprises",
+      "Fixer les taux d'intérêt en Europe",
+      "Collecter un impôt mondial"
+     ],
+     "q": "Quel est le rôle principal du FMI aujourd'hui ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "Vie publique",
+     "u": "https://www.vie-publique.fr/fiches/38285-quappelle-t-le-systeme-de-bretton-woods"
+    },
+    {
+     "n": "Banque de France",
+     "u": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/75-ans-de-bretton-woods-pourquoi-rien-na-jamais-marche-comme-prevu"
+    }
+   ],
+   "text": [
+    "Le 27 décembre 1945, il y a 81 ans aujourd'hui, le Fonds monétaire international naît officiellement. Il a été imaginé en juillet 1944 à Bretton Woods, aux États-Unis, par 44 pays alliés. Leur obsession : ne pas revivre les années 1930, quand chacun dévaluait sa monnaie et fermait ses frontières.",
+    "Deux visions s'affrontent. Le Britannique Keynes propose une monnaie internationale, le bancor. L'Américain White veut un système centré sur le dollar. Les États-Unis détiennent alors l'essentiel de l'or mondial et financent les alliés : White l'emporte.",
+    "La règle est simple. Le dollar vaut de l'or, à 35 dollars l'once, et les autres monnaies ont un taux fixe avec le dollar, ajustable en cas de gros problème. Le FMI prête aux pays qui manquent de devises. La Banque mondiale finance d'abord la reconstruction, puis le développement.",
+    "Le défaut est caché au cœur du système : le monde a besoin de dollars, donc l'Amérique doit en faire sortir toujours plus. Mais plus il y en a, moins son or suffit à les garantir. En 1971, Nixon suspend la conversion en or. En 1976, les accords de la Jamaïque confirment la fin des taux fixes."
+   ],
+   "theme": "Économie, finance et entreprises",
+   "title": "Bretton Woods : comment le dollar est devenu roi"
+  },
+  {
+   "key": "Un vaccin entraîne les défenses sans donner la maladie. Jenner a trouvé le principe, Pasteur l'a transformé en méthode que l'on peut appliquer à d'autres microbes.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "Jenner avait utilisé une maladie naturelle de la vache, proche de la variole. Pasteur montre qu'on peut créer un microbe affaibli en laboratoire, donc viser d'autres maladies. Il garde pourtant le mot « vaccin », tiré du latin vacca, la vache, en hommage à Jenner. Certains vaccins actuels, comme celui de la rougeole, utilisent toujours un virus atténué. D'autres n'emploient plus de microbe entier, comme ceux à ARN messager.",
+     "o": [
+      "Une méthode pour affaiblir les microbes",
+      "La toute première vaccination humaine",
+      "La découverte des antibiotiques",
+      "La preuve que l'ADN porte les gènes",
+      "Un vaccin qui agit sur tous les virus",
+      "La première greffe d'organe réussie",
+      "L'invention du premier microscope",
+      "Une cure fondée sur les plantes"
+     ],
+     "q": "Qu'apporte Pasteur par rapport au vaccin de Jenner ?"
+    },
+    {
+     "a": 0,
+     "e": "Le virus remonte le long des nerfs, ce qui prend souvent plusieurs semaines. Ce délai laisse au corps le temps de fabriquer ses défenses. Une fois les symptômes apparus, la maladie est presque toujours mortelle. La rage tue encore des dizaines de milliers de personnes par an, surtout en Asie et en Afrique. En cas de morsure à l'étranger, il faut donc laver longuement la plaie et consulter en urgence, même si elle semble petite.",
+     "o": [
+      "Le virus progresse lentement vers le cerveau",
+      "Le virus meurt dès qu'il touche le sang",
+      "Le vaccin détruit directement la salive du chien",
+      "Le corps humain résiste seul à cette maladie",
+      "Le virus ne se transmet qu'entre animaux",
+      "La morsure suffit à immuniser la victime",
+      "Le vaccin répare les neurones déjà détruits",
+      "La rage ne touche que la peau et les muscles"
+     ],
+     "q": "Pourquoi peut-on vacciner contre la rage après une morsure ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "Institut Pasteur",
+     "u": "https://www.pasteur.fr/fr/journal-recherche/dossiers/louis-pasteur-heritage-universel"
+    },
+    {
+     "n": "Science History Institute",
+     "u": "https://www.sciencehistory.org/scientific-bios/historical-profile-louis-pasteur"
+    },
+    {
+     "n": "Ville de Paris",
+     "u": "https://www.paris.fr/pages/7-faits-que-vous-ignoriez-peut-etre-sur-louis-pasteur-22822"
+    }
+   ],
+   "text": [
+    "Louis Pasteur est né le 27 décembre 1822, il y a 204 ans aujourd'hui. Surprise : il n'était pas médecin, mais chimiste. En étudiant la fermentation, il montre qu'elle est l'œuvre d'êtres vivants microscopiques. Ses ballons à col de cygne prouvent ensuite qu'un bouillon stérilisé et protégé ne se peuple pas tout seul de microbes.",
+    "L'idée du vaccin existait déjà : en 1796, l'Anglais Jenner protégeait de la variole grâce à une maladie proche, la vaccine. Mais il fallait avoir la chance de trouver un microbe voisin et bénin. Vers 1880, avec le choléra des poules, l'équipe de Pasteur comprend qu'on peut fabriquer cette protection en affaiblissant le microbe lui-même.",
+    "En juillet 1885, il fait traiter Joseph Meister, 9 ans, mordu par un chien probablement enragé. L'enfant survit. Le pari était possible car le virus de la rage met souvent des semaines à atteindre le cerveau : on peut donc vacciner après la morsure. L'Institut Pasteur ouvre trois ans plus tard, grâce à des dons du monde entier.",
+    "Le mythe mérite une nuance. L'étude de ses carnets, au XXe siècle, a montré qu'il avait parfois embelli ses annonces et passé sous silence des détails de méthode. Et ses collaborateurs, comme Émile Roux, ont beaucoup compté. Un essai comme celui de 1885 ne serait plus accepté aujourd'hui sans contrôle préalable."
+   ],
+   "theme": "Sciences et technologies",
+   "title": "Pasteur : affaiblir un microbe pour s'en protéger"
+  }
+ ],
+ "geo": {
+  "actors": [
+   "Tchad : protéger son territoire et prouver que son armée tient sans la France",
+   "Nigeria : empêcher les groupes de se replier chez ses voisins",
+   "Niger : garder sa liberté d'action, hors de la force commune",
+   "Cameroun : sécuriser l'Extrême-Nord, régulièrement attaqué",
+   "Boko Haram et sa branche rivale : contrôler les îles, la pêche et les taxes locales"
+  ],
+  "key": "Une frontière arrête plus facilement une armée qu'un groupe armé. Sans coopération entre voisins, une victoire d'un côté du lac déplace souvent le problème de l'autre.",
+  "quiz": [
+   {
+    "a": 0,
+    "e": "Ces frontières viennent surtout des partages coloniaux entre Français, Britanniques et Allemands. Elles coupent des peuples qui commercent et pêchent ensemble depuis longtemps. Le lac a fortement rétréci lors des sécheresses des années 1970 et 1980. Idée reçue : il ne serait pas en train de disparaître, car des chercheurs observent une stabilisation, voire une remontée, depuis les années 1990. Le vrai problème est surtout le partage de l'eau et des terres.",
+    "o": [
+     "Tchad, Nigeria, Niger, Cameroun",
+     "Tchad, Soudan, Libye, Égypte",
+     "Tchad, Mali, Niger, Algérie",
+     "Tchad, Nigeria, Bénin, Togo",
+     "Tchad, Cameroun, Gabon, Congo",
+     "Tchad, Niger, Mali, Burkina Faso",
+     "Tchad, Libye, Niger, Tunisie",
+     "Tchad, Centrafrique, Soudan, Kenya"
+    ],
+    "q": "Quels sont les quatre pays riverains du lac Tchad ?"
+   },
+   {
+    "a": 0,
+    "e": "Le terrain offre des cachettes, et chaque frontière oblige les États à se coordonner. C'était le but de la force multinationale, que le Niger a quittée en 2025. La réponse militaire ne suffit pourtant pas : sans école, emploi ni justice, le recrutement continue. On retrouve ce schéma au Sahel, dans la zone des trois frontières entre Mali, Niger et Burkina Faso. Une guérilla n'a pas besoin de gagner, il lui suffit de durer.",
+    "o": [
+     "Il change de pays plus vite que les armées",
+     "Il possède la plus grande flotte d'Afrique",
+     "Il est reconnu comme État par l'ONU",
+     "Il gouverne la capitale du Nigeria",
+     "Il est protégé par un traité régional",
+     "Il dispose de l'arme nucléaire",
+     "Il n'opère que dans le désert libyen",
+     "Il est plus nombreux que les quatre armées"
+    ],
+    "q": "Pourquoi Boko Haram reste-t-il si difficile à vaincre autour du lac ?"
+   }
+  ],
+  "src": [
+   {
+    "n": "France 24",
+    "u": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram"
+   },
+   {
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+   }
+  ],
+  "text": [
+   "Le Tchad annonce la mort de 56 de ses soldats et 145 blessés dans une attaque de Boko Haram contre une patrouille, dans la province du Lac. C'est un bilan très lourd pour une armée considérée comme l'une des plus solides de la région.",
+   "Le lac est partagé entre quatre pays : Tchad, Nigeria, Niger et Cameroun. Ses îles, ses marais et ses roseaux forment un labyrinthe difficile à contrôler. Un groupe attaqué d'un côté peut passer de l'autre en pirogue, alors qu'une armée doit s'arrêter à la frontière ou négocier.",
+   "Boko Haram est né au nord-est du Nigeria et a pris les armes en 2009. En 2016, il s'est divisé : une branche rivale, liée à l'État islamique, combat aussi dans la zone. Ces groupes recrutent sur un terrain abandonné par les États : peu d'écoles, peu d'emplois, des pêcheurs et des éleveurs en concurrence.",
+   "La coopération s'est affaiblie. Le Niger a quitté la force commune régionale en 2025. La même année, l'armée française a rendu ses dernières bases au Tchad, à la demande de N'Djamena. Et à l'est, le pays accueille une foule de réfugiés de la guerre au Soudan : il doit tenir deux fronts à la fois."
+  ],
+  "title": "Lac Tchad : quatre frontières, une guerre sans fin",
+  "where": "Tchad, Nigeria, Niger, Cameroun"
+ },
+ "news": {
+  "items": [
+   {
+    "src": [
+     {
+      "n": "Blick, avec AFP",
+      "u": "https://www.blick.ch/fr/monde/beyrouth-israel-tue-le-chef-militaire-du-hezbollah/gvt7z5l"
+     },
+     {
+      "n": "i24NEWS (média israélien)",
+      "u": "https://www.i24news.tv/fr/actu/international/moyen-orient/artc-liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-pres-de-beyrouth"
+     }
+    ],
+    "title": "Liban : le chef militaire du Hezbollah tué par Israël",
+    "what": "Une frappe a visé samedi un appartement à Dohat al-Hoss, au sud de Beyrouth. L'armée israélienne dit avoir voulu éliminer une menace immédiate. Le Hezbollah confirme la mort de son chef militaire, connu sous le nom d'Abou Issa, en poste depuis 2025, et promet de continuer le combat.",
+    "why": "D'après l'AFP, c'est la première frappe aussi proche de la capitale depuis l'arrivée de Gadi Eisenkot au pouvoir. Elle tombe à quatre jours du début du retrait des Casques bleus : le risque d'escalade monte au pire moment."
+   },
+   {
+    "src": [
+     {
+      "n": "Ouest-France",
+      "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-un-drone-en-pologne-3-000-immeubles-prives-de-chauffage-a-kiev-appel-a-la-desescalade-le-point-sur-la-nuit-3cfefd9e-01a6-11f2-8655-5e6c9321deed"
+     },
+     {
+      "n": "Yahoo Actualités",
+      "u": "https://fr.news.yahoo.com/guerre-ukraine-volodymyr-zelensky-redoute-161823240.html"
+     }
+    ],
+    "title": "Un drone, sans doute russe, s'écrase en Pologne",
+    "what": "Il est tombé samedi soir dans un champ, à une vingtaine de kilomètres de l'Ukraine, sans faire de blessé. Le ministre polonais de la Défense le juge très probablement russe. À Kiev, plus de 3 000 immeubles étaient privés de chauffage samedi, selon Volodymyr Zelensky, qui craint une attaque massive avant le Nouvel An.",
+    "why": "La Pologne est membre de l'OTAN : chaque incident pose la question de la réaction de l'Alliance. Les autorités locales pensent toutefois que l'engin a dévié après un brouillage, ce qui plaide plutôt pour un accident."
+   },
+   {
+    "src": [
+     {
+      "n": "France 24",
+      "u": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+     }
+    ],
+    "title": "Tchad : 56 soldats tués par Boko Haram",
+    "what": "Une patrouille a été attaquée dans la province du Lac, dans l'ouest du pays. Les autorités tchadiennes comptent aussi 145 blessés.",
+    "why": "C'est un coup dur pour un pays déjà sous pression à cause de la guerre au Soudan voisin. Le contexte est dans la partie géopolitique."
+   },
+   {
+    "src": [
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+     }
+    ],
+    "title": "Cuba : du carburant saisi en République dominicaine",
+    "what": "Les autorités dominicaines ont saisi environ 265 740 litres de gazole sur un navire, le MV Grace, dans le port de Haina. La cargaison était destinée à Cuba, selon Al Jazeera.",
+    "why": "L'île manque de carburant depuis le blocus pétrolier américain lancé en janvier. Cette saisie dans un pays voisin complique encore son ravitaillement."
+   }
+  ],
+  "quiz": [
+   {
+    "a": 0,
+    "e": "Le retrait progressif de la Finul débute le 31 décembre. Cette force ne pouvait pas empêcher une guerre, mais elle observait et servait de canal de contact entre les deux armées. Tuer un chef désorganise un mouvement, sans le faire disparaître : le Hezbollah a déjà remplacé plusieurs dirigeants. L'effet peut même être inverse, si la vengeance devient un motif de mobilisation. L'État libanais, lui, reste pris entre les deux.",
+    "o": [
+     "Les Casques bleus vont commencer à partir",
+     "Le Liban vient d'entrer dans l'OTAN",
+     "Le Hezbollah venait de rendre ses armes",
+     "Israël venait de signer la paix au Liban",
+     "L'ONU venait de doubler ses troupes",
+     "Le Liban votait ce jour-là pour un président",
+     "La Syrie venait d'annexer le Sud-Liban",
+     "La France reprenait le contrôle du pays"
+    ],
+    "q": "Pourquoi la frappe israélienne près de Beyrouth tombe-t-elle à un moment sensible ?"
+   },
+   {
+    "a": 0,
+    "e": "Un pays qui se sent menacé peut réunir ses alliés autour de la table. C'est beaucoup moins fort que l'article 5, qui considère une attaque contre l'un comme une attaque contre tous. La Pologne avait déjà utilisé l'article 4 en septembre 2025, après l'entrée de drones russes. Même l'article 5 n'impose pas d'envoyer des troupes : chaque pays choisit son aide. Je n'ai pas vu que Varsovie l'ait demandé cette fois.",
+    "o": [
+     "Demander une consultation entre alliés",
+     "Déclarer la guerre sans aucun vote",
+     "Exclure un pays membre de l'Alliance",
+     "Utiliser l'arme nucléaire en premier",
+     "Obliger l'ONU à envoyer des soldats",
+     "Fermer les frontières de toute l'Europe",
+     "Suspendre les élections dans un pays",
+     "Saisir les biens d'un État étranger"
+    ],
+    "q": "Que permet l'article 4 du traité de l'OTAN, utile après un incident comme le drone en Pologne ?"
+   },
+   {
+    "a": 0,
+    "e": "C'est là que se rejoignent quatre pays, ce qui aide les combattants à se déplacer. L'est du Tchad a une autre crise : l'arrivée de réfugiés du Darfour, qui est une région du Soudan et non du Tchad. L'armée doit donc se disperser sur un territoire plus de deux fois grand comme la France. Une armée réputée forte peut ainsi manquer de moyens là où elle est attaquée. Les bilans viennent ici des autorités tchadiennes.",
+    "o": [
+     "La province du Lac, à l'ouest",
+     "Le massif du Tibesti, au nord",
+     "La région du Ouaddaï, à l'est",
+     "La capitale, N'Djamena",
+     "La frontière avec la Libye",
+     "La frontière avec la Centrafrique",
+     "Le plateau de l'Ennedi, au nord-est",
+     "La région du Darfour, à l'est"
+    ],
+    "q": "Dans quelle région du Tchad la patrouille a-t-elle été attaquée par Boko Haram ?"
+   },
+   {
+    "a": 0,
+    "e": "Le gazole fait tourner les générateurs, les camions et les machines agricoles : c'est donc une ressource vitale pendant les coupures de courant. La quantité, environ 265 000 litres, reste petite à l'échelle d'un pays. Mais la saisie envoie un signal aux transporteurs qui voudraient essayer. Un blocus efficace repose moins sur les navires de guerre que sur la peur de perdre sa cargaison. Son coût tombe surtout sur la population.",
+    "o": [
+     "Du gazole",
+     "Du blé",
+     "Des armes",
+     "Des médicaments",
+     "De l'uranium",
+     "Des drones",
+     "Du sucre",
+     "Des voitures"
+    ],
+    "q": "Quelle cargaison destinée à Cuba a été saisie en République dominicaine ?"
+   }
+  ],
+  "week": [
+   {
+    "src": [
+     {
+      "n": "Ouest-France",
+      "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-un-drone-en-pologne-3-000-immeubles-prives-de-chauffage-a-kiev-appel-a-la-desescalade-le-point-sur-la-nuit-3cfefd9e-01a6-11f2-8655-5e6c9321deed"
+     },
+     {
+      "n": "Le Monde",
+      "u": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html"
+     }
+    ],
+    "title": "Ukraine : une trêve de 48 heures, puis les missiles",
+    "what": "La pause de Noël a commencé mercredi soir et s'est terminée vendredi soir. Moscou a refusé de la prolonger, et Kiev a été frappée environ une heure après.",
+    "why": "Deux autres trêves restent prévues, dès le 31 décembre. Celle-ci montre qu'on peut calmer le front sans se rapprocher de la paix."
+   },
+   {
+    "src": [
+     {
+      "n": "ONU Info",
+      "u": "https://news.un.org/en/story/2026/12/1169065"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+     }
+    ],
+    "title": "L'ONU choisit une dirigeante par intérim",
+    "what": "La Guyanienne Catherine Pollard remplacera António Guterres au 1er janvier, jusqu'au 28 février. Les grandes puissances ne se sont pas entendues sur un successeur durable.",
+    "why": "C'est une première pour une femme, mais aussi le symptôme d'un Conseil de sécurité bloqué."
+   },
+   {
+    "src": [
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+     },
+     {
+      "n": "Semafor",
+      "u": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips"
+     }
+    ],
+    "title": "Puces d'IA : Washington se ferme un peu plus à la Chine",
+    "what": "Le Congrès a voté presque sans opposition un texte limitant les ventes de puces avancées. Donald Trump a dit qu'il le signerait, et Pékin promet une riposte.",
+    "why": "La rivalité entre les deux puissances passe désormais autant par la technologie que par l'armée."
+   },
+   {
+    "src": [
+     {
+      "n": "Euronews",
+      "u": "https://fr.euronews.com/2026/12/23/trump-ecarte-de-nouvelles-frappes-contre-liran-apres-sa-rencontre-avec-le-premier-ministre"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+     }
+    ],
+    "title": "Iran : Trump écarte une offensive immédiate",
+    "what": "Après avoir reçu le Premier ministre israélien mardi, il a dit ne pas avoir de plan immédiat de frappes. Dans le détroit d'Ormuz, les attaques de navires ont pourtant continué.",
+    "why": "Sans accord ni grande offensive, la crise s'installe, et avec elle une énergie plus chère pour l'Europe."
+   },
+   {
+    "src": [
+     {
+      "n": "The Storm Media",
+      "u": "https://world.storm.mg/articles/1194416"
+     },
+     {
+      "n": "TRT World",
+      "u": "https://www.trtworld.com/article/a48548274e6f"
+     }
+    ],
+    "title": "Japon : un projet de budget record",
+    "what": "Le gouvernement a approuvé vendredi 151,7 billions de yens pour 2027, avec une défense à 13,4 billions. Le Parlement doit encore voter.",
+    "why": "Tokyo se réarme face à la Chine, alors que sa dette est déjà l'une des plus lourdes du monde."
+   }
+  ]
+ }
+}
