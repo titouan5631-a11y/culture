@@ -1,0 +1,429 @@
+{
+ "qs": [
+  {
+   "a": 0,
+   "d": 1,
+   "e": "L'argent cotisé aujourd'hui est reversé presque aussitôt aux retraités : il n'attend pas dans un coffre à ton nom. Tout dépend donc du nombre de cotisants par retraité. Quand on vit plus longtemps et qu'on fait moins d'enfants, ce rapport baisse. Il ne reste que quelques leviers : cotiser plus, travailler plus longtemps, baisser les pensions, ou augmenter l'emploi et les salaires. Chacun fait payer un groupe différent, d'où des conflits très durs. Un système par épargne n'y échappe pas entièrement, car ses placements dépendent aussi du travail des futurs actifs.",
+   "o": [
+    "Il y a moins d'actifs pour chaque retraité",
+    "Les retraités dépensent moins dans les magasins",
+    "Les actifs refusent de déclarer leurs salaires",
+    "Les retraités quittent en masse leur pays",
+    "Les jeunes touchent leur pension trop tôt",
+    "Les banques perdent l'épargne des retraités",
+    "Les anciens métiers ne cotisent plus du tout",
+    "Les pensions sont versées en monnaie étrangère"
+   ],
+   "q": "Dans un système de retraite où les actifs paient directement les pensions du moment, pourquoi le vieillissement pose-t-il problème ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "À Little Village, commerces et trottoirs pleins font sortir les personnes âgées : elles trouvent du frais et quelqu'un remarque leur absence. À North Lawndale, vidé de ses magasins, beaucoup restent enfermées chez elles. Le taux de décès y est environ dix fois plus élevé. Pour Klinenberg, une catastrophe « naturelle » révèle donc des choix de société. Le sociologue Mitchell Duneier conteste une partie de l'analyse, car plusieurs victimes n'étaient ni âgées ni seules. L'idée à garder : un café ou une boulangerie est aussi un équipement de sécurité.",
+   "o": [
+    "L'un avait des rues animées, l'autre des rues vides",
+    "L'un avait des hôpitaux, l'autre aucun médecin",
+    "L'un avait des piscines, l'autre des immeubles neufs",
+    "L'un avait été évacué, l'autre prévenu trop tard",
+    "L'un avait l'eau courante, l'autre des puits taris",
+    "L'un avait des habitants jeunes, l'autre des retraités",
+    "L'un avait des arbres, l'autre des usines brûlantes",
+    "L'un avait la climatisation, l'autre des pannes"
+   ],
+   "q": "En juillet 1995, une canicule tue des centaines de personnes à Chicago. Deux quartiers voisins et pauvres ont des bilans très différents. Quelle explication donne le sociologue Eric Klinenberg ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Le psychologue B. F. Skinner l'a observé chez des pigeons : une récompense distribuée au hasard entretient un geste bien plus longtemps qu'une récompense régulière. Quand elle est aléatoire, un échec ne prouve rien : la prochaine sera peut-être la bonne, et le casino y gagne, car la moyenne reste toujours en sa faveur. Actualiser un fil de réseau social ressemble à ce mécanisme : souvent rien, parfois une bonne surprise. Méfie-toi de tout ce qui récompense « de temps en temps ».",
+   "o": [
+    "Le gain imprévisible pousse à retenter sa chance",
+    "Le gain moyen est en réalité plus élevé",
+    "Le bruit de la machine empêche de compter",
+    "Le joueur apprend peu à peu à la battre",
+    "Le casino rembourse une partie des grosses pertes",
+    "Le joueur oublie que l'argent est réel",
+    "Le gain fixe est interdit par la loi",
+    "Le jeu demande plus d'adresse aux doigts"
+   ],
+   "q": "Pourquoi une machine à sous accroche-t-elle bien plus qu'une machine qui donnerait un petit gain fixe à chaque partie ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Seuls 13 % environ des échanges sont repérés tout de suite. Les autres expliquent tranquillement pourquoi ils ont « préféré » ce visage, parfois avec un détail absent de la photo choisie au départ. Petter Johansson et Lars Hall parlent de cécité au choix. Leur idée : nos raisons sont parfois fabriquées après coup, avec sincérité. Cela ne veut pas dire que tous nos choix sont faux, car celui-ci était rapide et peu important. Mais une explication convaincante ne prouve pas qu'on connaît la vraie cause de ses actes.",
+   "o": [
+    "Ils justifient un choix qu'ils n'ont pas fait",
+    "Ils réclament aussitôt la bonne photo",
+    "Ils disent que les deux visages se valent",
+    "Ils changent d'avis et choisissent à nouveau",
+    "Ils accusent leur mémoire, puis ils s'excusent",
+    "Ils refusent d'expliquer leur préférence",
+    "Ils jugent la photo reçue moins attirante",
+    "Ils devinent le but de l'expérience"
+   ],
+   "q": "En 2005, des chercheurs suédois demandent de choisir le visage le plus attirant entre deux photos, puis donnent en douce l'autre photo. Que font la plupart des participants ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Il faut 51 voix : avec lui, chacun des deux grands gagne ; sans lui, aucun ne passe seul. Il peut donc vendre son soutien très cher : un ministère, une loi, un budget. Le pouvoir réel ne dépend pas de la taille, mais du nombre de fois où l'on est indispensable. Des mathématiciens comme Lloyd Shapley en ont fait un indice de pouvoir. La limite : si les deux grands s'entendent, le petit ne vaut plus rien. Dans un groupe divisé, cherche toujours qui fait basculer la décision.",
+   "o": [
+    "Aucun des deux grands n'a la majorité sans lui",
+    "Ses députés votent toujours avant les autres",
+    "Ses voix comptent double en cas d'égalité",
+    "Ses électeurs sont plus riches que ceux des autres",
+    "La loi lui réserve un poste de ministre",
+    "Les grands partis ne peuvent jamais s'allier",
+    "Il est le seul à pouvoir proposer des lois",
+    "Il représente les régions les plus peuplées"
+   ],
+   "q": "Dans un parlement, un parti a 48 sièges sur 100, un autre 47, et un petit parti 5. Pourquoi ce petit parti peut-il peser autant que les grands ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Ils opposent deux méthodes. La patrouille de police consiste à inspecter soi-même, au hasard : c'est long et peu payant pour un élu. L'alarme incendie consiste à donner aux citoyens, associations et entreprises le droit de se plaindre, puis à intervenir quand ça sonne. L'élu dépense moins et se montre utile à ceux qui réclament. Le défaut : les groupes organisés ont une sirène plus bruyante que les autres. Quand un contrôle repose sur les plaintes, demande-toi qui n'a pas les moyens de se plaindre.",
+   "o": [
+    "Il compte sur les plaintes pour être alerté",
+    "Il délègue ce contrôle à la Cour suprême",
+    "Il fait surveiller les agences par l'armée",
+    "Il contrôle les agences pendant les vacances",
+    "Il cache ses enquêtes pour éviter les fuites",
+    "Il nomme lui-même tous les fonctionnaires",
+    "Il laisse les États fédérés faire ce travail",
+    "Il punit les agences en refusant leurs lois"
+   ],
+   "q": "Selon les politologues McCubbins et Schwartz (1984), le Congrès américain semble peu surveiller les administrations. Pourquoi est-ce trompeur ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "À chaque paiement, le commerçant verse une commission, dont une part revient à la banque du client. Aux États-Unis, elle est assez élevée pour payer des récompenses. Le magasin l'intègre dans ses prix, payés par tout le monde, y compris par ceux qui règlent en espèces et ne reçoivent rien. Des économistes y voient un transfert vers les clients aux meilleures cartes, souvent plus aisés. L'Union européenne plafonne cette part depuis 2015, d'où des cadeaux plus maigres. Un avantage « gratuit » est souvent payé par ceux qui n'y ont pas accès.",
+   "o": [
+    "Les commerçants, qui le répercutent sur les prix",
+    "L'État, qui rembourse la banque chaque année",
+    "Les fabricants de cartes, pour leur publicité",
+    "La banque centrale, qui crée cette monnaie",
+    "Les actionnaires, qui renoncent à leurs gains",
+    "Les autres banques, qui partagent leurs profits",
+    "Les épargnants, dont les livrets sont ponctionnés",
+    "Les caissiers, dont la prime est supprimée"
+   ],
+   "q": "Une banque t'offre 1 % de tes achats quand tu paies avec sa carte. Dans un pays où les commissions sont élevées, qui finance surtout ce cadeau ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Ce pari s'appelle le « carry trade ». Le fonds gagne l'écart des taux, mais il devra rendre des yens. Si le yen monte de 15 %, sa dette grossit bien plus que ses intérêts. Pire : pour se protéger, tout le monde rachète des yens en même temps, ce qui le fait monter encore. C'est arrivé en 1998 et en 2008 : le gain est donc petit et régulier, la perte rare et brutale. Quand un placement rapporte « sans risque », cherche le jour où tout le monde voudra sortir ensemble.",
+   "o": [
+    "Le yen monte brusquement",
+    "Le Japon baisse ses taux",
+    "Le peso prend de la valeur",
+    "Le Mexique rembourse à temps",
+    "Le yen perd de la valeur",
+    "Les taux japonais restent stables",
+    "Le dollar remplace le yen",
+    "Les prix baissent au Japon"
+   ],
+   "q": "Un fonds emprunte des yens à 0,5 % pour acheter des obligations mexicaines à 8 %. Quel événement peut transformer cette bonne affaire en désastre ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "L'idée se généralise après le choc de 1973, quand des pays arabes réduisent leurs livraisons. L'Agence internationale de l'énergie, créée en 1974, demande à ses membres l'équivalent de 90 jours d'importations nettes. Ce stock sert à gagner du temps, mais aussi à dissuader : une coupure fait moins peur, donc elle rapporte moins à celui qui menace. En 1991, 2011 ou 2022, une partie a été relâchée pour calmer le marché. Une réserve est utile même quand on ne s'en sert pas, comme un extincteur.",
+   "o": [
+    "Pour tenir si les livraisons s'arrêtent soudain",
+    "Pour laisser le pétrole gagner en qualité",
+    "Pour le revendre chaque hiver aux voisins",
+    "Pour éviter de payer des taxes à l'OPEP",
+    "Pour garantir la valeur de leur monnaie nationale",
+    "Pour refroidir les centrales nucléaires",
+    "Pour empêcher les prix de baisser trop",
+    "Pour occuper d'anciennes mines vides"
+   ],
+   "q": "Pourquoi beaucoup de pays gardent-ils d'énormes stocks de pétrole auxquels ils ne touchent presque jamais ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Au début, on remplace simplement la machine à vapeur par un gros moteur, en gardant les mêmes courroies et les mêmes étages : le gain est faible. Le vrai saut vient quand chaque machine reçoit son moteur : on peut alors bâtir de plain-pied et placer les postes dans l'ordre du travail. Il a fallu une génération d'ingénieurs et des usines neuves. Paul David écrit cela en 1990 pour expliquer pourquoi les ordinateurs semblaient ne rien changer, et la question se repose pour l'IA. Une technologie paie quand on réorganise, pas quand on la branche.",
+   "o": [
+    "Il fallait repenser toute l'usine autour d'elle",
+    "Il fallait attendre des ouvriers plus instruits",
+    "Il fallait que le charbon soit épuisé",
+    "Il fallait l'accord des syndicats ouvriers",
+    "Il fallait inventer le courant alternatif",
+    "Il fallait construire des barrages géants",
+    "Il fallait que les brevets d'Edison expirent",
+    "Il fallait de nouvelles lois pour l'autoriser en ville"
+   ],
+   "q": "Aux États-Unis, l'électricité arrive dans les usines vers 1880-1900, mais la productivité ne bondit que dans les années 1920. Pourquoi ce retard, selon l'historien Paul David ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Une digue protège tout le monde ou personne : si un seul voisin néglige son morceau, l'eau passe et noie aussi les autres. Il faut donc surveiller, obliger et financer ensemble. Dès les XIIe et XIIIe siècles naissent des conseils de l'eau, avec des responsables choisis localement, souvent par les propriétaires. Ils existent toujours et sont encore élus. On y voit parfois l'origine du goût néerlandais pour le compromis, mais des historiens jugent ce récit trop beau. Un danger partagé peut créer des institutions plus vite qu'une grande idée.",
+   "o": [
+    "Entretenir ensemble les digues et les canaux",
+    "Partager les rares forêts de la région",
+    "Se défendre contre les pirates vikings",
+    "Fixer le prix du hareng sur les grands marchés",
+    "Répartir les terres laissées par la peste",
+    "Accueillir les marchands venus d'Italie",
+    "Construire des routes à travers les collines",
+    "Protéger les troupeaux contre les loups"
+   ],
+   "q": "Dès le Moyen Âge, dans les régions basses des Pays-Bas, des paysans se dotent de conseils locaux qui peuvent lever des taxes. Quel problème les y oblige ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "L'Afrique était peu peuplée : un paysan mécontent pouvait partir s'installer plus loin. Le pouvoir consistait donc à attirer et retenir des gens, par la protection, les alliances ou la contrainte, et s'affaiblissait loin de la capitale. En Europe, la terre rare poussait à tracer et défendre des frontières. Selon Herbst, la colonisation a ensuite figé des lignes que les États peinaient à contrôler. Des critiques lui reprochent de minimiser le colonialisme et de trop généraliser. L'idée à garder : on contrôle ce qui est rare, la terre ici, les bras là-bas.",
+   "o": [
+    "La terre abondait, c'étaient les hommes qui manquaient",
+    "Les terres appartenaient toutes aux chefs religieux",
+    "Les frontières étaient déjà fixées par les fleuves",
+    "Les royaumes vivaient seulement du commerce maritime",
+    "Les sols étaient trop pauvres pour être cultivés",
+    "Les traités entre rois interdisaient les conquêtes",
+    "Les armées n'avaient pas le droit de quitter la capitale",
+    "Les cartes étaient réservées aux marchands étrangers"
+   ],
+   "q": "En Europe, les rois se battent pour chaque morceau de terre. Selon Jeffrey Herbst, pourquoi beaucoup de souverains de l'Afrique précoloniale s'en souciaient-ils moins ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Plus on avance, plus la route entre les dépôts et le front s'allonge, et plus les camions consomment eux-mêmes du carburant pour arriver. Le défenseur, lui, se rapproche de ses réserves. À l'été 1944, les Alliés foncent à travers la France puis ralentissent, faute d'essence, alors que l'armée allemande semblait battue. Clausewitz parlait du point culminant de l'attaque : au-delà, chaque pas affaiblit. Le conquérant doit savoir s'arrêter avant. La même erreur existe dans les affaires : une entreprise peut mourir d'avoir grandi plus vite que ses moyens.",
+   "o": [
+    "Le carburant et les vivres ne suivent plus",
+    "Les soldats ont peur de gagner trop tôt",
+    "Les cartes ne vont pas au-delà de la frontière",
+    "Les généraux doivent attendre un vote",
+    "Les armes marchent mal loin du pays",
+    "Les règles de la guerre imposent une pause",
+    "Les ennemis sont tous déjà prisonniers",
+    "Les officiers changent chaque mois"
+   ],
+   "q": "Une armée attaque et avance très vite pendant des semaines. Pourquoi finit-elle souvent par s'arrêter d'elle-même, même sans grande défaite ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Chacun croit l'autre capable de répliquer, y compris sur ses villes. L'Allemagne possède même des gaz inédits, mais ses chefs pensent à tort que les Alliés les ont aussi. D'autres freins s'ajoutent : le traité de 1925, l'impréparation, la gêne pour les troupes en mouvement. Là où la victime ne pouvait pas répondre, des gaz ont été employés, par l'Italie en Éthiopie et le Japon en Chine, et les nazis ont assassiné des millions de civils. La retenue venait donc surtout du rapport de force, pas de la morale.",
+   "o": [
+    "La peur que l'adversaire réponde pareil",
+    "Le manque d'avions pour les transporter",
+    "L'interdiction formelle posée par le pape",
+    "La découverte d'un antidote universel",
+    "Le refus des usines d'en fabriquer",
+    "Le climat trop froid de l'Europe",
+    "La surveillance des pays neutres",
+    "Le coût trop élevé des masques"
+   ],
+   "q": "Pendant la Seconde Guerre mondiale, l'Allemagne et les Alliés ont de gros stocks de gaz de combat. Quelle raison principale les empêche de s'en servir sur les champs de bataille d'Europe ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "La Constitution fixe les règles du jeu : élections, libertés, partage des pouvoirs. Si le gagnant du moment pouvait les changer à 51 %, il pourrait s'assurer de ne plus jamais perdre. On exige donc un accord plus large : trois cinquièmes du Parlement réuni en Congrès ou un référendum en France, trois quarts des États aux États-Unis. Le revers est réel : un texte trop rigide vieillit mal et laisse les juges le réinterpréter. Dans tout jeu, il vaut mieux que les règles soient plus stables que les vainqueurs.",
+   "o": [
+    "Pour qu'une majorité passagère ne change pas les règles",
+    "Pour que les juges aient le temps de l'apprendre",
+    "Pour que le président puisse la réécrire tout seul",
+    "Pour que les impôts restent exactement les mêmes chaque année",
+    "Pour que les citoyens oublient les anciens débats",
+    "Pour que les lois ordinaires deviennent inutiles",
+    "Pour que les pays voisins puissent la valider",
+    "Pour que le texte reste court et facile à lire"
+   ],
+   "q": "Pourquoi est-il presque partout plus difficile de modifier la Constitution que de voter une loi ordinaire ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Un organisme pouvait vendre le local, un autre le louer, un troisième encaisser le loyer, un quatrième décider de son usage. Chacun avait un droit de veto, donc personne ne pouvait ouvrir. Heller parle en 1998 de « tragédie des anticommuns » : c'est l'inverse du champ commun que tous épuisent. Ici, le bien est gâché parce qu'il est trop peu utilisé. On retrouve le problème avec un terrain en indivision ou un médicament qui dépend de dizaines de brevets. Trop peu de propriété abîme, trop de propriétaires paralyse.",
+   "o": [
+    "Trop de gens pouvaient chacun bloquer la boutique",
+    "Aucune loi ne reconnaissait la propriété privée",
+    "Les loyers étaient fixés trop bas par la mairie",
+    "Les kiosques appartenaient tous à des étrangers",
+    "Les tribunaux avaient saisi toutes les boutiques vides",
+    "Les commerçants fuyaient les contrôles d'hygiène",
+    "Les clients refusaient d'entrer dans les magasins",
+    "Les boutiques servaient de logements aux soldats"
+   ],
+   "q": "Dans le Moscou des années 1990, des boutiques restent vides alors que des kiosques débordent sur le trottoir juste devant. Quelle explication le juriste Michael Heller donne-t-il ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "C'est la guerre avec le Mexique. Il faut des cavaliers, des bateaux et le télégraphe, tout juste né et très cher. Payer cinq fois pour la même dépêche n'a aucun sens : ils mettent la dépense en commun et se battent sur le reste. L'agence vend ensuite à des journaux d'opinions opposées, ce qui encourage un style neutre, même si des historiens discutent le poids exact de cette cause. Conséquence encore actuelle : beaucoup de médias différents reprennent la même dépêche. Dix articles ne font pas toujours dix sources.",
+   "o": [
+    "Partager le coût des nouvelles venues de loin",
+    "Fixer ensemble le prix de vente au numéro",
+    "Résister à la censure du gouvernement fédéral",
+    "Soutenir le même candidat à la présidence",
+    "Empêcher les journalistes de se mettre en grève",
+    "Remplacer les journaux papier par des affiches",
+    "Racheter les journaux de la côte ouest",
+    "Former les reporters dans une école commune"
+   ],
+   "q": "En 1846, cinq journaux new-yorkais qui se font une guerre féroce créent ensemble ce qui deviendra l'agence Associated Press. Qu'est-ce qui pousse ces rivaux à s'allier ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Vallone, Ross et Lepper appellent cela l'effet de média hostile. Chacun compare le reportage à ce qu'il tient pour la vérité entière, donc un récit équilibré lui semble déjà injuste. Il craint aussi que les indécis se laissent convaincre par l'adversaire. Surprise : les mieux informés voient encore plus de parti pris. Certains médias penchent vraiment, mais « il est contre nous » est un mauvais test. Demande-toi plutôt si l'autre camp se plaint du même article.",
+   "o": [
+    "Chaque camp le juge hostile à sa cause",
+    "Chaque camp le juge favorable à sa cause",
+    "Les deux camps le trouvent très équilibré",
+    "Les deux camps le trouvent trop court",
+    "Seuls les moins informés le jugent partial",
+    "Seuls les pro-arabes le jugent partial",
+    "Seuls les pro-israéliens le jugent partial",
+    "Les deux camps changent un peu d'avis"
+   ],
+   "q": "En 1985, des chercheurs de Stanford montrent le même reportage sur un massacre à Beyrouth à des étudiants pro-israéliens et à des étudiants pro-arabes. Que pensent-ils du reportage ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Pour toucher les gens, il fallait prêcher et lire dans leur langue. Les missionnaires ont donc créé des alphabets, des dictionnaires et des écoles. L'effet a débordé le but : ces langues écrites ont servi à des journaux, puis à des mouvements qui contestaient la colonisation. Il y a une face plus sombre : choisir un dialecte comme norme en a écarté d'autres, et parfois durci des divisions entre groupes. Des peuples avaient aussi déjà leur écriture, comme en Éthiopie. Un outil créé pour convaincre finit souvent entre les mains de ceux qu'on voulait convaincre.",
+   "o": [
+    "Traduire la Bible pour convertir les habitants",
+    "Compter les habitants pour lever un impôt",
+    "Remplacer ces langues par le latin d'église",
+    "Écrire les lois des nouveaux États",
+    "Vendre des journaux dans les villages",
+    "Préparer des cartes pour les armées",
+    "Conserver les vieux contes locaux dans les musées",
+    "Former des marchands pour les ports"
+   ],
+   "q": "En Afrique, en Océanie ou en Amérique, beaucoup de langues parlées ont été écrites pour la première fois par des missionnaires chrétiens. Dans quel but surtout ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Constantin vient de réunifier l'Empire par les armes, en 324. Or les chrétiens se déchirent sur l'enseignement du prêtre Arius, pour qui le Fils n'est pas l'égal du Père. Pour l'empereur, qui compte sur cette foi pour souder ses territoires, la dispute est un danger public. Le concile condamne Arius et rédige un texte commun, mais la querelle dure des décennies. Un précédent est né : le pouvoir politique convoque les évêques et appuie leurs décisions. Quand un État s'appuie sur une croyance, ses disputes internes deviennent des affaires d'État.",
+   "o": [
+    "Une Église divisée menaçait l'unité de l'Empire",
+    "Une Église unie refusait de payer des impôts",
+    "Les évêques voulaient élire un autre empereur",
+    "Le pape l'avait condamné à organiser ce débat",
+    "Les païens exigeaient un accord entre chrétiens",
+    "Les Perses menaçaient de se convertir avant lui",
+    "Le Sénat lui imposait de choisir une religion",
+    "Les soldats refusaient de combattre le dimanche"
+   ],
+   "q": "En 325, l'empereur Constantin, qui n'est pas encore baptisé, réunit des évêques à Nicée pour trancher un débat sur la nature du Christ. Pourquoi s'en mêle-t-il ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Metternich et Castlereagh veulent un équilibre : aucune puissance dominante, mais aucune trop affaiblie non plus. Ils rendent le trône aux Bourbons et évitent de les discréditer par une paix trop dure. Après les Cent-Jours, la note s'alourdit, avec une indemnité et une occupation, terminée dès 1818. L'Europe évite ensuite une guerre générale entre grandes puissances pendant des décennies. Le prix est lourd : les peuples n'ont pas été consultés, d'où des révoltes. Une paix dure mieux si le vaincu a intérêt à la respecter.",
+   "o": [
+    "Une France humiliée relancerait la guerre",
+    "Une France ruinée ne paierait plus son pain",
+    "Une France agrandie arrêterait les Ottomans",
+    "Une France neutre servirait de zone de commerce",
+    "Une France affaiblie rejoindrait l'Angleterre",
+    "Une France sans roi serait plus facile à occuper",
+    "Une France généreuse leur offrirait ses colonies",
+    "Une France isolée se tournerait vers l'Amérique"
+   ],
+   "q": "En 1814-1815, après vingt ans de guerre, les vainqueurs de Napoléon laissent à la France l'essentiel de son territoire et l'associent aux discussions. Quel est leur calcul ?",
+   "t": "histoire"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "L'Autriche était coupée en quatre zones, comme l'Allemagne. En avril 1955, ses dirigeants acceptent à Moscou une neutralité à la suisse, et des livraisons en échange des biens réclamés par l'URSS. Le traité est signé en mai. L'Union soviétique perd une zone, mais évite un membre de plus pour l'OTAN et montre un exemple tentant à l'Allemagne de l'Ouest, qui vient justement de rejoindre l'alliance. Vienne en profite pour accueillir des organisations internationales. Être neutre n'est pas forcément un choix moral : cela peut être le prix d'une liberté.",
+   "o": [
+    "La promesse que l'Autriche restera neutre",
+    "L'entrée de l'Autriche dans le bloc de l'Est",
+    "Le départ des Américains d'Allemagne de l'Ouest",
+    "Une base navale permanente sur le Danube",
+    "La reconnaissance du mur de Berlin par l'Ouest",
+    "Le retour de la Hongrie dans son camp",
+    "Un siège autrichien au pacte de Varsovie",
+    "La fin du plan Marshall dans toute l'Europe"
+   ],
+   "q": "En 1955, les troupes soviétiques quittent l'est de l'Autriche, occupé depuis dix ans, sans combat. Qu'est-ce que Moscou obtient en échange ?",
+   "t": "geo"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un touriste réserve tôt et renonce si c'est cher, un voyageur d'affaires réserve tard et paiera presque n'importe quoi. Un prix unique ferait perdre l'un ou offrirait un cadeau à l'autre. La compagnie utilise donc des indices, comme la date d'achat ou la nuit du samedi sur place, pour les séparer. Le siège vide ne vaut plus rien au décollage, ce qui pousse aussi à le remplir. Les économistes parlent de discrimination par les prix : tarifs étudiants et soldes suivent la même logique. Ton comportement révèle ce que tu es prêt à payer.",
+   "o": [
+    "Faire payer à chacun le plus qu'il accepte",
+    "Récompenser les passagers les plus légers",
+    "Respecter un tarif fixé par les aéroports",
+    "Aider les voyageurs à mieux se répartir à bord",
+    "Compenser les bagages perdus l'an dernier",
+    "Encourager les gens à prendre le train",
+    "Payer moins d'impôts sur chaque billet",
+    "Rembourser le carburant du vol précédent"
+   ],
+   "q": "Dans le même avion, ton voisin a payé son billet trois fois moins cher que toi, pour un siège identique. Quel est l'intérêt de la compagnie ?",
+   "t": "eco"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Le scanner découvre que certains « peu avancés » avaient déjà des métastases, et les reclasse. Ils étaient les plus fragiles du premier groupe, qui s'améliore donc sans eux. Mais ils vont mieux que la plupart du second groupe, qui s'améliore aussi en les recevant. Personne n'a vécu un jour de plus. Alvan Feinstein décrit ce piège en 1985 pour le cancer du poumon, et le nomme d'après une blague de l'humoriste Will Rogers. Quand toutes les moyennes montent d'un coup, vérifie d'abord si les groupes contiennent les mêmes gens.",
+   "o": [
+    "Des malades ont changé de catégorie",
+    "Le scanner a un léger effet curatif",
+    "Les malades graves ont été refusés",
+    "Les médecins ont soigné plus tôt",
+    "Les deux groupes se sont agrandis",
+    "Les malades ont repris confiance",
+    "Les patients étaient plus jeunes",
+    "Le hasard favorise les petits groupes"
+   ],
+   "q": "Un hôpital achète un scanner qui repère de minuscules métastases. L'année suivante, la survie progresse chez les malades « peu avancés » ET chez les « très avancés », sans nouveau traitement. Comment est-ce possible ?",
+   "t": "sciences"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Nochlin refuse deux réponses faciles : dire qu'elles manquaient de talent, ou seulement ressortir des noms oubliés. Elle regarde les conditions : pour peindre l'histoire, le genre le plus prestigieux, il fallait étudier le corps nu. Or cet enseignement a longtemps été interdit aux femmes, et l'École des beaux-arts de Paris ne les admet qu'en 1897. Beaucoup de celles qui ont percé avaient un père peintre, comme Artemisia Gentileschi. Le « génie » a donc besoin d'une école, d'un réseau et de temps. Avant de juger un résultat, regarde qui avait le droit d'essayer.",
+   "o": [
+    "On leur fermait la formation et les institutions",
+    "Elles préféraient la musique et la littérature",
+    "Leurs œuvres ont toutes été perdues ou brûlées",
+    "Elles peignaient mieux, mais sans signer",
+    "Le génie artistique est un don très rare",
+    "Les musées n'existaient pas à leur époque",
+    "Elles vendaient leurs toiles trop peu cher",
+    "Les peintres hommes détruisaient souvent leurs ateliers"
+   ],
+   "q": "En 1971, l'historienne Linda Nochlin demande pourquoi il n'y a pas eu de « grandes artistes femmes » reconnues comme Michel-Ange. Quelle réponse donne-t-elle ?",
+   "t": "arts"
+  }
+ ]
+}

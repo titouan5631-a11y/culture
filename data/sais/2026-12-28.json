@@ -1,0 +1,65 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "Réserve fédérale de Chicago, 2018 (en anglais)",
+     "u": "https://www.chicagofed.org/publications/chicago-fed-letter/2018/396"
+    },
+    {
+     "n": "NPR, à partir des estimations de Ruth Judson (en anglais)",
+     "u": "https://www.npr.org/sections/money/2013/04/12/177051690/most-100-bills-live-outside-the-u-s"
+    }
+   ],
+   "tag": "Argent",
+   "text": [
+    "Les billets ne sont pas suivis un par un, donc il s'agit d'estimations. Ruth Judson, économiste à la banque centrale américaine, évaluait en 2011 à environ deux tiers la part des coupures de 100 dollars détenues à l'étranger. En 2018, la Réserve fédérale de Chicago citait près de 80 %, et plus de 60 % pour l'ensemble des billets américains.",
+    "Beaucoup dorment dans des tiroirs. Quand la monnaie locale s'effondre ou que les banques font peur, une coupure de 100 dollars devient un compte d'épargne facile à cacher."
+   ],
+   "title": "La plupart des billets de 100 dollars circulent hors des États-Unis",
+   "why": "Un billet coûte une dizaine de centimes à imprimer, mais il faut fournir pour 100 dollars de valeur pour l'obtenir. Washington bénéficie donc d'une sorte de prêt sans intérêts, accordé par des inconnus du monde entier. Pour certains économistes, ces grosses coupures aident surtout la fraude et les trafics, et il faudrait les supprimer. D'autres répondent qu'elles protègent aussi des familles ordinaires dans des pays instables. Une monnaie forte s'exporte comme un produit : ce que les gens achètent, c'est de la confiance."
+  },
+  {
+   "src": [
+    {
+     "n": "FAO, ressources en eau (en anglais)",
+     "u": "https://fao.org/4/i2490e/i2490e04b.pdf"
+    },
+    {
+     "n": "Schyns et al., 2015, le cas de la Jordanie (en anglais)",
+     "u": "https://core.ac.uk/download/322975213.pdf"
+    }
+   ],
+   "tag": "Ressources",
+   "text": [
+    "Selon la FAO, l'agriculture représente environ 70 % de l'eau douce prélevée dans le monde. Faire pousser une tonne de blé demande en moyenne plus de 1 000 tonnes d'eau. Acheter ce blé ailleurs, c'est donc éviter de dépenser cette eau chez soi.",
+    "Le géographe Tony Allan a appelé cela l'« eau virtuelle », dans les années 1990. En Jordanie, l'un des pays les plus secs du monde, une étude de 2015 estimait que 86 % de l'eau liée à la consommation des habitants était dépensée à l'étranger, sur la période 1996-2005."
+   ],
+   "title": "Un pays peut importer de l'eau par millions de tonnes sans qu'aucun tuyau traverse sa frontière",
+   "why": "On annonce souvent des guerres de l'eau au Moyen-Orient. Pour Allan, les importations de céréales ont discrètement calmé une partie de la tension. Mais le problème change de forme : le pays dépend des prix mondiaux, des ports et de ses fournisseurs. Des critiques ajoutent que l'idée ne dit pas si l'eau était rare là où le blé a poussé, et certains pays exportent des cultures en vidant leurs nappes. Derrière un échange de marchandises, cherche la ressource cachée qui voyage avec."
+  },
+  {
+   "src": [
+    {
+     "n": "Abarca et Ramírez-Varas, Journal of Development Studies, 2025 (en anglais)",
+     "u": "https://econpapers.repec.org/RePEc:taf:jdevst:v:61:y:2025:i:5:p:819-843"
+    },
+    {
+     "n": "UNESCO, Mémoire du monde (en anglais)",
+     "u": "https://en.unesco.org/memoryoftheworld/registry/209"
+    },
+    {
+     "n": "Forces News, pays sans forces armées (en anglais)",
+     "u": "https://www.forcesnews.com/world/which-countries-have-no-armed-forces"
+    }
+   ],
+   "tag": "Pouvoir",
+   "text": [
+    "Le Costa Rica sort d'une guerre civile en 1948. Le camp vainqueur dissout l'armée, et la Constitution de 1949 interdit une armée permanente. Le pays garde une police armée et peut recréer des troupes en cas de besoin. Le Panama a fait un choix proche dans les années 1990, et l'Islande, membre de l'OTAN, n'a pas d'armée non plus.",
+    "Une étude publiée en 2025 compare le Costa Rica à un pays fictif composé de voisins semblables. Elle estime que sa richesse par habitant a augmenté de 2,28 % par an entre 1950 et 2010, contre 1,46 % sans ce changement de voie."
+   ],
+   "title": "Une vingtaine d'États n'ont pas d'armée, et le Costa Rica a supprimé la sienne juste après une guerre civile",
+   "why": "Dans beaucoup de pays, l'armée menace plus souvent le gouvernement que l'ennemi. La supprimer retirait donc aux perdants l'outil d'un coup d'État, et libérait de l'argent pour l'école et la santé. Les sceptiques rappellent que le pays profite de la protection américaine et d'un traité régional, et que d'autres réformes ont eu lieu en même temps. La solution n'est donc pas copiable partout, surtout face à un voisin hostile. Elle montre pourtant qu'une armée a deux visages : elle protège l'État, et elle peut le prendre."
+  }
+ ]
+}

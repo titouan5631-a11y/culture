@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "d": 1,
+   "e": "Andrew Wakefield publie en 1998 un article sur douze enfants, retiré en 2010 pour ses fautes graves. De grandes études n'ont trouvé aucun lien avec l'autisme. Mais la vaccination passe d'environ 92 % à 80 %, loin des 95 % nécessaires. En 2008, les autorités déclarent la maladie de nouveau installée. La peur d'un geste qu'on fait pèse plus que celle d'une maladie qu'on ne voit plus : le vaccin est victime de son succès. Démentir prend des années, inquiéter prend un jour.",
+   "q": "Comment une étude truquée a ramené la rougeole au Royaume-Uni, 1998-2008",
+   "s": [
+    "Un médecin publie une étude truquée sur un vaccin",
+    "Les médias diffusent la peur d'un lien avec l'autisme",
+    "Des parents inquiets renoncent à faire vacciner",
+    "Le virus retrouve assez d'enfants non protégés",
+    "La rougeole circule à nouveau en continu"
+   ],
+   "t": "psycho"
+  },
+  {
+   "d": 2,
+   "e": "Environ 270 000 personnes installent l'application, mais Facebook laissait alors accéder aux données des amis : jusqu'à 87 millions de profils sont touchés. Cambridge Analytica les récupère, Christopher Wylie parle en mars 2018, et l'amende record tombe en juillet 2019. L'effet réel sur des votes n'a jamais été démontré, beaucoup de chercheurs en doutent. Le vrai problème est ailleurs : tes données dépendent aussi des choix de tes proches. La vie privée n'est donc pas seulement une affaire individuelle.",
+   "q": "D'un test de personnalité à une amende de 5 milliards de dollars",
+   "s": [
+    "Des internautes remplissent un test sur Facebook",
+    "L'application aspire aussi les données de leurs amis",
+    "Une société de conseil politique obtient ces profils",
+    "Un ancien employé révèle l'affaire à la presse",
+    "Les autorités américaines sanctionnent Facebook"
+   ],
+   "t": "medias"
+  },
+  {
+   "d": 2,
+   "e": "Quand le transport coûte moins cher, la distance ne protège plus. Les prix agricoles plongent dans les années 1870-1890. Le Royaume-Uni accepte le pain bon marché et sacrifie ses paysans. La France, où les ruraux sont nombreux et votent, choisit en 1892 l'inverse avec Jules Méline, soutenu aussi par des industriels. Les consommateurs paient plus cher, et des historiens y voient un frein à la modernisation. Leçon : une même vague mondiale donne des politiques opposées selon qui pèse dans les urnes.",
+   "q": "Comment du blé américain a fait monter les droits de douane français, 1860-1892",
+   "s": [
+    "Trains et vapeurs rapprochent l'Amérique de l'Europe",
+    "Du blé bon marché arrive en masse dans les ports",
+    "Le prix du blé français s'effondre",
+    "Les agriculteurs réclament d'être protégés",
+    "La loi Méline augmente les droits de douane"
+   ],
+   "t": "eco"
+  },
+  {
+   "d": 2,
+   "e": "Un mur ne sert à rien si l'on peut le contourner : dès septembre 1989, la fuite par la Hongrie et les manifestations mettent le régime sous pression. Il rédige de nouvelles règles, prévues pour le lendemain et avec visa. Le 9 novembre, Günter Schabowski, mal informé, répond « immédiatement » à un journaliste. Sans ordre, les gardes débordés cèdent. L'erreur a fixé l'heure, pas la cause : Gorbatchev avait déjà renoncé à envoyer des chars. Un pouvoir usé tombe souvent sur un détail.",
+   "q": "Comment une frontière ouverte en Hongrie a fait tomber le mur de Berlin, 1989",
+   "s": [
+    "La Hongrie ouvre sa frontière avec l'Autriche",
+    "Des milliers d'Allemands de l'Est fuient par là",
+    "Le régime prépare des règles de voyage plus souples",
+    "Un porte-parole les annonce valables tout de suite",
+    "La foule se presse et les gardes ouvrent le Mur"
+   ],
+   "t": "geo"
+  },
+  {
+   "d": 2,
+   "e": "Le Salon décidait presque seul des carrières : être refusé, c'était ne pas vendre. En 1863, l'empereur laisse le public juger. On rit du Déjeuner sur l'herbe, mais l'idée qu'un jury peut se tromper est née. Les refus continuent, et en 1874, Monet, Degas, Renoir ou Berthe Morisot exposent à leur compte, chez le photographe Nadar. Marchands et critiques remplacent peu à peu l'Académie. Quand un gardien bloque trop de monde, les exclus finissent par construire une autre porte.",
+   "q": "Comment des tableaux refusés ont mené à la première exposition impressionniste, 1863-1874",
+   "s": [
+    "Le jury du Salon officiel rejette des milliers d'œuvres",
+    "Les artistes recalés protestent bruyamment",
+    "Napoléon III leur accorde une exposition à part",
+    "Le public y découvre Manet et crie au scandale",
+    "De jeunes peintres finissent par exposer sans jury"
+   ],
+   "t": "arts"
+  }
+ ]
+}
