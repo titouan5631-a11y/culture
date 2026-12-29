@@ -1,0 +1,429 @@
+{
+ "qs": [
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Avant, chaque étage de plus voulait dire des marches, avec l'eau et le charbon à porter. Le confort s'arrêtait donc vers le 2e étage, et le haut revenait aux plus pauvres. L'ascenseur supprime l'effort : il ne reste en haut que la lumière, le calme et la vue. Les derniers étages deviennent peu à peu les plus chers, et d'anciennes chambres de bonne se vendent très cher. Une invention technique peut donc redistribuer les places sociales sans aucune loi. Demande-toi toujours quel effort caché explique un prix.",
+   "o": [
+    "L'arrivée de l'ascenseur",
+    "L'arrivée du gaz de ville",
+    "La mode des grands balcons",
+    "La hausse du prix du bois",
+    "La fin des domestiques logés",
+    "Le chauffage par le plancher",
+    "Le bruit croissant des voitures",
+    "L'interdiction de louer les caves"
+   ],
+   "q": "Dans les immeubles parisiens du XIXe siècle, les riches vivent au 2e étage et les domestiques sous les toits. Qu'est-ce qui renverse ensuite cette hiérarchie ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Quelqu'un qui a 100 amis apparaît dans 100 listes, quelqu'un qui en a 2 n'apparaît que dans 2. En regardant tes amis, tu tombes donc surtout sur des gens très entourés. Aucune erreur là-dedans, c'est de l'arithmétique. L'astuce sert contre les épidémies : vacciner un ami cité au hasard touche plus de personnes très connectées que vacciner au hasard. Sur les réseaux sociaux, elle donne à presque tout le monde l'impression d'être moins populaire. Avant de te comparer, demande comment l'échantillon a été choisi.",
+   "o": [
+    "Les gens très entourés figurent dans plus de listes",
+    "Les gens exagèrent le nombre de leurs amis",
+    "Les gens oublient de compter leurs vieux amis",
+    "Les gens populaires choisissent des amis isolés",
+    "Les amitiés ne sont presque jamais réciproques",
+    "Les jeunes ont beaucoup plus d'amis que leurs aînés",
+    "Les gens isolés refusent de répondre au sondage",
+    "Les amis d'enfance comptent deux fois en moyenne"
+   ],
+   "q": "En 1991, le sociologue Scott Feld démontre qu'en moyenne, tes amis ont plus d'amis que toi. Comment est-ce possible ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Baruch Fischhoff et Ruth Beyth montrent que beaucoup se souviennent avoir donné une plus forte probabilité à ce qui est vraiment arrivé. C'est le biais rétrospectif : une fois le résultat connu, il paraît évident. Conséquence, on juge durement un médecin ou un général qui ne pouvait pas savoir. On apprend aussi moins de ses erreurs, puisqu'on croit les avoir vues venir. En histoire, le piège est partout : 1914 n'avait rien de certain en 1913. Le remède est simple : note tes prévisions avant.",
+   "o": [
+    "Ils croient avoir mieux prévu qu'en réalité",
+    "Ils ont complètement oublié avoir répondu",
+    "Ils se rappellent leurs chiffres exacts",
+    "Ils sous-estiment la qualité de leurs réponses",
+    "Ils accusent les journaux de les avoir trompés",
+    "Ils copient les réponses de leurs voisins",
+    "Ils changent d'avis sur la politique de Nixon",
+    "Ils refusent d'admettre que le voyage a eu lieu"
+   ],
+   "q": "En 1972, des étudiants estiment la probabilité de divers résultats du voyage de Nixon en Chine. Plus tard, on leur demande de se rappeler leurs réponses. Que constate-t-on ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Les notes se ressemblent trop pour des qualités si différentes. L'impression générale déborde sur chaque détail : Thorndike appelle cela l'effet de halo. Il profite à ceux qui présentent bien, et il pénalise ceux qui ratent leur première impression. Les marques l'exploitent en associant un produit à une célébrité admirée. Pour s'en protéger, on note un critère à la fois, sans voir les autres notes ni le nom, comme dans une copie anonyme. Une bonne évaluation se joue surtout dans la procédure.",
+   "o": [
+    "Un homme bien noté sur un point l'est sur tous",
+    "Les plus intelligents sont les plus mal notés",
+    "Les officiers notent tous leurs hommes pareil",
+    "Le physique ne joue jamais dans les notes",
+    "Les notes changent selon l'heure de la journée",
+    "Les hommes se notent mieux que leurs officiers",
+    "Les officiers âgés donnent de meilleures notes",
+    "Les notes tombent juste dans presque tous les cas"
+   ],
+   "q": "En 1920, Edward Thorndike étudie des officiers qui notent leurs hommes séparément sur le physique, l'intelligence et le caractère. Qu'est-ce qui l'étonne ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Le liberum veto devait protéger la liberté des nobles contre le roi. Mais une règle d'unanimité donne le pouvoir au plus facile à acheter. Impossible alors de voter l'impôt et l'armée nécessaires, ce qui arrange les voisins. La Pologne tente une réforme en 1791, trop tard : elle disparaît de la carte en 1795. Les historiens citent aussi le poids des grandes familles et la force des voisins. La leçon vaut pour toute organisation : plus une règle exige l'accord de tous, plus un seul acteur peut la prendre en otage.",
+   "o": [
+    "Elles paient des députés pour tout bloquer",
+    "Elles exigent la même règle pour leurs parlements",
+    "Elles font élire des députés russes et prussiens",
+    "Elles proposent de supprimer cette règle",
+    "Elles refusent de signer tout traité avec elle",
+    "Elles achètent les terres de la famille royale",
+    "Elles déplacent la Diète dans leurs capitales",
+    "Elles attendent que la noblesse quitte le pays"
+   ],
+   "q": "Au XVIIIe siècle, un seul député polonais peut annuler tout le travail de la Diète en disant non. Comment la Russie et la Prusse en profitent-elles ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Personne ne lit le slogan, mais son absence se remarquerait. En l'accrochant, le marchand dit « j'obéis », et pousse ses voisins à faire pareil. Le régime tient donc moins par la croyance que par des millions de petits gestes de conformité. Pour Havel, dissident tchécoslovaque, la faille est là : celui qui retire le panneau montre que le roi est nu. Quand un discours officiel sonne faux, regarde ce qu'il oblige à faire.",
+   "o": [
+    "À montrer à tous qu'il se soumet",
+    "À convaincre les clients du quartier",
+    "À repérer les membres du Parti",
+    "À attirer des clients étrangers",
+    "À cacher le manque de légumes",
+    "À préparer les prochaines élections",
+    "À se moquer discrètement du régime",
+    "À obtenir un meilleur emplacement"
+   ],
+   "q": "Dans un essai de 1978, Václav Havel décrit un marchand de légumes qui accroche un slogan communiste auquel personne ne croit. À quoi sert ce panneau, selon lui ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "En période de crise, chacun garde son argent par peur, donc les commerces vendent moins et licencient. Un billet qui fond punit celui qui dort dessus. L'idée vient de Silvio Gesell, que Keynes citera avec intérêt. À Wörgl, des travaux sont financés et le chômage recule, mais la banque centrale interdit l'expérience en 1933 pour garder son monopole. Les économistes restent prudents : une seule ville, treize mois. Le mécanisme à retenir : une monnaie sert à payer et à épargner, et ces deux rôles peuvent se gêner.",
+   "o": [
+    "Pousser chacun à les dépenser vite",
+    "Faire baisser tous les salaires",
+    "Décourager les achats à crédit",
+    "Récompenser les plus gros épargnants",
+    "Rembourser la dette de l'Autriche",
+    "Empêcher les faux billets de circuler",
+    "Financer une armée municipale",
+    "Attirer les touristes allemands"
+   ],
+   "q": "En 1932, en pleine crise, la petite ville autrichienne de Wörgl émet des billets qui perdent 1 % de leur valeur chaque mois. Quel est le but ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Chaque jour, quelques banques disaient à quel taux elles pensaient pouvoir emprunter. Or elles avaient des paris dépendant de ce taux, et annoncer un chiffre bas faisait croire à leur bonne santé en 2008. Une minuscule variation, sur de telles sommes, rapporte beaucoup. Les régulateurs ont infligé des milliards d'amendes, même si la justice britannique a annulé en 2025 des condamnations de traders. Depuis, on utilise des taux calculés sur de vraies transactions. Méfie-toi d'une mesure fournie par ceux qu'elle enrichit.",
+   "o": [
+    "Il reposait sur les déclarations des banques",
+    "Il était calculé une seule fois par an",
+    "Il dépendait du prix de l'or à Londres",
+    "Il était fixé par un ministre britannique",
+    "Il était tiré au sort entre plusieurs banques",
+    "Il venait d'un logiciel piraté de l'étranger",
+    "Il suivait en secret le taux de la Fed",
+    "Il ignorait les prêts en dollars"
+   ],
+   "q": "Le Libor, un taux publié à Londres, servait de base à plus de 300 000 milliards de dollars de contrats. Pourquoi a-t-il pu être faussé pendant des années ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Une centrale nucléaire coûte cher à construire et peu à faire tourner : l'arrêter chaque soir n'a guère d'intérêt. Il fallait donc trouver des clients la nuit. Un ballon isolé garde la chaleur jusqu'au matin, comme une batterie très bon marché. Des millions de foyers ont ainsi lissé la demande sans y penser. Aujourd'hui, le solaire crée un surplus en milieu de journée, et des heures creuses se déplacent vers l'après-midi. Un prix n'est pas qu'une facture : c'est un signal qui déplace les comportements.",
+   "o": [
+    "La demande est faible la nuit, pas les centrales",
+    "L'eau froide est plus pure pendant la nuit",
+    "Les ballons s'usent moins vite dans le noir",
+    "L'électricité circule mieux quand il fait froid",
+    "Les compteurs sont moins précis pendant la nuit",
+    "Les centrales paient bien moins d'impôts la nuit",
+    "Les pannes sont interdites en pleine journée",
+    "Les réparateurs travaillent surtout la nuit"
+   ],
+   "q": "En France, pourquoi a-t-on encouragé les ballons d'eau chaude à chauffer la nuit, avec un tarif « heures creuses » moins cher ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Raffiner coûte presque pareil partout, donc le transport fait la différence. Rockefeller promet aux compagnies de train des volumes énormes et réguliers, et obtient en échange des tarifs réduits. En 1872, un projet prévoyait même de lui verser une part de ce que payaient ses rivaux. Il échoue devant la colère des producteurs, mais la peur aide Rockefeller à racheter en quelques semaines presque toutes les raffineries concurrentes de Cleveland. La Standard Oil sera démantelée en 1911. Pour dominer un marché, il suffit souvent de tenir le passage obligé.",
+   "o": [
+    "Des rabais secrets des chemins de fer",
+    "Des puits offerts par le gouvernement",
+    "Des ouvriers venus de force d'Europe",
+    "Des machines interdites à ses rivaux",
+    "Des prêts gratuits de la banque centrale",
+    "Des droits de douane sur le pétrole russe",
+    "Des brevets sur la lampe à pétrole",
+    "Des bateaux de guerre pour l'exportation"
+   ],
+   "q": "Dans les années 1870, Rockefeller vend son pétrole raffiné moins cher que des rivaux parfois aussi efficaces. Quel avantage caché l'aide à les absorber ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Un fleuve de plaine ronge une rive et dépose des sédiments sur l'autre. En 1864, une crue du Rio Grande fait passer un morceau du Mexique du côté des États-Unis. La dispute du Chamizal dure un siècle, jusqu'à un accord en 1963, et on enferme alors le fleuve dans un canal en béton. Le droit distingue le glissement lent, qui déplace la frontière, et le saut brutal, qui la laisse en place. Une frontière dite naturelle reste donc une décision humaine, qu'il faut entretenir.",
+   "o": [
+    "Le fleuve bouge et des terres changent de rive",
+    "Le fleuve devient salé et les ports ferment",
+    "Le fleuve s'élargit et engloutit les capitales",
+    "Le fleuve se remplit de sable et devient un lac",
+    "Le fleuve inverse son cours à chaque saison",
+    "Le fleuve gèle et la frontière est annulée",
+    "Le fleuve se creuse et les bateaux coulent",
+    "Le fleuve se divise et crée un nouvel État"
+   ],
+   "q": "Beaucoup de pays ont choisi un fleuve comme frontière. Quel problème physique peut surgir au fil des décennies ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "La bande porte le nom du chancelier Caprivi. Berlin rêvait de relier par l'eau ses colonies de l'ouest et de l'est, mais des chutes de plus de 100 mètres et plusieurs rapides coupent le fleuve. Le traité a été négocié en Europe, par des gens qui connaissaient mal le terrain. Le tracé, lui, est resté : la Namibie indépendante en a hérité, avec des habitants séparés de leurs voisins. Une erreur de carte peut durer plus longtemps que l'empire qui l'a commise.",
+   "o": [
+    "Les chutes Victoria barrent la route",
+    "Le Zambèze coule vers l'Atlantique",
+    "Le Zambèze est à sec presque toute l'année",
+    "Le Portugal bombarde les bateaux allemands",
+    "Les bateaux allemands sont trop larges",
+    "La bande est vendue aux Boers dès 1891",
+    "Le désert recouvre la bande en dix ans",
+    "Les Allemands ne trouvent jamais le fleuve"
+   ],
+   "q": "Au nord de la Namibie, une étrange bande de terre de 450 km s'étire vers l'est. L'Allemagne l'obtient en 1890 pour atteindre le Zambèze, puis l'océan Indien. Pourquoi est-ce un échec ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Des théoriciens comme l'Italien Giulio Douhet pensaient qu'un peuple bombardé forcerait vite son gouvernement à céder. Or la peur ne devient pas de la révolte quand l'ennemi est clairement désigné. Abris, évacuations et routines permettent de tenir, malgré plus de 40 000 civils tués. Les Alliés feront pourtant le même pari contre les villes allemandes, avec un effet discuté sur le moral. L'image d'un peuple uni a aussi été embellie par la propagande. Faire souffrir une population ne suffit pas à changer une décision politique.",
+   "o": [
+    "Les gens s'adaptent et le pays continue la guerre",
+    "Le gouvernement quitte Londres pour le Canada",
+    "La famille royale signe une paix séparée",
+    "Les usines d'avions s'arrêtent jusqu'en 1945",
+    "Une révolte populaire renverse le gouvernement Churchill",
+    "Les ouvriers refusent en masse de travailler",
+    "Les États-Unis cessent toute aide au pays",
+    "L'armée allemande débarque dans le chaos"
+   ],
+   "q": "En 1940-1941, l'Allemagne bombarde Londres pendant des mois pour faire craquer les Britanniques. Quel est le résultat principal ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Tant que les rangs tiennent, les hommes se couvrent avec leurs boucliers et peu tombent. Celui qui fuit n'a plus ni bouclier ni voisin. Cela aide à comprendre pourquoi tant de batailles antiques sont très déséquilibrées : le vainqueur perd peu, le vaincu énormément. Ardant du Picq en tire une idée forte : l'arme décisive est la confiance entre soldats, donc la discipline et la cohésion. Il y a des exceptions, comme Cannes, où les Romains sont encerclés. Un groupe s'effondre souvent d'un coup, quand chacun croit que les autres vont lâcher.",
+   "o": [
+    "Quand un camp prend peur et tourne le dos",
+    "Quand les deux lignes se percutent en courant",
+    "Quand les archers tirent leurs premières flèches",
+    "Quand la nuit tombe sur les combattants",
+    "Quand les chefs se battent en duel",
+    "Quand le vainqueur rentre dans son camp",
+    "Quand la cavalerie se place sur les ailes",
+    "Quand les deux armées se reposent"
+   ],
+   "q": "Au XIXe siècle, l'officier français Charles Ardant du Picq étudie les batailles antiques. À quel moment les pertes deviennent-elles énormes, selon lui ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Le principe s'appelle non bis in idem : pas deux fois pour la même chose. Sinon, un État pourrait recommencer jusqu'à obtenir la condamnation voulue, et un innocent ne serait jamais tranquille. En France, la révision existe seulement en faveur d'un condamné. L'Angleterre a fait un autre choix en 2003 : un nouveau procès y est possible pour des crimes très graves, avec des preuves nouvelles et solides. Chaque système arbitre entre vérité et stabilité. Une bonne règle se juge aussi à ce qu'un mauvais pouvoir pourrait en faire.",
+   "o": [
+    "Rien, on ne rejuge pas les mêmes faits",
+    "Rouvrir le procès avec un nouveau jury",
+    "Le condamner sans procès, grâce à l'aveu",
+    "Annuler l'acquittement par un décret",
+    "Le juger, mais avec une peine réduite",
+    "Demander l'avis des anciens jurés",
+    "Envoyer l'affaire devant l'ONU",
+    "Attendre l'accord de la victime"
+   ],
+   "q": "En France, un homme jugé pour meurtre est acquitté définitivement. Dix ans plus tard, il avoue. Que peut faire la justice pénale ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Sous le nazisme, des juges ont appliqué des lois atroces en disant obéir au droit. Radbruch garde la règle générale : une loi, même injuste, s'applique, car la sécurité juridique compte. Mais au-delà d'un seuil intolérable, elle cesse d'être du droit. Après 1990, des tribunaux allemands s'en servent pour condamner d'anciens gardes du mur de Berlin. Le Britannique H. L. A. Hart critique l'idée : mieux vaut dire « c'était la loi, mais trop immorale pour être obéie ». La question reste ouverte : qui décide où est le seuil ?",
+   "o": [
+    "Une loi d'une injustice insupportable n'est plus du droit",
+    "Une loi votée sans débat public doit toujours être annulée",
+    "Une loi vieille de plus de trente ans ne lie plus un juge",
+    "Une loi contraire aux coutumes locales perd toute force",
+    "Une loi impopulaire doit être soumise à un référendum",
+    "Une loi mal rédigée profite toujours au plus faible",
+    "Une loi pénale ne s'applique jamais à un fonctionnaire",
+    "Une loi étrangère plus juste remplace la loi nationale"
+   ],
+   "q": "Avant 1933, le juriste allemand Gustav Radbruch insiste sur l'obéissance des juges à la loi écrite. En 1946, il propose une exception. Laquelle ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "L'attention est limitée, et elle varie selon l'heure. Le vendredi soir, le public décroche et les rédactions tournent au ralenti : le lundi, un autre sujet a pris la place. Même logique quand on publie un rapport gênant le jour d'une finale ou d'une catastrophe. Des économistes ont repéré que des entreprises annoncent plus volontiers de mauvais résultats le vendredi. La ruse marche moins bien quand un média flaire l'affaire. Regarde donc quand une information sort, pas seulement ce qu'elle dit.",
+   "o": [
+    "Moins de gens suivent l'actualité le week-end",
+    "Les journalistes sont en congé le samedi",
+    "La loi interdit les annonces le lundi",
+    "Les tribunaux sont ouverts le dimanche",
+    "Les gens ont meilleure mémoire le vendredi",
+    "Les réseaux sociaux sont peu modérés le week-end",
+    "Les sondages sont publiés le vendredi",
+    "La Bourse punit les annonces du matin"
+   ],
+   "q": "Pourquoi un gouvernement ou une entreprise annonce-t-il souvent une mauvaise nouvelle le vendredi soir ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "C'est l'effet troisième personne. Davison part d'un récit de la guerre du Pacifique : des tracts japonais visent des soldats noirs américains, rien n'indique qu'ils les aient touchés, mais l'unité est retirée le lendemain. Les officiers avaient réagi à l'effet supposé sur les autres. Voilà un ressort de la censure : on veut protéger « les gens », rarement soi-même. L'effet a été retrouvé dans beaucoup d'enquêtes, avec une force variable. Quand tu penses « les autres se font avoir », pose-toi la question pour toi.",
+   "o": [
+    "Que les autres sont plus influencés que soi",
+    "Que les vieux médias mentent moins que les récents",
+    "Que les images trompent plus que les textes",
+    "Que les journalistes pensent tous la même chose",
+    "Que la publicité ne marche que sur les enfants",
+    "Que les mauvaises nouvelles sont toujours exagérées",
+    "Que les gens ne lisent jamais au-delà du titre",
+    "Que les médias étrangers sont plus honnêtes"
+   ],
+   "q": "En 1983, le sociologue W. Phillips Davison donne un nom à une erreur fréquente à propos des médias. Que croit-on à tort, selon lui ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Pour les fidèles, un saint protège le lieu où il repose et peut faire des miracles. Les foules qui viennent le prier mangent, dorment et donnent. En 828, des marchands de Venise rapportent d'Alexandrie des restes attribués à saint Marc : la cité gagne un patron prestigieux et plus d'indépendance face à ses rivales. De grandes églises sont bâties pour accueillir ces visiteurs. La foi était sincère, l'intérêt aussi, et les deux se renforçaient. Un symbole partagé peut devenir une vraie ressource économique et politique.",
+   "o": [
+    "Des pèlerins, de l'argent et du prestige",
+    "Une dispense complète de tout impôt royal",
+    "Le droit de choisir elles-mêmes le pape",
+    "Une armée fournie par les monastères",
+    "Le droit de frapper une monnaie d'or",
+    "La fin des guerres avec leurs voisines",
+    "Des terres données par le roi de France",
+    "Le droit de condamner les hérétiques"
+   ],
+   "q": "Au Moyen Âge, des villes se disputent, et parfois volent, les reliques d'un saint. Qu'ont-elles à y gagner ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Assmann parle de « distinction mosaïque », d'après Moïse. Pour lui, le tournant n'est pas de passer de plusieurs dieux à un seul, mais d'introduire le vrai et le faux en religion. Avant, on pouvait traduire un dieu dans la langue du voisin, y compris pour jurer un traité. L'idée a été très discutée : on lui a reproché de lier monothéisme et intolérance, alors que les cités polythéistes faisaient aussi la guerre et persécutaient parfois. Il a nuancé ensuite. Une nouvelle idée du vrai redessine toujours la frontière entre nous et les autres.",
+   "o": [
+    "Les dieux des autres deviennent de faux dieux",
+    "Les prêtres prennent le pouvoir sur les rois",
+    "La vie après la mort est imaginée pour la première fois",
+    "Les temples s'ouvrent aux peuples étrangers",
+    "La religion devient une affaire privée",
+    "Les rois cessent d'invoquer le ciel à la guerre",
+    "Les sacrifices disparaissent du jour au lendemain",
+    "Les dieux sont classés sous un chef unique"
+   ],
+   "q": "Dans l'Antiquité, on identifiait souvent les dieux d'un peuple à ceux d'un autre, comme Zeus et Jupiter. Selon l'égyptologue Jan Assmann, que change le monothéisme biblique ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "L'aide aux insurgés américains a creusé une dette déjà lourde, et les intérêts dévorent le budget. Les plus riches, nobles et clergé, paient peu et bloquent les réformes. Le roi doit donc demander un accord plus large. Mais réunir des représentants, c'est leur donner une tribune : dès juin 1789, le tiers état se proclame Assemblée nationale. La faillite n'explique pas tout : mauvaises récoltes, pain cher et idées nouvelles ont compté. L'impôt oblige souvent un pouvoir à négocier, et c'est ainsi que naissent beaucoup de parlements.",
+   "o": [
+    "L'État, très endetté, a besoin de nouveaux impôts",
+    "Le peuple vient de prendre la Bastille",
+    "Le pape lui demande de réformer l'Église",
+    "L'Autriche menace d'envahir le royaume",
+    "La noblesse veut choisir un nouveau roi",
+    "Une loi impose une réunion chaque siècle",
+    "Les colonies françaises d'Amérique se sont soulevées",
+    "Le roi souhaite abolir la monarchie"
+   ],
+   "q": "Pourquoi Louis XVI convoque-t-il en 1789 les états généraux, qui ne s'étaient plus réunis depuis 1614 ?",
+   "t": "histoire"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "La paix nucléaire repose sur une vulnérabilité partagée : attaquer, c'est être détruit en retour. Un pays bien protégé pourrait frapper d'abord, puis arrêter la riposte affaiblie. En face, on construirait encore plus de missiles pour percer le bouclier. Le traité ABM coupe ce cercle, jusqu'au retrait américain de 2002, justifié par la menace de petits États armés. Ses critiques jugeaient immoral de laisser sa population sans protection. Le paradoxe reste : en stratégie, une arme purement défensive peut être la plus inquiétante.",
+   "o": [
+    "Un bouclier pourrait inciter à frapper en premier",
+    "Un bouclier empêcherait de lancer des satellites",
+    "Un bouclier violerait l'espace aérien des pays neutres",
+    "Un bouclier révélerait la position des sous-marins",
+    "Un bouclier rendrait les bombardiers inutilisables",
+    "Un bouclier obligerait à évacuer les grandes villes",
+    "Un bouclier ne marcherait que contre les avions",
+    "Un bouclier forcerait à partager ses codes secrets"
+   ],
+   "q": "En 1972, Washington et Moscou s'interdisent de protéger tout leur territoire contre les missiles nucléaires. Quelle logique stratégique justifie ce choix étrange ?",
+   "t": "geo"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Kodak gagnait beaucoup sur chaque film et chaque tirage. Lancer le numérique, c'était se concurrencer soi-même pour un produit alors médiocre et moins rentable. Clayton Christensen parle du dilemme de l'innovateur : les bonnes entreprises écoutent leurs clients actuels et ratent la rupture. Kodak n'est pourtant pas restée immobile : elle a vendu beaucoup d'appareils numériques dans les années 2000, sans retrouver ses marges, avant la faillite de 2012. Le succès d'hier devient un coût quand il faut changer. Celui qui n'a rien à perdre bouge plus vite.",
+   "o": [
+    "Il menaçait ses ventes très rentables de pellicules",
+    "Il avait déjà été breveté par une firme japonaise",
+    "Il était interdit par la loi américaine sur la vie privée",
+    "Il ne pouvait fonctionner que dans un studio",
+    "Il coûtait trop peu pour intéresser les clients",
+    "Il avait été volé à un laboratoire de l'armée",
+    "Il exigeait une connexion permanente à Internet",
+    "Il abîmait les yeux des personnes photographiées"
+   ],
+   "q": "En 1975, un ingénieur de Kodak fabrique un appareil photo numérique. Pourquoi l'entreprise, géante de la photo, tarde-t-elle à miser dessus ?",
+   "t": "eco"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Là où beaucoup de femmes candidataient, presque tout le monde était refusé, hommes compris. En mélangeant toutes les filières, on crée un écart qui n'existe pas dans chacune : c'est le paradoxe de Simpson. Le statisticien Peter Bickel et ses collègues l'ont montré en 1975. Cela n'exclut pas toute injustice : pourquoi si peu de places dans ces filières, et pourquoi ces orientations ? Le même piège touche les comparaisons d'hôpitaux ou de lycées. Avant de croire une moyenne, demande de quoi les groupes sont faits.",
+   "o": [
+    "Elles visaient plus souvent les filières sélectives",
+    "Elles étaient plus nombreuses que les hommes",
+    "Elles avaient oublié de compléter leur dossier",
+    "Elles étaient évaluées par des jurys plus âgés",
+    "Elles se présentaient toujours en fin d'année",
+    "Elles renonçaient après avoir été acceptées",
+    "Elles avaient été comptées deux fois dans les refus",
+    "Elles venaient surtout d'universités étrangères"
+   ],
+   "q": "En 1973, l'université de Berkeley admet 44 % des candidats et 35 % des candidates. Pourtant, filière par filière, on ne trouve presque aucun désavantage pour les femmes. Quelle est l'explication ?",
+   "t": "sciences"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Le théâtre classique nous fait vivre l'histoire avec le héros. Brecht s'en méfie : un public ému accepte le malheur comme un destin. En cassant l'illusion, il veut faire dire « cela pourrait se passer autrement ». Marxiste, exilé en 1933, il pense que l'art doit montrer les causes sociales, pas seulement les larmes. On lui répond que ses pièces touchent justement quand on s'attache, comme avec Mère Courage. Aujourd'hui, un personnage de série qui parle à la caméra utilise ce procédé.",
+   "o": [
+    "Que le public réfléchisse au lieu de s'oublier",
+    "Que le public croie que tout est réel",
+    "Que le spectacle coûte moins cher à monter",
+    "Que les acteurs puissent lire leur texte",
+    "Que les enfants suivent mieux l'histoire",
+    "Que le metteur en scène devienne la vedette",
+    "Que la pièce ressemble à un film muet",
+    "Que la salle puisse choisir la fin de l'histoire"
+   ],
+   "q": "Au théâtre, Bertolt Brecht montre les projecteurs, affiche des panneaux et fait parler les acteurs au public. Quel effet recherche-t-il ?",
+   "t": "arts"
+  }
+ ]
+}

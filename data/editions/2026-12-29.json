@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-29",
+ "headline": "Innovation, IA, frappes sur Cuba et OTAN",
+ "culture": [
+  {
+   "key": "Pour les SES : l'innovation rapporte un monopole temporaire, ce monopole pousse à innover, et l'innovation suivante le détruit. La croissance vient de ce cycle, avec des gagnants et des perdants.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "La recherche coûte cher et peut échouer. Si tout le monde pouvait copier aussitôt, peu d'entreprises prendraient ce risque. Le brevet, limité à 20 ans en général, offre donc un monopole provisoire en échange de la publication de l'invention. Mais trop de protection endort le gagnant et bloque les suivants. Toute la difficulté des politiques publiques est de trouver le bon dosage entre récompense et concurrence.",
+     "o": [
+      "Il garantit un avantage pendant un temps limité",
+      "Il interdit pour toujours l'entrée de concurrents",
+      "Il oblige l'État à financer toute la recherche",
+      "Il supprime le risque d'échec pour l'entreprise",
+      "Il impose de vendre le produit à prix coûtant",
+      "Il donne l'invention à tous dès le premier jour",
+      "Il protège les salariés contre un licenciement",
+      "Il fixe à l'avance le nombre de clients à servir"
+     ],
+     "q": "Pourquoi un brevet peut-il encourager l'innovation selon cette théorie ?"
+    },
+    {
+     "a": 0,
+     "e": "Celui qui domine un marché a beaucoup à perdre. Il peut racheter ses rivaux, faire pression sur la loi ou défendre des règles qui gênent les nouveaux. Des salariés menacés peuvent aussi résister, ce qui se comprend. La réponse n'est donc pas de laisser faire sans filet : protéger les personnes plutôt que les emplois condamnés rend le changement acceptable. C'est l'idée de la flexisécurité danoise, un bon exemple en copie.",
+     "o": [
+      "Des entreprises installées peuvent bloquer les nouveautés",
+      "Des innovations trop nombreuses font toujours chuter le PIB",
+      "Des chercheurs publics peuvent interdire les nouveaux produits",
+      "Des consommateurs refusent en général tout produit récent",
+      "Des pays riches ne peuvent plus inventer après un seuil",
+      "Des petites entreprises n'innovent jamais sans aide de l'État",
+      "Des machines finissent par supprimer la totalité des emplois",
+      "Des brevets rendent la concurrence impossible pour toujours"
+     ],
+     "q": "Quel risque le comité Nobel signale-t-il à propos de la destruction créatrice ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "Comité Nobel, prix d'économie 2025",
+     "u": "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/"
+    }
+   ],
+   "text": [
+    "En 1942, l'économiste autrichien Joseph Schumpeter décrit le capitalisme comme une tempête permanente. Les nouveautés n'arrivent pas à côté des anciennes activités : elles les remplacent. L'automobile chasse la calèche, le streaming chasse le DVD. Il appelle cela la destruction créatrice.",
+    "En 1992, le Français Philippe Aghion et le Canadien Peter Howitt en font un modèle mathématique. Une entreprise innove, prend le marché et gagne beaucoup d'argent pendant un temps. Ce gain attire un rival, qui innove à son tour et la détrône. Le niveau de vie monte, mais aucune place n'est acquise.",
+    "Ils ont reçu en 2025 la moitié du prix d'économie en mémoire d'Alfred Nobel. L'autre moitié est allée à l'historien Joel Mokyr. Son idée : les inventions ne s'enchaînent durablement que si l'on comprend pourquoi elles marchent, et si la société accepte le changement.",
+    "Le point délicat est politique. Les gagnants sont dispersés, les perdants sont visibles : une usine qui ferme, un métier qui disparaît. Le comité Nobel prévient que des entreprises installées et des groupes d'intérêt peuvent bloquer l'innovation si ces conflits sont mal gérés. D'où l'enjeu de la formation et de l'aide aux salariés touchés."
+   ],
+   "theme": "Économie, finance et entreprises",
+   "title": "Destruction créatrice : pourquoi la croissance fait des perdants"
+  },
+  {
+   "key": "Un LLM calcule la suite la plus plausible d'un texte. C'est puissant pour expliquer ou reformuler, mais une phrase bien écrite n'est pas une preuve.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "Une fausse citation peut ressembler parfaitement à une vraie : même style, même longueur, un auteur crédible. Le modèle est bon pour la forme, et rien ne l'oblige à vérifier le fond. Le relier à un moteur de recherche réduit le problème sans le supprimer. Pour une dissertation, l'habitude à prendre est simple : ne jamais citer un auteur ou un chiffre donné par une IA sans retrouver la source.",
+     "o": [
+      "Elle cherche un texte plausible, pas une vérité",
+      "Elle recopie toujours une page web mal rédigée",
+      "Elle a reçu l'ordre de tester ses utilisateurs",
+      "Elle confond les langues dès la première phrase",
+      "Elle manque d'électricité pendant ses calculs",
+      "Elle ne connaît que les livres du XXe siècle",
+      "Elle tire chaque mot au sort sans aucun calcul",
+      "Elle traduit d'abord ses réponses en binaire"
+     ],
+     "q": "Pourquoi une IA de ce type peut-elle inventer une fausse citation ?"
+    },
+    {
+     "a": 0,
+     "e": "Le sens d'un mot dépend de ses voisins : « avocat » change selon qu'on parle de tribunal ou de salade. L'attention donne plus de poids aux mots utiles, même éloignés. Les anciens modèles lisaient surtout mot après mot et perdaient le fil sur les longs textes. Autre avantage : ces calculs se font en parallèle, donc très vite sur des puces spécialisées. C'est l'une des raisons de la ruée mondiale sur les puces Nvidia.",
+     "o": [
+      "À repérer quels mots du contexte comptent entre eux",
+      "À vérifier chaque affirmation dans une encyclopédie",
+      "À garder l'utilisateur concentré devant son écran",
+      "À corriger les fautes avant de lire la question",
+      "À réduire la taille des textes gardés en mémoire",
+      "À choisir la langue parlée par le plus de monde",
+      "À supprimer les phrases jugées trop compliquées",
+      "À traduire les images en mots avant l'analyse"
+     ],
+     "q": "À quoi sert le mécanisme d'attention dans un Transformer ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "Google, cours sur les LLM",
+     "u": "https://developers.google.com/machine-learning/crash-course/llm/transformers?hl=fr"
+    },
+    {
+     "n": "Futura",
+     "u": "https://www.futura-sciences.com/tech/definitions/intelligence-artificielle-llm-28404/"
+    }
+   ],
+   "text": [
+    "Un grand modèle de langage, ou LLM, fait une chose étonnamment simple : il devine la suite. Il découpe le texte en petits morceaux, les jetons, qui peuvent être un mot, une partie de mot ou un caractère. Puis il calcule la probabilité de chaque jeton suivant, en choisit un, et recommence.",
+    "Pour devenir bon à ce jeu, il s'entraîne sur d'énormes quantités de textes et ajuste des milliards de réglages internes, les paramètres. On ne lui écrit pas les règles de grammaire : il les absorbe à force de corriger ses erreurs. Ensuite, des humains l'orientent vers des réponses utiles.",
+    "Le déclic date de 2017, avec une architecture appelée Transformer. Son cœur est l'attention : pour chaque jeton, le modèle mesure lesquels comptent dans le reste du texte. Dans « l'animal n'a pas traversé la rue car il était fatigué », il relie ainsi « il » à « animal », pas à « rue ».",
+    "Cela explique aussi son grand défaut. Il vise une suite plausible, pas forcément vraie. Il peut donc inventer une citation ou une date avec beaucoup d'assurance : c'est une hallucination. Cette édition est elle-même préparée par une IA de ce type. Les sources sont là pour que tu puisses vérifier."
+   ],
+   "theme": "Sciences et technologies",
+   "title": "Comment une IA comme ChatGPT fabrique ses phrases"
+  }
+ ],
+ "geo": {
+  "actors": [
+   "États-Unis (Maison-Blanche) : éliminer les drones cubains et garder les mains libres",
+   "États-Unis (démocrates) : faire voter une limite dès leur arrivée aux commandes du Congrès, le 3 janvier",
+   "Cuba : dénoncer une agression et éviter une guerre qu'elle ne peut pas gagner",
+   "Russie et Chine : soutenir La Havane à l'ONU, sans engagement militaire annoncé",
+   "France : condamner la méthode, tout en demandant au régime cubain d'écouter son peuple"
+  ],
+  "key": "Une loi ne limite un président que si quelqu'un peut et veut la faire appliquer. En France aussi, l'exécutif décide vite : selon l'article 35, il informe le Parlement en trois jours et ne demande un vote qu'au-delà de quatre mois.",
+  "quiz": [
+   {
+    "a": 0,
+    "e": "Ce délai voulait empêcher un nouveau Vietnam, où l'engagement avait grossi peu à peu. Mais la loi a des failles : que veut dire « hostilités » ? En 2011, l'équipe Obama soutenait que l'opération en Libye n'entrait pas dans ce cadre. Les juges évitent en général de trancher. L'arme la plus forte du Congrès reste donc l'argent, et même là il faut souvent les deux tiers des voix pour surmonter un veto.",
+    "o": [
+     "Elle doit cesser après 60 jours",
+     "Elle devient légale après 48 heures",
+     "Elle passe sous le contrôle de l'ONU",
+     "Elle doit être votée par les États",
+     "Elle est jugée par la Cour suprême",
+     "Elle se poursuit avec moitié moins d'argent",
+     "Elle est confiée au vice-président",
+     "Elle doit obtenir l'accord de l'OTAN"
+    ],
+    "q": "Que prévoit la loi américaine de 1973 si le Congrès n'approuve pas une opération militaire ?"
+   },
+   {
+    "a": 0,
+    "e": "Cinq pays peuvent bloquer seuls une résolution : États-Unis, Russie, Chine, France et Royaume-Uni. La Russie s'en est servie sur l'Ukraine, Washington sur Israël. L'Assemblée générale peut voter une condamnation, mais elle n'est pas contraignante. Le veto semble injuste, pourtant il avait un but en 1945 : garder les grandes puissances autour de la table plutôt qu'en dehors. Le prix à payer est l'impuissance quand l'une d'elles est en cause.",
+    "o": [
+     "Les États-Unis ont un droit de veto",
+     "Cuba n'est pas membre de l'ONU",
+     "La Charte autorise toute frappe",
+     "Le siège de l'ONU est à La Havane",
+     "L'ONU ne traite que du climat",
+     "La Russie a approuvé les frappes",
+     "Le Conseil ne siège qu'en été",
+     "L'ONU a été dissoute en 1991"
+    ],
+    "q": "Pourquoi l'ONU a-t-elle peu de chances de sanctionner Washington ?"
+   }
+  ],
+  "src": [
+   {
+    "n": "CBS News",
+    "u": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+   },
+   {
+    "n": "Boursorama",
+    "u": "https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
+   },
+   {
+    "n": "AOL, ce que dit la loi",
+    "u": "https://www.aol.com/articles/trump-strike-cuba-without-congress-112525000.html"
+   }
+  ],
+  "text": [
+   "Lundi avant l'aube, les États-Unis ont frappé La Havane. Donald Trump dit avoir détruit un site militaire et un chantier naval liés à des drones et à des missiles. Cuba nie avoir des armes offensives, parle d'un blessé et a rompu ses relations diplomatiques avec Washington. Beaucoup d'élus américains posent une autre question : qui avait le droit de décider ?",
+   "La Constitution américaine coupe le pouvoir en deux. Le Congrès déclare la guerre et vote l'argent. Le président commande les armées. En pratique, la dernière déclaration de guerre formelle date de 1942 : la Corée, le Vietnam ou l'Irak ont été menés sans elle.",
+   "En 1973, après le Vietnam, le Congrès vote une loi malgré le veto de Nixon. Le président doit le consulter autant que possible, l'informer par écrit en 48 heures, et cesser les combats après 60 jours sans son accord. Les présidents des deux partis ont souvent interprété ces limites à leur avantage. Ici, le débat porte sur la menace : Trump parle d'un danger nouveau et mortel, des démocrates répondent qu'aucune menace imminente n'a été prouvée.",
+   "Le droit international est un second filtre. La Charte de l'ONU n'autorise la force que dans deux cas : légitime défense ou accord du Conseil de sécurité. Emmanuel Macron juge les frappes contraires à ce droit, comme la Russie et la Chine. Mais Washington dispose d'un veto au Conseil : une condamnation contraignante y est presque impossible."
+  ],
+  "title": "Un président américain peut-il faire la guerre seul ?",
+  "where": "États-Unis, Cuba, ONU"
+ },
+ "news": {
+  "items": [
+   {
+    "src": [
+     {
+      "n": "CBS News",
+      "u": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+     },
+     {
+      "n": "Boursorama",
+      "u": "https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
+     }
+    ],
+    "title": "Les États-Unis frappent La Havane, Cuba rompt ses relations",
+    "what": "Donald Trump parle d'une frappe de précision contre des drones et des missiles, menée lundi avant l'aube. Cuba annonce un blessé et nie posséder des armes offensives. Trump a dit qu'il pourrait aller « jusqu'au bout », puis, selon Globe TV, a assuré au Wall Street Journal ne pas prévoir de nouvelles frappes.",
+    "why": "La menace décrite dans l'édition du 24 décembre est devenue réelle. Le contexte juridique est dans la partie géopolitique. Aucun bilan n'a été vérifié de façon indépendante dans ce que j'ai lu."
+   },
+   {
+    "src": [
+     {
+      "n": "Ouest-France",
+      "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-poutine-presente-ses-excuses-a-la-finlande-quatre-morts-a-kharkiv-visite-slovaque-a-moscou-le-point-sur-la-nuit-a7659336-033c-11f2-9efb-48a3d252f214"
+     },
+     {
+      "n": "Globe TV",
+      "u": "https://globetv.app/news/world-news-24-hours-december-29-2026"
+     }
+    ],
+    "title": "Missile en Finlande : Poutine reconnaît une erreur",
+    "what": "Au téléphone avec le président finlandais Alexander Stubb, Vladimir Poutine a admis qu'un missile de croisière russe était entré en Finlande. Il invoque une panne technique. Stubb affirme qu'il s'est excusé. En Ukraine, des frappes ont fait quatre morts dans la région de Kharkiv et trois dans celle de Soumy, selon les autorités locales.",
+    "why": "La piste de l'accident, évoquée hier, se renforce, mais elle repose sur la parole de Moscou. Autre signe de dialogue : un échange de 700 prisonniers de chaque côté est annoncé pour demain."
+   },
+   {
+    "src": [
+     {
+      "n": "France 24",
+      "u": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country"
+     },
+     {
+      "n": "Globe TV",
+      "u": "https://globetv.app/news/world-news-24-hours-december-29-2026"
+     }
+    ],
+    "title": "Bangladesh : Sheikh Hasina refoulée à la frontière",
+    "what": "L'ancienne Première ministre dit avoir été empêchée d'entrer dans son pays, alors qu'elle voulait revenir de son exil en Inde. Le gouvernement avait pourtant promis de l'arrêter à son arrivée. Elle est condamnée à mort par contumace, un verdict qu'elle conteste.",
+    "why": "C'est la suite de la partie géopolitique d'hier. Refuser l'entrée évite un procès explosif à Dacca, mais laisse l'Inde avec une invitée encombrante."
+   },
+   {
+    "src": [
+     {
+      "n": "Globe TV",
+      "u": "https://globetv.app/news/world-news-24-hours-december-29-2026"
+     }
+    ],
+    "title": "Puces d'IA : la loi passe sans la signature de Trump",
+    "what": "Selon Globe TV, Donald Trump n'a pas signé le texte qui durcit les ventes de puces avancées à la Chine, mais il entrera quand même en vigueur. Il avait pourtant annoncé une signature, comme tu l'avais lu le 25 décembre. Je n'ai trouvé cette info que dans une seule source.",
+    "why": "Ne pas signer lui permet de garder ses distances avec un texte voté presque sans opposition. Le même jour, il a présenté Taïwan comme faisant partie de la Chine, ce que Taipei rejette."
+   }
+  ],
+  "quiz": [
+   {
+    "a": 0,
+    "e": "C'est l'étape la plus dure avant l'affrontement armé : les diplomates partent et les contacts passent par un pays tiers. Les deux États avaient déjà coupé leurs liens en 1961 et ne les avaient rétablis qu'en 2015, sous Barack Obama. Pendant ces décennies, la Suisse servait d'intermédiaire. Le danger est pratique : moins de canaux directs, c'est plus de risques de malentendu, juste au moment où l'on en aurait besoin.",
+    "o": [
+     "En rompant ses relations avec Washington",
+     "En quittant l'Organisation des Nations unies",
+     "En signant un cessez-le-feu avec Washington",
+     "En demandant à entrer dans l'Union européenne",
+     "En livrant ses drones à la Croix-Rouge",
+     "En fermant toutes ses ambassades en Europe",
+     "En acceptant un changement de gouvernement",
+     "En rappelant son seul ambassadeur à Moscou"
+    ],
+    "q": "Comment Cuba a-t-elle réagi sur le plan diplomatique aux frappes américaines ?"
+   },
+   {
+    "a": 0,
+    "e": "Reconnaître une faute est rare pour Moscou, et Alexander Stubb l'a souligné. L'intérêt est clair : un accident évite une crise avec toute l'OTAN, dont la Finlande est membre depuis 2023. Cela ne prouve pas que la version soit exacte, car le missile était chargé d'explosifs. Le vrai problème demeure : quand des armes volent chaque nuit près d'une frontière, une simple panne peut déclencher une escalade que personne n'a voulue.",
+    "o": [
+     "Une panne technique l'a dévié de sa route",
+     "Un pilote finlandais l'a attiré par erreur",
+     "Un groupe ukrainien l'aurait piraté en vol",
+     "Un exercice commun avec l'OTAN a mal tourné",
+     "Un orage aurait effacé toute sa mémoire",
+     "Un officier l'aurait tiré sans autorisation",
+     "Un essai était prévu avec l'accord d'Helsinki",
+     "Un navire chinois l'aurait lancé par accident"
+    ],
+    "q": "Quelle explication Vladimir Poutine donne-t-il au missile abattu en Finlande ?"
+   },
+   {
+    "a": 0,
+    "e": "Le gouvernement réclamait qu'elle soit remise à sa justice, donc la refuser à la frontière paraît contradictoire. Politiquement, c'est plus logique : une ex-dirigeante en prison peut devenir une martyre et relancer son parti, aujourd'hui interdit. Les anciens chefs d'État en exil posent toujours ce dilemme entre justice et stabilité. Pour les familles des victimes de 2024, cela repousse encore le moment où elle répondrait des accusations devant un tribunal.",
+    "o": [
+     "Elle dit avoir été refoulée à la frontière",
+     "Elle a été arrêtée puis emprisonnée à Dacca",
+     "Elle a repris aussitôt la tête du pays",
+     "Elle a été graciée par le nouveau pouvoir",
+     "Elle a obtenu un procès devant l'ONU",
+     "Elle a demandé l'asile à la Birmanie",
+     "Elle a renoncé à la nationalité de son pays",
+     "Elle a été reçue par le Premier ministre"
+    ],
+    "q": "Que s'est-il passé quand Sheikh Hasina a voulu rentrer au Bangladesh ?"
+   },
+   {
+    "a": 0,
+    "e": "C'est prévu par la Constitution, à condition que le Congrès soit toujours en session. S'il s'est ajourné entre-temps, le texte meurt : on parle de « veto de poche ». Laisser passer sans signer permet donc d'exprimer un désaccord sans livrer une bataille perdue d'avance. En France, le président doit promulguer la loi sous quinze jours, sauf s'il demande un nouvel examen ou si le Conseil constitutionnel est saisi.",
+    "o": [
+     "S'il ne fait rien pendant dix jours, hors dimanches",
+     "S'il quitte le pays pendant plus d'une semaine",
+     "S'il demande à la Cour suprême de le remplacer",
+     "S'il laisse les gouverneurs voter à sa place",
+     "S'il perd les élections de mi-mandat suivantes",
+     "S'il l'annonce lui-même sur un réseau social",
+     "S'il obtient d'abord l'accord du pays visé",
+     "S'il organise un référendum dans chaque État"
+    ],
+    "q": "Comment un texte peut-il devenir une loi aux États-Unis sans signature du président ?"
+   }
+  ]
+ }
+}

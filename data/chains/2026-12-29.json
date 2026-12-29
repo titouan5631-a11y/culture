@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "d": 2,
+   "e": "En octobre 1907, les frères Heinze ratent leur coup, et la peur gagne la Knickerbocker Trust, liée à leur cercle. Sans banque centrale, c'est un homme privé qui choisit qui sauver. Beaucoup jugent dangereux de dépendre de lui, d'où la commission de 1908 et la loi de 1913. D'autres causes ont joué : manque d'or, récoltes à financer, économie déjà en recul. La Fed n'empêchera pas la crise de 1929. Les grandes institutions naissent souvent d'une catastrophe évitée de justesse.",
+   "q": "Comment une spéculation ratée a fait naître la banque centrale américaine, 1907-1913",
+   "s": [
+    "Un pari sur les actions d'une société de cuivre échoue",
+    "Les clients d'une société financière liée se ruent",
+    "Le banquier J. P. Morgan organise le sauvetage",
+    "Le Congrès crée une commission sur la monnaie",
+    "Une loi fonde la Réserve fédérale"
+   ],
+   "t": "argent"
+  },
+  {
+   "d": 2,
+   "e": "Le canal met l'Égypte sur la route des Indes, vitale pour Londres. Le khédive Ismaïl a trop emprunté pour moderniser le pays : il vend ses parts en 1875, puis des Européens surveillent son budget dès 1876. Cette tutelle nourrit la révolte d'Urabi, que Londres écrase en 1882 au nom de l'ordre, de la dette et du canal. Les historiens débattent du poids de chaque motif. L'occupation devait être courte, des troupes resteront jusqu'en 1956. Une dette peut ouvrir la porte à une armée.",
+   "q": "Comment un raccourci maritime a coûté son indépendance à l'Égypte, 1869-1882",
+   "s": [
+    "Le canal de Suez est inauguré",
+    "L'Égypte ruinée vend ses parts du canal à Londres",
+    "Français et Britanniques contrôlent ses finances",
+    "Le colonel Urabi mène un soulèvement national",
+    "L'armée britannique occupe le pays"
+   ],
+   "t": "geocachee"
+  },
+  {
+   "d": 1,
+   "e": "Le DDT se concentre à chaque étape de la chaîne alimentaire, donc les prédateurs en reçoivent le plus. En 1963, il reste moins de 500 couples de pygargues à tête blanche hors Alaska. « Printemps silencieux » paraît en 1962, l'interdiction tombe en 1972, et l'espèce sort de la liste protégée en 2007. La protection des nids et la fin de la chasse ont aidé aussi. Contre le paludisme, le DDT garde des usages limités. Un poison dilué partout peut redevenir concentré quelque part.",
+   "q": "Comment un insecticide miracle a failli faire disparaître un symbole américain",
+   "s": [
+    "Le DDT est répandu massivement dans les champs",
+    "Les rapaces en accumulent et leurs œufs se cassent",
+    "Rachel Carson alerte le public dans un livre",
+    "Les États-Unis interdisent presque tous ses usages",
+    "Les pygargues redeviennent nombreux"
+   ],
+   "t": "sciences"
+  },
+  {
+   "d": 2,
+   "e": "La guerre n'invente pas le mécontentement : salaires bas, paysans sans terre et absence de libertés existaient avant. Mais les défaites ruinent le prestige du régime et aggravent la vie chère. Port-Arthur tombe début janvier 1905, et le Dimanche rouge suit trois semaines plus tard. L'année enchaîne grèves et mutineries, jusqu'au manifeste d'octobre. Le tsar reprendra vite une bonne part de ce qu'il a cédé. Une guerre perdue teste la solidité d'un régime : 1917 rejouera la scène, en plus grand.",
+   "q": "Comment une guerre en Asie a forcé le tsar à promettre un parlement, 1904-1905",
+   "s": [
+    "Le Japon attaque la flotte russe à Port-Arthur",
+    "La Russie accumule les défaites et perd cette base",
+    "Des soldats tirent sur une foule à Saint-Pétersbourg",
+    "Une grève générale paralyse l'Empire en octobre",
+    "Nicolas II promet une assemblée élue, la Douma"
+   ],
+   "t": "guerre"
+  },
+  {
+   "d": 1,
+   "e": "Le confort des uns pollue l'eau de tous. Le problème était connu depuis des années, mais le Parlement siège au bord du fleuve : quand les députés suffoquent, l'argent est voté en quelques semaines. Joseph Bazalgette construit alors plus de 100 km de grands collecteurs. La dernière épidémie, en 1866, frappe surtout l'East End, pas encore raccordé. Ironie : on croyait que l'odeur donnait la maladie, alors que c'était l'eau. Un problème se règle souvent quand il atteint ceux qui décident.",
+   "q": "Comment une odeur insupportable a changé Londres au XIXe siècle",
+   "s": [
+    "Les toilettes à chasse d'eau se répandent",
+    "Les eaux usées se déversent dans la Tamise",
+    "La chaleur de 1858 rend la puanteur insoutenable",
+    "Le Parlement finance un immense réseau d'égouts",
+    "Le choléra ne revient plus dans la ville"
+   ],
+   "t": "societe"
+  }
+ ]
+}

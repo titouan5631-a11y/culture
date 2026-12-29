@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "La France crée ses jurys criminels en 1791, contre des juges d'Ancien Régime vus comme un corps fermé. L'idée : la justice est rendue au nom du peuple, donc il doit y prendre part. Le tirage au sort évite aussi que le pouvoir choisisse ses jurés. Les critiques parlent d'émotion, de lenteur et de manque de formation. Depuis 2023, une partie des crimes passe d'ailleurs devant des juges seuls, dans les cours criminelles départementales. Une institution lente peut avoir une utilité que son coût ne montre pas.",
+     "o": [
+      "Pour que le peuple participe à la justice",
+      "Pour que les procès coûtent moins cher",
+      "Pour que le verdict soit toujours sévère",
+      "Pour que les juges puissent se reposer",
+      "Pour que la police puisse choisir ses juges",
+      "Pour que l'accusé connaisse ses juges",
+      "Pour que la victime vote avec le jury",
+      "Pour que les avocats soient inutiles"
+     ],
+     "q": "Pourquoi faire juger des crimes graves par des citoyens tirés au sort, aux côtés de magistrats ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Fais le calcul : même si les 3 magistrats votent coupable, il manque 4 voix, soit une majorité des 6 jurés. Avec l'ancien seuil de 6 voix, 3 jurés suffisaient, donc la moitié. La loi de décembre 2021 l'a relevé à 7. Trois voix pour l'accusé empêchent donc la condamnation : le doute lui profite jusque dans l'arithmétique. Un petit chiffre dans un code peut déplacer le pouvoir entre professionnels et citoyens. Dans tout vote, demande qui peut bloquer, pas seulement qui est majoritaire.",
+     "o": [
+      "La plupart des jurés ont voté la culpabilité",
+      "Les trois magistrats ont voté pareil",
+      "Les six jurés ont tous voté pareil",
+      "Le président a voté comme les jurés",
+      "La peine sera la plus lourde possible",
+      "Le condamné ne pourra pas faire appel",
+      "Les magistrats peuvent condamner sans aucun juré",
+      "L'accusé a reconnu les faits au procès"
+     ],
+     "q": "En première instance, une cour d'assises française réunit 3 magistrats et 6 jurés, et il faut 7 voix sur 9 pour condamner. Que garantit ce seuil ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "L'un des jurés, Edward Bushel, refuse de payer et conteste sa détention. Le juge Vaughan lui donne raison : le jury apprécie les faits, on ne peut pas lui dicter sa conclusion. Le jury devient ainsi un frein au pouvoir : il peut acquitter même quand la loi est claire. Cela a protégé des opposants. Aux États-Unis, cela a aussi servi à acquitter des auteurs de crimes racistes. Un contre-pouvoir ne vaut que ce que valent ceux qui l'exercent, mais sans indépendance, il n'existe pas.",
+     "o": [
+      "Un juré ne peut être puni pour son verdict",
+      "Un juré doit expliquer son vote par écrit",
+      "Un jury doit suivre les consignes du juge",
+      "Un jury doit être payé par la Couronne",
+      "Un juge peut remplacer un jury trop lent",
+      "Un quaker ne peut être jugé que par des quakers",
+      "Un procès doit se tenir loin de la capitale",
+      "Un verdict doit être confirmé par le roi"
+     ],
+     "q": "À Londres, en 1670, des jurés refusent de condamner le quaker William Penn. Le juge les met à l'amende, puis en prison. Quelle règle l'affaire finit-elle par imposer ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Avec 60 % de chances d'avoir raison chacun, 101 jurés tombent juste environ 98 fois sur 100. Les erreurs individuelles se compensent, ce qui donne un argument en faveur de la démocratie. Mais tout dépend de deux conditions : être meilleur que le hasard, et se tromper indépendamment. Si chacun se trompe plus d'une fois sur deux, le groupe devient presque sûrement mauvais. S'ils copient le même leader, 101 voix n'en valent qu'une. La sagesse des foules demande des têtes différentes, pas seulement nombreuses.",
+     "o": [
+      "La majorité a presque toujours raison",
+      "La majorité se trompe de plus en plus",
+      "Le résultat reste d'une chance sur deux",
+      "Le vote finit toujours en égalité",
+      "Les meilleurs jurés perdent toute influence",
+      "Le groupe devient plus sévère que chacun",
+      "Le groupe devient plus indulgent que chacun",
+      "Les erreurs s'additionnent sans se compenser"
+     ],
+     "q": "En 1785, Condorcet imagine des jurés qui votent chacun de leur côté et ont raison un peu plus d'une fois sur deux. Que se passe-t-il si on en ajoute beaucoup ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Raisonne comme un juré : ton vote ne change le résultat que si les 11 autres ont voté coupable. Or, dans ce cas, eux doivent avoir de bonnes raisons. Tu mets donc ton doute de côté, et chacun fait pareil. Une règle faite pour protéger l'innocent peut alors l'affaiblir. Peter Coughlan a répondu que de vrais jurés discutent et qu'un désaccord mène souvent à un nouveau procès, ce qui change le calcul. À garder : une règle modifie aussi le comportement de ceux qui l'appliquent.",
+     "o": [
+      "Elle peut faire condamner plus d'innocents",
+      "Elle rend tous les verdicts impossibles",
+      "Elle avantage surtout les accusés les plus riches",
+      "Elle pousse les jurés à voter au hasard",
+      "Elle élimine toutes les erreurs du jury",
+      "Elle donne tout le pouvoir au juge",
+      "Elle allonge les peines des coupables",
+      "Elle fait acquitter tous les innocents"
+     ],
+     "q": "En 1998, Timothy Feddersen et Wolfgang Pesendorfer analysent la règle qui exige l'unanimité pour condamner. Quel effet inattendu trouvent-ils dans leur modèle ?"
+    }
+   ],
+   "t": "droit",
+   "title": "Le jury populaire"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "Le mot vient de l'espagnol « petite guerre », pendant la résistance à Napoléon à partir de 1808. L'idée : frapper un convoi, disparaître, recommencer. L'armée doit alors protéger partout, tout le temps, pendant que l'insurgé choisit l'heure et le lieu. Il ne cherche pas à détruire l'ennemi, mais à rendre sa présence trop coûteuse. Beaucoup de guérillas échouent pourtant, faute d'abri ou d'aide extérieure. Le plus faible gagne rarement au jeu du plus fort : il doit changer de jeu.",
+     "o": [
+      "Ils y perdraient presque à coup sûr",
+      "Ils n'ont pas le droit de se battre le jour",
+      "Ils veulent économiser leurs uniformes",
+      "Ils attendent un ordre de l'adversaire",
+      "Ils cherchent à protéger l'armée ennemie",
+      "Ils ne connaissent pas assez le terrain",
+      "Ils craignent de gagner trop rapidement",
+      "Ils préfèrent défendre une seule ville"
+     ],
+     "q": "Pourquoi des combattants peu nombreux et mal armés évitent-ils la grande bataille face à une armée régulière ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Sans villages pour manger, dormir et savoir où passe l'armée, le combattant est isolé et vite repéré. Mao demande donc de bien se conduire : payer ce que l'on prend, ne pas voler. La vraie bataille porte sur la loyauté des gens, qui choisissent souvent selon leur sécurité plus que selon leurs idées. L'armée adverse cherche elle aussi à gagner « les cœurs et les esprits », ou à contrôler par la force. Un territoire ne se résume pas à une carte : il se tient par ceux qui y vivent.",
+     "o": [
+      "Les habitants, qui le nourrissent et l'informent",
+      "Les rivières, qui lui servent de routes",
+      "Les forêts, qui le cachent des avions",
+      "Le parti, qui lui donne ses ordres",
+      "L'argent étranger, qui paie ses armes",
+      "La nuit, qui rend l'ennemi aveugle",
+      "Les montagnes, qui arrêtent les blindés et les camions",
+      "La propagande, qui attire les recrues"
+     ],
+     "q": "Mao compare le guérillero à un poisson dans l'eau. Que représente l'eau ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "C'est la stratégie de la provocation : une petite action vise à déclencher une grosse réaction. Une punition collective frappe des neutres, qui n'ont plus rien à perdre à résister. L'armée fait alors le recrutement de son adversaire. Le même calcul existe dans le terrorisme, qui compte sur une réponse démesurée. Ce n'est pas automatique : une répression massive peut aussi écraser un mouvement, et des habitants en veulent parfois aux insurgés. Avant de riposter, demande ce que l'autre espère te voir faire.",
+     "o": [
+      "Des habitants furieux rejoindraient son camp",
+      "Des habitants effrayés quitteraient le pays",
+      "Des soldats occupés oublieraient le convoi",
+      "Des soldats fatigués voudraient déserter",
+      "Des habitants ruinés vendraient leurs armes",
+      "Des officiers seraient mutés dans la capitale",
+      "Des journalistes cesseraient de venir",
+      "Des villages voisins feraient la paix"
+     ],
+     "q": "Un petit groupe attaque un convoi près d'un village, puis s'enfuit. Pourquoi peut-il espérer que l'armée se venge sur les habitants ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Le plan Briggs regroupe environ 500 000 personnes, surtout des Chinois pauvres, dans des villages clôturés où la nourriture est surveillée. Les insurgés manquent de vivres et d'informations. Le conflit s'éteint vers 1960, et l'indépendance, accordée en 1957, leur a aussi retiré leur meilleur argument. Souvent cité comme modèle, le plan reposait sur un déplacement forcé, très dur pour les familles. Le copier au Vietnam, avec les « hameaux stratégiques », a échoué. Une recette marche rarement loin des conditions qui l'ont fait réussir.",
+     "o": [
+      "Ils déplacent les ruraux dans des villages gardés",
+      "Ils bâtissent un mur le long de la frontière chinoise",
+      "Ils ferment toutes les écoles des campagnes",
+      "Ils envoient les paysans travailler en Inde",
+      "Ils remplacent la monnaie par des cigarettes",
+      "Ils confient les villages aux chefs insurgés",
+      "Ils brûlent les ports pour bloquer les armes",
+      "Ils offrent aux insurgés la moitié du pays"
+     ],
+     "q": "En Malaisie, à partir de 1950, comment les Britanniques coupent-ils les insurgés communistes de leurs soutiens ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Pour viser une personne précise, il faut un informateur. Or, là où personne ne domine, dénoncer expose à la vengeance de l'autre camp dès le lendemain. La violence ciblée culmine plutôt où un camp domine sans tout contrôler : il peut protéger ses informateurs. Kalyvas l'a testé avec des villages grecs des années 1940. D'autres chercheurs insistent sur l'idéologie ou les rivalités politiques d'avant-guerre. L'idée dérange : une violence qui semble folle peut dépendre de l'information et du contrôle.",
+     "o": [
+      "Dénoncer un voisin y est trop risqué",
+      "Les deux camps y signent des trêves locales",
+      "Les habitants y sont tous déjà partis",
+      "Les combattants y manquent de munitions",
+      "Les observateurs étrangers y sont présents",
+      "Les chefs y viennent des mêmes familles",
+      "Les villages y sont trop pauvres pour intéresser",
+      "Les armées y préfèrent les prisonniers"
+     ],
+     "q": "Selon le politologue Stathis Kalyvas, dans une guerre civile, les meurtres ciblés sont rares là où les deux camps sont exactement à égalité. Pourquoi ?"
+    }
+   ],
+   "t": "guerre",
+   "title": "La guérilla"
+  }
+ ]
+}

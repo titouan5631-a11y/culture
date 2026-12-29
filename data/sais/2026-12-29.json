@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "Musée de la RDA, Berlin (en anglais)",
+     "u": "https://www.ddr-museum.de/en/blog/2017/coffee-mix-and-coffee-crisis"
+    },
+    {
+     "n": "Andrew Kloiber, thèse, université McMaster, 2017 (en anglais)",
+     "u": "https://macsphere.mcmaster.ca/handle/11375/22022?mode=full"
+    },
+    {
+     "n": "SANREM, Virginia Tech, sur les déplacements liés au café (en anglais)",
+     "u": "https://sanremcrsp.cired.vt.edu/wp-content/uploads/2013/11/Displacement-and-Coffee-in-Vietnam.pdf"
+    }
+   ],
+   "tag": "Commerce",
+   "text": [
+    "En 1977, le prix mondial du café explose après un gel au Brésil. L'Allemagne de l'Est, pauvre en devises, sert un mélange coupé qui met la population en colère. En 1980, elle signe avec le Vietnam communiste : des machines et des engrais contre la moitié des futures récoltes de nouvelles plantations.",
+    "Un caféier met des années à produire. Les premières grandes récoltes arrivent vers 1990, quand l'Allemagne de l'Est disparaît. Le Vietnam vend alors au monde entier : il passe d'environ 1 % du marché en 1989 à 12 % dix ans plus tard, derrière le seul Brésil."
+   ],
+   "title": "Si le Vietnam est un géant du café, c'est en partie grâce à l'Allemagne de l'Est",
+   "why": "Une pénurie dans un petit pays a aidé à redessiner un marché mondial, et celui qui avait investi n'en a presque rien tiré. L'aide est-allemande n'explique pas tout : des chercheurs insistent sur les réformes vietnamiennes de 1986 et les prix élevés des années 1990. Le succès a aussi un coût, car des peuples des hauts plateaux, comme les Édés, ont perdu des terres. Les routes du commerce viennent souvent de vieux choix politiques oubliés."
+  },
+  {
+   "src": [
+    {
+     "n": "Italiano e dialetto dal 1861 a oggi, université Masaryk (en italien)",
+     "u": "https://is.muni.cz/el/phil/jaro2011/IJIB556/Italiano_e_dialetto_dal_1861_a_oggi.pdf?lang=cs"
+    },
+    {
+     "n": "Da quanto tempo gli italiani parlano italiano ?, université La Sapienza (en italien)",
+     "u": "https://corsidilaurea.uniroma1.it/sites/default/files/donghia_da_quanto_tempo_gli_italiani_parlano_ita.pdf"
+    }
+   ],
+   "tag": "Société",
+   "text": [
+    "Le linguiste Tullio De Mauro estimait la part des italophones à 2,5 % au moment de l'unité. Arrigo Castellani, avec des critères plus larges, arrive à environ 10 %. Les autres parlent napolitain, vénitien, sicilien ou sarde au quotidien, et trois habitants sur quatre ne savent pas lire.",
+    "L'italien existait bien, mais surtout à l'écrit, d'après le toscan de Dante. L'école, l'armée, les migrations vers les villes puis la télévision l'ont transformé en langue de tous, en un siècle environ."
+   ],
+   "title": "Quand l'Italie devient un pays en 1861, un habitant sur dix au plus parle couramment italien",
+   "why": "On croit souvent qu'une nation parle une langue, puis se donne un État. Ici, c'est plutôt l'État qui a répandu la langue. Les spécialistes discutent des chiffres : Francesco Bruni rappelle que beaucoup de gens mélangeaient dialecte et italien, donc comprenaient plus qu'on ne le dit. Une langue commune facilite la loi, le travail et le vote, mais elle fait reculer les parlers locaux. Derrière une « langue nationale », il y a presque toujours une politique."
+  },
+  {
+   "src": [
+    {
+     "n": "Human Rights Watch, 2018 (en anglais)",
+     "u": "https://www.hrw.org/report/2018/02/12/ethnicity-discrimination-and-other-red-lines/repression-human-rights-defenders"
+    },
+    {
+     "n": "Minority Rights Group, 2015 (en anglais)",
+     "u": "https://minorityrights.org/publications/enforcing-mauritanias-anti-slavery-legislation-the-continued-failure-of-the-justice-system-to-prevent-protect-and-punish/"
+    },
+    {
+     "n": "Council on Foreign Relations (en anglais)",
+     "u": "https://www.cfr.org/articles/state-slavery-mauritania"
+    }
+   ],
+   "tag": "Droit",
+   "text": [
+    "C'est le dernier pays du monde à l'avoir aboli officiellement. Mais le texte de 1981 ne prévoyait aucune peine. Pendant 26 ans, un maître ne risquait donc presque rien devant un tribunal pénal.",
+    "Une loi de 2007 crée enfin le crime, et une autre, en 2015, alourdit les peines et prévoit des tribunaux spéciaux. Les condamnations restent rares, selon Human Rights Watch et d'autres organisations."
+   ],
+   "title": "La Mauritanie a aboli l'esclavage en 1981, mais n'en a fait un crime qu'en 2007",
+   "why": "Une interdiction sans sanction est une déclaration, pas encore une règle. Il faut aussi des juges, des plaintes possibles, et des victimes qui aient une terre ou un revenu pour partir. Les autorités parlent surtout de « séquelles » d'une pratique passée, tandis que des associations comme l'IRA décrivent des cas actuels. Le nombre de personnes concernées est donc très discuté. Pour juger un droit, regarde qui peut le faire appliquer, et à quel prix."
+  }
+ ]
+}
