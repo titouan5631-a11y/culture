@@ -1,0 +1,65 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "FMI, Finances et Développement, septembre 2019 (en anglais)",
+     "u": "https://www.imf.org/en/publications/fandd/issues/2019/09/the-rise-of-phantom-FDI-in-tax-havens-damgaard"
+    },
+    {
+     "n": "Université de Copenhague, CEBI (en anglais)",
+     "u": "https://econ.ku.dk/cebi/news/research-by-niels-johannesen-on-the-front-page-of-financial-times"
+    }
+   ],
+   "tag": "Argent",
+   "text": [
+    "Un investissement direct étranger, c'est en principe une usine ou une filiale créée à l'étranger. Mais trois économistes ont estimé en 2019 qu'environ 15 000 milliards de dollars, soit près de 40 % du total mondial, ne font que passer par des sociétés vides. Ils parlent d'investissements « fantômes ».",
+    "Le Luxembourg, 600 000 habitants, recevait ainsi sur le papier autant d'investissements étrangers que les États-Unis, environ 4 000 milliards de dollars. Avec les Pays-Bas, il abritait presque la moitié des investissements fantômes de la planète."
+   ],
+   "title": "Selon une étude de 2019, près de 40 % des investissements directs étrangers passaient par des sociétés vides",
+   "why": "Quand on lit qu'un pays « attire les investisseurs », il faut donc demander si des emplois suivent. Ces circuits servent souvent à réduire l'impôt des multinationales, ce qui prive d'autres États de recettes. Leurs défenseurs répondent qu'ils offrent un cadre juridique stable et évitent d'être taxé deux fois. Les règles ont changé depuis, donc la part actuelle peut être différente. Une statistique officielle mesure un flux d'argent, pas forcément ce qu'il construit."
+  },
+  {
+   "src": [
+    {
+     "n": "ONU Environnement, 30 août 2021 (en anglais)",
+     "u": "https://www.unep.org/en/news-and-stories/press-release/era-leaded-petrol-over-eliminating-major-threat-human-and-planetary"
+    },
+    {
+     "n": "NPR, 2021 (en anglais)",
+     "u": "https://npr.org/2021/08/30/1031429212/the-world-has-finally-stopped-using-leaded-gasoline-algeria-used-the-last-stockp"
+    },
+    {
+     "n": "Smithsonian Magazine, sur l'invention (en anglais)",
+     "u": "https://www.smithsonianmag.com/smart-news/leaded-gas-poison-invented-180961368/"
+    }
+   ],
+   "tag": "Santé",
+   "text": [
+    "On ajoute du plomb à l'essence à partir des années 1920, pour que les moteurs tournent mieux. Des médecins alertent tout de suite, et des ouvriers meurent intoxiqués dès 1924. L'industrie affirme pourtant qu'il n'existe pas d'alternative, alors que l'alcool jouait un rôle proche.",
+    "En 2002, quand l'ONU lance sa campagne, plus de 100 pays en vendent encore. L'Algérie est la dernière à arrêter. Une étude reprise par l'ONU estime que cette disparition évite plus de 1,2 million de morts prématurées par an."
+   ],
+   "title": "Le dernier pays qui vendait de l'essence au plomb pour les voitures n'a arrêté qu'en juillet 2021",
+   "why": "Un danger connu peut durer un siècle quand le profit est concentré et que les victimes sont dispersées. Selon les historiens Bill Kovarik et Jamie Kitman, l'alcool avait un gros défaut pour General Motors : on ne pouvait pas le breveter. Longtemps, les principales recherches ont été payées par l'industrie elle-même. Les chiffres de vies sauvées restent des estimations. Mais l'histoire donne une bonne question à poser devant un produit : qui paie les études qui le disent sûr ?"
+  },
+  {
+   "src": [
+    {
+     "n": "Norges Bank Investment Management, le fonds en bref (en anglais)",
+     "u": "https://www.nbim.no/en/about-us/about-the-fund/"
+    },
+    {
+     "n": "Gouvernement norvégien, livre blanc 2025 sur le fonds (en anglais)",
+     "u": "https://www.regjeringen.no/en/documents/meld.-st2.-22-20242025/id3119577/?ch=1"
+    }
+   ],
+   "tag": "Ressources",
+   "text": [
+    "Le pays place l'argent de son pétrole dans un fonds public, créé par une loi de 1990 et alimenté depuis 1996. Fin 2025, ce fonds détenait des parts dans environ 7 200 entreprises. Il investit seulement à l'étranger.",
+    "Le gouvernement ne doit dépenser en moyenne que le rendement attendu, estimé à 3 % par an. Cela suffit à couvrir environ un quart du budget de l'État. Et plus de la moitié de la valeur du fonds vient des placements, pas du pétrole."
+   ],
+   "title": "La Norvège, moins de 6 millions d'habitants, possède près de 1,5 % de toutes les actions cotées du monde",
+   "why": "Beaucoup de pays pétroliers dépensent tout quand le baril est haut, puis coupent tout quand il baisse. Placer l'argent dehors évite aussi de faire flamber la monnaie et d'étouffer les autres industries. La recette se copie mal : la Norvège avait déjà un État solide et contrôlé avant de trouver du pétrole. Le modèle a ses critiques, car la richesse vient d'une énergie qui réchauffe le climat, et la facilité peut affaiblir l'effort. Une ressource s'épuise, un placement bien géré peut durer."
+  }
+ ]
+}

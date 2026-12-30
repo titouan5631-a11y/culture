@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "Pour un paquet de pâtes, les ventes passées donnent le bon prix. Pour une pièce unique, le vendeur risque de demander trop, et de ne rien vendre, ou trop peu, et de s'en vouloir. L'enchère fait parler les acheteurs à sa place. Elle marche surtout s'ils sont nombreux : avec un seul intéressé, elle ne révèle rien. On s'en sert pour les tableaux, le poisson, la dette des États et les publicités en ligne. Un marché est aussi une machine à faire sortir l'information.",
+     "o": [
+      "Le vendeur ignore combien les acheteurs sont prêts à payer",
+      "Le vendeur est sûr d'obtenir plus que la vraie valeur",
+      "Le vendeur évite ainsi de payer le moindre impôt",
+      "Le vendeur veut que l'objet parte le plus lentement possible",
+      "Les objets uniques n'ont légalement pas le droit d'avoir un prix",
+      "Les acheteurs refusent toujours de négocier en privé",
+      "L'acheteur peut rendre l'objet s'il change ensuite d'avis",
+      "L'acheteur le plus pauvre a ainsi autant de chances"
+     ],
+     "q": "Pour vendre un objet unique, comme un manuscrit rare, pourquoi choisir une enchère plutôt qu'un prix affiché ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "S'il écrit sa vraie valeur, gagner ne lui rapporte rien : il paie exactement ce que l'objet lui apporte. Il baisse donc son offre, mais pas trop, sinon un autre l'emporte. Tout dépend de ce qu'il croit que les autres croient. Avec beaucoup de rivaux, il se rapproche de sa vraie valeur. Le vendeur, lui, reçoit des offres déformées, et l'objet peut aller à celui qui a le mieux deviné, pas à celui qui le veut le plus. Les règles d'un jeu décident si la franchise paie.",
+     "o": [
+      "Il écrit moins que ce que l'objet vaut pour lui",
+      "Il écrit exactement ce que l'objet vaut pour lui",
+      "Il écrit plus que ce que l'objet vaut pour lui",
+      "Il écrit le prix de départ fixé par le vendeur",
+      "Il écrit la moyenne des offres des autres",
+      "Il écrit la même offre que son principal rival",
+      "Il écrit un prix au hasard pour surprendre",
+      "Il attend que les autres enveloppes soient ouvertes"
+     ],
+     "q": "Chacun glisse son offre dans une enveloppe fermée, la plus haute gagne et le gagnant paie ce qu'il a écrit. Que fait un acheteur prudent ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Ton offre décide si tu gagnes, mais plus combien tu paies. Tricher vers le bas risque juste de te faire perdre une bonne affaire, tricher vers le haut de payer trop cher. Dire vrai devient la meilleure stratégie, quoi que fassent les autres. Sur le papier, c'est superbe. En 1990, la Nouvelle-Zélande l'essaie pour des fréquences : une entreprise qui offrait 100 000 dollars n'en paie que 6, faute de concurrents et de prix minimum. Une règle élégante échoue si l'on oublie de compter les joueurs.",
+     "o": [
+      "Le gagnant paie la deuxième meilleure offre",
+      "Le gagnant paie la moyenne de toutes les offres",
+      "Le gagnant paie son offre plus une petite taxe",
+      "Les perdants remboursent une partie du prix",
+      "Le vendeur annonce à l'avance un prix maximum",
+      "L'offre la plus proche de la moyenne l'emporte",
+      "Chacun peut modifier son offre après l'ouverture",
+      "Le vendeur tire au sort parmi les trois meilleures"
+     ],
+     "q": "En 1961, l'économiste William Vickrey décrit une règle qui rend la franchise payante dans ces enveloppes fermées. Laquelle ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Personne ne sait combien de pétrole dort sous la mer, chacun estime. Même si les estimations sont justes en moyenne, la plus haute est probablement une erreur vers le haut, et c'est elle qui gagne : c'est la « malédiction du vainqueur ». Le remède est contre-intuitif : plus il y a de rivaux, plus il faut baisser son offre. Des économistes discutent l'ampleur réelle des pertes, mais l'idée sert aussi pour les rachats d'entreprises. Gagner est aussi une information : les autres voyaient moins de valeur.",
+     "o": [
+      "Le gagnant est souvent celui qui surestime le plus",
+      "Les zones les plus riches étaient cachées par l'État",
+      "Les perdants sabotaient ensuite les puits des gagnants",
+      "Le pétrole trouvé devait être vendu à prix bloqué",
+      "Les gagnants manquaient d'ouvriers pour forer en mer",
+      "Les tempêtes détruisaient presque toutes les plateformes",
+      "Les enveloppes étaient ouvertes avant la date prévue",
+      "La loi obligeait à payer deux fois la même zone"
+     ],
+     "q": "Selon trois ingénieurs, en 1971, les compagnies qui gagnent aux enchères des zones pétrolières du golfe du Mexique font souvent de mauvaises affaires. Pourquoi ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "18,18 plus 10 % donne 20 : T-Mobil a donc compris qu'à 20 millions partout, chacun gardait sa moitié. La vente s'est arrêtée presque aussitôt, à bas prix, sans accord écrit. Un responsable de T-Mobil a dit avoir lu ce premier chiffre comme une proposition. L'économiste Paul Klemperer en tire une leçon : une enchère publique en plusieurs tours donne aux rivaux un langage. Peu de concurrents et des offres visibles, voilà le terrain idéal de l'entente. Celui qui écrit les règles doit penser comme un tricheur.",
+     "o": [
+      "Prends ces cinq lots et laisse-moi les autres",
+      "Je n'ai plus d'argent et je vais quitter la vente demain",
+      "Je connais ton budget secret et je vais te dépasser",
+      "Offre plus que moi partout et je rachèterai tes lots",
+      "Ces cinq lots ont un défaut technique que tu ignores",
+      "Je dénoncerai la vente si tu proposes plus de 18 millions",
+      "Fusionnons nos entreprises avant la fin de la vente",
+      "Attends la prochaine vente, les prix seront plus bas"
+     ],
+     "q": "En 1999, l'Allemagne vend dix lots de fréquences. Chaque nouvelle offre doit monter d'au moins 10 %. Mannesmann offre 18,18 millions de marks par unité sur cinq lots et 20 millions sur les cinq autres. Que dit ce chiffre bizarre à son rival T-Mobil ?"
+    }
+   ],
+   "t": "eco",
+   "title": "Les enchères"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "Dans la steppe, on apprend à monter et à tirer dès l'enfance : la vie quotidienne entraîne à la guerre. Avec plusieurs chevaux par homme, l'armée va loin sans attendre de chariots. Elle feint de fuir, étire l'ennemi, puis se retourne. Pour les villes, elle recrute des ingénieurs chinois et persans. L'image d'une horde désordonnée est donc fausse : c'est une armée disciplinée, qui apprend vite des vaincus. Un mode de vie peut devenir un avantage militaire que les voisins ne peuvent pas copier.",
+     "o": [
+      "Des archers à cheval très mobiles, avec des montures de rechange",
+      "Des fantassins en armure lourde, rangés en lignes très serrées",
+      "Des navires rapides qui remontent les fleuves jusqu'aux villes",
+      "Des forteresses de pierre bâties en quelques jours de marche",
+      "Des éléphants de guerre dressés dans les steppes d'Asie",
+      "Des fusils achetés en secret aux marchands européens",
+      "Des mercenaires grecs payés avec l'or de la route de la soie",
+      "Des chiens de combat lâchés avant chaque assaut de cavalerie"
+     ],
+     "q": "Au XIIIe siècle, les armées mongoles battent souvent des ennemis plus nombreux. Quel est leur grand atout sur le champ de bataille ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Avant lui, la steppe est un monde de clans qui s'allient puis se trahissent. Un guerrier placé avec des inconnus, sous un chef choisi pour sa valeur, dépend désormais du khan et non de son oncle. Compter par dix n'est pas une invention mongole, d'autres peuples de la steppe le faisaient ; le mélange, lui, change la politique. La Révolution française fera un geste proche en découpant les provinces en départements. Pour créer une loyauté nouvelle, un pouvoir redessine d'abord les groupes.",
+     "o": [
+      "Les fidélités aux anciens chefs de clan",
+      "Les habitudes alimentaires des guerriers",
+      "Les croyances religieuses des peuples vaincus",
+      "Les secrets de fabrication des arcs mongols",
+      "Les routes de commerce entre les oasis",
+      "Les langues parlées par ses propres officiers",
+      "Les mariages entre guerriers et princesses",
+      "Les traditions de chasse en petits groupes"
+     ],
+     "q": "Gengis Khan range ses guerriers par groupes de 10, 100, 1 000 et 10 000, en mélangeant souvent les tribus. Que cherche-t-il à casser ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Des conquêtes très brutales aboutissent à une route plus sûre : moins de frontières, moins de péages, des relais avec chevaux frais. Même divisés en plusieurs royaumes rivaux, les Mongols gardent intérêt à ce commerce, qu'ils taxent. Avec la soie circulent des savoirs, des cartes, des cultures, et sans doute la peste du XIVe siècle. Quand ces royaumes s'effondrent, le trajet redevient difficile et cher. Une grande puissance peut fournir la sécurité dont le commerce a besoin, mais ceux qu'elle a écrasés en ont payé le prix.",
+     "o": [
+      "Des pouvoirs mongols protègent presque toute la route",
+      "Une nouvelle route maritime évite tous les déserts",
+      "Les croisés contrôlent les villes d'Asie centrale",
+      "Les Chinois ont supprimé toutes leurs frontières",
+      "Le pape a signé un traité avec tous les rois d'Asie",
+      "Les montagnes d'Asie centrale ont été percées de tunnels",
+      "Les Vénitiens ont conquis les grandes oasis du désert",
+      "Le climat a transformé les déserts en prairies faciles"
+     ],
+     "q": "Vers 1300, un marchand italien peut traverser l'Asie jusqu'en Chine, ce qui était presque impossible un siècle plus tôt. Pourquoi ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Ulf Büntgen et Nicola Di Cosmo lisent dans les arbres un début d'année 1242 froid et pluvieux. La plaine devient un marécage : moins d'herbe pour les chevaux, moins de vitesse pour les cavaliers. D'autres historiens leur ont répondu que la pluie donne aussi de l'herbe. L'explication classique est politique : le grand khan Ögedei est mort fin 1241, et il fallait choisir un successeur. Les forteresses résistaient aussi. Un arbre peut témoigner en histoire, mais il ne raconte pas les intentions des hommes.",
+     "o": [
+      "Un printemps humide aurait noyé les pâturages",
+      "Une sécheresse aurait vidé tous les fleuves",
+      "Un séisme aurait détruit leurs camps d'hiver",
+      "Une forêt trop dense aurait bloqué leurs chariots",
+      "Un incendie aurait brûlé leurs réserves d'arcs",
+      "Un volcan aurait obscurci le ciel de l'Europe",
+      "Un été brûlant aurait décimé leurs chevaux",
+      "Un hiver très doux aurait affamé les loups"
+     ],
+     "q": "En 1242, les Mongols quittent soudain la Hongrie qu'ils viennent d'envahir. Quelle explication nouvelle deux chercheurs proposent-ils en 2016, grâce aux cernes des arbres ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Le mot, d'origine turque, veut dire « partenaire ». Un prince confiait de l'argent à un marchand, souvent musulman d'Asie centrale, qui commerçait ou prêtait, puis partageait le profit. Des guerriers sans expérience des affaires faisaient ainsi travailler leur butin. Le contrat ressemble à la commenda italienne et au qirad arabe : l'un apporte le capital, l'autre le travail. En Chine, certains prêtaient à des taux très lourds et furent détestés. Un empire nomade avait donc besoin de financiers, avec la même répartition des rôles que dans un fonds d'investissement.",
+     "o": [
+      "Des marchands qui faisaient fructifier l'argent des princes",
+      "Des juges qui réglaient les conflits entre deux royaumes",
+      "Des moines qui priaient pour la santé du grand khan",
+      "Des soldats qui gardaient les frontières de l'Empire",
+      "Des scribes qui traduisaient les lois en chinois",
+      "Des otages qui garantissaient la paix avec les vaincus",
+      "Des messagers qui portaient les ordres d'un relais à l'autre",
+      "Des artisans qui étaient déplacés de force vers la capitale"
+     ],
+     "q": "Dans l'Empire mongol, qui étaient les « ortoq » ?"
+    }
+   ],
+   "t": "histoire",
+   "title": "L'Empire mongol"
+  }
+ ]
+}

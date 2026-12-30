@@ -1,0 +1,429 @@
+{
+ "qs": [
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Les économistes parlent d'effets d'agglomération. Dans une grande ville, un informaticien trouve vite un autre employeur, et l'employeur trouve vite un autre informaticien. Les idées circulent aussi, au café ou d'un poste à l'autre. Chaque arrivée rend l'endroit plus utile pour les suivants : la richesse attire la richesse. Ce cercle explique la Silicon Valley, mais aussi le déclin des villes qui perdent leur premier employeur. Les gagnants cachés sont les propriétaires, car le loyer finit par absorber une partie de l'avantage.",
+   "o": [
+    "Elles y trouvent clients, salariés et partenaires tout près",
+    "La loi les oblige à garder leur siège dans la capitale",
+    "Les impôts y sont toujours plus bas qu'en province",
+    "L'électricité et l'eau y coûtent beaucoup moins cher",
+    "Les salaires y sont plus faibles que dans les petites villes",
+    "Les banques refusent de prêter aux entreprises rurales",
+    "Les bâtiments y sont plus grands et plus faciles à trouver",
+    "Les transports y sont payés en entier par les employeurs"
+   ],
+   "q": "À Paris, Londres ou Tokyo, les loyers sont énormes. Pourquoi tant d'entreprises s'y installent-elles quand même ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Hochschild appelle cela le « travail émotionnel » : sourire à un passager agressif, et si possible le ressentir vraiment. L'entreprise ne vend plus seulement un trajet, elle vend une ambiance. Le coût est l'épuisement, ou l'impression de ne plus savoir ce qu'on ressent. Ces métiers de contact sont souvent féminins, et la compétence passe pour un trait naturel, donc elle est peu payée. On la retrouve chez les infirmières, les vendeurs ou les téléconseillers. Quand un talent est dit « naturel », demande-toi qui économise un salaire.",
+   "o": [
+    "Produire sur commande des émotions pour le client",
+    "Surveiller en secret le travail des autres hôtesses",
+    "Apprendre des langues étrangères sur leur temps libre",
+    "Nettoyer la cabine sans être payées entre deux vols",
+    "Former les nouvelles recrues sans prime ni promotion",
+    "Vendre des produits pour toucher une commission",
+    "Entretenir leur apparence à leurs propres frais",
+    "Remplacer les pilotes pour les tâches administratives"
+   ],
+   "q": "En 1983, la sociologue Arlie Hochschild observe des hôtesses de l'air. Quelle partie de leur travail, invisible sur la fiche de paie, décrit-elle ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Avant, un parent en retard se sentait coupable envers l'éducatrice. Avec un tarif, il achète du temps de garde. L'étude d'Uri Gneezy et Aldo Rustichini, publiée en 2000, montre même que supprimer l'amende ne ramène pas les retards au niveau de départ : la norme morale est abîmée. Cela ne veut pas dire que les amendes échouent toujours, car celle-ci était faible. Mais l'argent peut remplacer une obligation morale au lieu de la renforcer. Avant de punir ou de payer, regarde ce qui faisait déjà agir les gens.",
+   "o": [
+    "L'amende devient un prix, et la gêne disparaît",
+    "Les parents veulent se venger de la direction",
+    "L'amende était trop élevée pour être vraiment réclamée",
+    "Les éducatrices retiennent les enfants pour gagner plus",
+    "Les parents n'ont pas compris le nouveau règlement",
+    "Les autres crèches de la ville ont fermé plus tôt",
+    "Les enfants demandent à rester jouer plus longtemps",
+    "Les parents ponctuels ont quitté les crèches étudiées"
+   ],
+   "q": "À Haïfa, des crèches font payer une amende aux parents en retard. Les retards augmentent nettement. Pourquoi, selon les deux économistes qui ont mené l'expérience ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Deborah Prentice et Dale Miller parlent d'ignorance pluraliste. On connaît ses propres doutes, mais on ne voit que les sourires des autres. Tout le monde joue donc le jeu, et ce silence confirme l'illusion. Le même piège existe en classe, quand personne n'ose dire qu'il n'a rien compris, ou en entreprise, face à un mauvais projet. Conséquence utile : révéler ce que pensent vraiment les gens peut suffire à fissurer une norme. Une règle peut tenir longtemps sans que presque personne y croie.",
+   "o": [
+    "Chacun se croit plus mal à l'aise que les autres",
+    "Chacun pense boire beaucoup moins que ses amis proches",
+    "Chacun croit que l'université encourage ces soirées",
+    "Chacun surestime sa propre résistance à l'alcool",
+    "Chacun suppose que ses parents seraient d'accord",
+    "Chacun oublie dès le lendemain ce qu'il a ressenti",
+    "Chacun imagine que les autres vont bientôt arrêter",
+    "Chacun croit que refuser est interdit par le règlement"
+   ],
+   "q": "En 1993, une étude sonde des étudiants de Princeton sur l'alcool dans les soirées du campus. Quelle erreur commune fait durer une habitude que beaucoup n'aiment pas ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "La seconde chambre représente souvent autre chose que la population brute : les États aux États-Unis, les Länder en Allemagne, les communes et départements en France. Elle ralentit donc une majorité pressée et protège des territoires peu peuplés. Le prix, c'est le blocage, ou la surreprésentation : le Wyoming a autant de sénateurs que la Californie. La France tranche en laissant en général le dernier mot aux députés. Choisir une ou deux chambres, c'est arbitrer entre aller vite et se tromper moins souvent.",
+   "o": [
+    "Pour qu'une seconde assemblée, choisie autrement, freine la première",
+    "Pour que chaque chambre traite la moitié des lois et aille plus vite",
+    "Pour que l'une vote les lois et que l'autre juge ceux qui les violent",
+    "Pour réserver une chambre à la majorité et l'autre à l'opposition",
+    "Pour que le chef de l'État puisse choisir celle qui lui obéit le mieux",
+    "Pour que l'une décide en temps de paix et l'autre en temps de guerre",
+    "Pour garantir une place à tous les anciens ministres et présidents",
+    "Pour que les citoyens votent les lois dans l'une des deux chambres"
+   ],
+   "q": "France, États-Unis, Allemagne, Japon : pourquoi tant de pays font-ils passer leurs lois devant deux chambres au lieu d'une ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Le bandit de passage prend tout, puisqu'il ne reviendra pas. Celui qui reste a intérêt à prélever une part régulière, à chasser les rivaux et même à réparer les routes. Pour Olson, c'est une façon d'imaginer la naissance de l'impôt et de l'État. L'idée éclaire aussi les dictateurs qui se sentent menacés : quand leur avenir raccourcit, ils se remettent à piller. D'autres chercheurs insistent plutôt sur la coopération ou la religion. Reste une règle utile : plus l'horizon d'un pouvoir est long, moins il a intérêt à tout prendre.",
+   "o": [
+    "Il gagne plus si ses victimes continuent à produire",
+    "Il craint d'être puni par le roi du pays voisin",
+    "Il finit par aimer les habitants qui l'entourent",
+    "Il a déjà pris tout ce qui avait de la valeur",
+    "Il a moins d'hommes armés que le bandit de passage",
+    "Il doit partager son butin avec les chefs du village",
+    "Il cherche à devenir un simple paysan parmi eux",
+    "Il préfère voler les voyageurs plutôt que les habitants"
+   ],
+   "q": "L'économiste Mancur Olson compare un bandit de passage et un bandit installé qui contrôle durablement une région. Pourquoi le second vole-t-il moins ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Une dette de 100 000 marks se rembourse soudain avec le prix d'un timbre. Les industriels et les propriétaires endettés gagnent, et l'État aussi, car sa dette de guerre s'évapore. En face, la classe moyenne qui avait prêté ou épargné perd tout, sans avoir rien fait de mal. L'inflation est donc un transfert caché des créanciers vers les débiteurs. Le souvenir de 1923 aide à comprendre la méfiance allemande envers l'inflation. Devant une hausse des prix, demande toujours qui doit de l'argent, et à qui.",
+   "o": [
+    "Ceux qui avaient emprunté de grosses sommes",
+    "Ceux qui touchaient une pension fixe de l'État",
+    "Ceux qui avaient acheté des obligations de guerre",
+    "Ceux qui gardaient leurs billets à la maison",
+    "Ceux qui louaient un logement à loyer bloqué",
+    "Ceux qui avaient prêté de l'argent à leurs voisins",
+    "Ceux qui vivaient d'un salaire payé chaque mois",
+    "Ceux qui possédaient une assurance vie ancienne"
+   ],
+   "q": "En 1923, la monnaie allemande ne vaut presque plus rien et des épargnants sont ruinés. Qui, au contraire, s'en sort très bien ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Une banque doit garder du capital pour chaque prêt risqué. Mais les règles européennes autorisaient un poids de zéro pour la dette de tous les États de l'Union, Grèce comprise. Un bon rendement sans capital à immobiliser : l'incitation était énorme. Quand la Grèce vacille, la crise d'un État devient celle des banques d'autres pays. Certains défendent cette règle, car elle garantit aux États de pouvoir se financer. Leçon : quand un règlement déclare une chose sans risque, tout le monde s'y entasse, et elle devient risquée.",
+   "o": [
+    "Ils comptaient comme sans risque, donc sans capital à prévoir",
+    "Ils étaient remboursés d'avance par la Commission européenne",
+    "Ils donnaient droit à une baisse d'impôt dans toute l'Europe",
+    "Ils étaient garantis par écrit par la Banque centrale allemande",
+    "Ils pouvaient être convertis en or à la demande de la banque",
+    "Ils devaient représenter un quart des réserves de chaque banque",
+    "Ils étaient automatiquement échangés contre des dollars à New York",
+    "Ils permettaient à une banque d'échapper aux contrôles nationaux"
+   ],
+   "q": "Avant la crise de 2010, des banques européennes sont remplies de dette publique grecque. Quelle règle bancaire rendait ces titres si attirants ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Une roue à eau oblige à aller là où l'eau tombe, et s'arrête en cas de sécheresse ou de gel. Le charbon, lui, se transporte. L'historien Andreas Malm soutient même que l'eau restait souvent moins chère : le vrai avantage de la vapeur aurait été de trouver en ville une main-d'œuvre nombreuse et facile à remplacer. D'autres historiens insistent davantage sur le coût et la puissance. Dans tous les cas, l'énergie dessine la carte : elle décide où l'on travaille, donc où l'on habite.",
+   "o": [
+    "L'usine peut s'installer près des ouvriers",
+    "L'usine n'a plus du tout besoin d'ouvriers",
+    "L'usine doit déménager au bord de la mer",
+    "L'usine peut fonctionner sans aucun combustible",
+    "L'usine doit rester plus près encore des rivières",
+    "L'usine peut se passer de toutes ses machines",
+    "L'usine produit désormais son propre coton brut",
+    "L'usine peut tourner grâce à l'énergie du vent"
+   ],
+   "q": "Au début de l'industrie, beaucoup d'usines textiles sont bâties au bord d'une rivière, loin des villes. Qu'est-ce que la machine à vapeur change ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Le propriétaire d'un gisement a deux choix : vendre aujourd'hui et placer l'argent, ou laisser la ressource sous terre. Si elle prend de la valeur moins vite qu'un placement, il vide tout ; plus vite, il attend. L'équilibre se fait donc au taux d'intérêt. En réalité, les prix n'ont pas suivi cette ligne, car on a trouvé de nouveaux gisements et de meilleures techniques. Mais l'idée reste forte : un puits est un placement. Et un producteur qui craint que son pétrole ne vaille plus rien demain a intérêt à pomper vite.",
+   "o": [
+    "Au même rythme que le taux d'intérêt",
+    "Au même rythme que la population mondiale",
+    "Au même rythme que les salaires des mineurs",
+    "Au même rythme que les découvertes de gisements",
+    "Deux fois plus vite que l'inflation générale",
+    "Aussi vite que la consommation des usines",
+    "Aussi lentement que possible, par accord mondial",
+    "Pas du tout, car la concurrence bloque les prix"
+   ],
+   "q": "En 1931, l'économiste Harold Hotelling cherche à quel rythme devrait monter le prix net d'une ressource épuisable, comme le pétrole. Quelle est sa réponse ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Le fleuve Gambie se remonte loin en bateau : pour un marchand, c'est une route toute faite. En 1889, Londres et Paris fixent la limite à environ 10 km de chaque rive, sur la partie navigable. Beaucoup y voyaient un arrangement provisoire, avant un échange de territoires qui n'a jamais eu lieu. Résultat : un pays qui coupe presque son voisin en deux, avec une langue officielle différente de chaque côté. Une frontière faite pour le commerce d'hier peut compliquer les trajets d'aujourd'hui.",
+   "o": [
+    "Les Britanniques voulaient garder un fleuve, les Français le reste",
+    "Deux royaumes africains s'étaient partagé la région au Moyen Âge",
+    "Une chaîne de montagnes isolait cette vallée de ses voisins",
+    "Le Sénégal a vendu cette bande de terre pour payer ses dettes",
+    "L'ONU y a créé un pays pour séparer deux peuples en guerre",
+    "Les Portugais y avaient tracé une route vers les mines d'or",
+    "Le désert empêchait les colons de s'éloigner de la côte",
+    "Les habitants ont voté village par village pour leur frontière"
+   ],
+   "q": "La Gambie est un pays en forme de ruban, large de quelques dizaines de kilomètres et presque entouré par le Sénégal. D'où vient ce tracé ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Dans leur article de 2001, les zones de paludisme et de fièvre jaune attirent peu de familles européennes. On y installe surtout de quoi extraire de l'or, du caoutchouc ou des hommes. Là où les colons s'installent, comme en Nouvelle-Zélande, ils réclament pour eux des droits et des tribunaux. Ces règles auraient duré après l'indépendance. L'économiste David Albouy a critiqué la qualité des chiffres de mortalité, et d'autres insistent sur l'éducation apportée par les colons. L'idée forte : la géographie agit parfois à travers les institutions qu'elle fait naître.",
+   "o": [
+    "Là où ils mouraient, ils pillaient sans bâtir d'institutions solides",
+    "Là où ils mouraient, les terres étaient trop pauvres pour nourrir un pays",
+    "Là où ils survivaient, ils ont pris toutes les richesses et sont repartis",
+    "Là où ils mouraient, les habitants ont gardé seuls le contrôle du commerce",
+    "Là où ils survivaient, ils ont interdit le commerce avec les autres pays",
+    "Là où ils mouraient, l'Europe a envoyé beaucoup plus d'aide et de médecins",
+    "Là où ils survivaient, ils ont transmis leurs maladies pendant des siècles",
+    "Là où ils mouraient, la population locale tombait malade aussi souvent"
+   ],
+   "q": "Acemoglu, Johnson et Robinson relient la richesse actuelle d'anciennes colonies à la mortalité des premiers colons européens. Quel est leur raisonnement ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Une petite pièce, peu d'usines, et des chars, camions et avions qui en dépendent : le goulot d'étranglement paraît parfait. Mais le 14 octobre 1943, 60 bombardiers sur 291 sont abattus. L'Allemagne disperse ses ateliers, puise dans ses stocks, achète à l'étranger et modifie ses machines pour s'en passer. L'économie visée s'adapte plus vite que prévu. Le raisonnement est resté : aujourd'hui, on cherche ces goulots dans les puces électroniques ou les terres rares. Un point faible n'est décisif que si on ne laisse pas le temps de le contourner.",
+   "o": [
+    "Presque toutes les machines de guerre en ont besoin",
+    "Les ouvriers de la ville dirigeaient le parti nazi",
+    "Les usines cachaient en réalité un stock de pétrole",
+    "La ville était la moins bien défendue du pays",
+    "Les roulements servaient à fabriquer des explosifs",
+    "L'Allemagne les vendait pour acheter de la nourriture",
+    "Leur destruction couperait les communications radio",
+    "La ville bloquait la route des Alliés vers Berlin"
+   ],
+   "q": "En 1943, des bombardiers américains visent les usines de roulements à billes de Schweinfurt, en Allemagne. Quel est le calcul ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Dans un article de 1995, Fearon part d'une énigme : pourquoi ne pas signer tout de suite l'accord qu'on signera après les morts ? D'abord parce que les menaces sont peu crédibles : le faible a intérêt à se dire fort, et le fort à cacher ses atouts. Ensuite parce qu'un pays qui monte ne peut pas garantir qu'il respectera l'accord demain. Le combat sert alors à révéler la vérité, à un prix terrible. Des critiques rappellent le poids des passions et des erreurs. Cette logique vaut aussi pour les grèves et les procès.",
+   "o": [
+    "Chacun a intérêt à mentir sur sa force réelle",
+    "Chacun ignore que la guerre coûte de l'argent",
+    "Chacun préfère toujours l'honneur à la survie",
+    "Chacun attend l'autorisation d'un pays plus puissant",
+    "Chacun est poussé au combat par ses propres soldats",
+    "Chacun croit que la paix ruinerait son économie",
+    "Chacun refuse par principe de parler à l'ennemi",
+    "Chacun pense que la guerre a déjà commencé"
+   ],
+   "q": "Une guerre détruit de la valeur pour les deux camps, donc un accord avant les combats devrait arranger tout le monde. Selon le politologue James Fearon, qu'est-ce qui le fait souvent échouer ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Une justice secrète peut être arbitraire sans que personne le sache. Sous l'Ancien Régime, l'instruction criminelle se faisait à huis clos, et les Lumières l'ont beaucoup critiquée. Ouvrir la salle oblige le juge à montrer qu'il suit les règles, et protège aussi l'accusé. Il existe des exceptions, par exemple pour juger des mineurs ou protéger une victime. La décision, elle, est en principe rendue publiquement. La logique dépasse les tribunaux : un pouvoir observé se comporte souvent mieux qu'un pouvoir caché.",
+   "o": [
+    "À laisser les citoyens vérifier comment on juge",
+    "À permettre au public de voter sur la peine",
+    "À trouver des témoins de dernière minute",
+    "À faire honte à l'accusé avant le verdict",
+    "À remplacer les jurés absents ou malades",
+    "À aider les avocats à trouver des clients",
+    "À occuper les places vides de la salle",
+    "À donner aux victimes le droit de juger"
+   ],
+   "q": "En France, presque n'importe qui peut entrer dans un tribunal et assister à un procès. À quoi sert surtout cette règle ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "C'est la prescription acquisitive, ou usucapion, déjà connue du droit romain. La possession doit être continue, paisible, publique et sans équivoque : se cacher ou être simplement toléré par son voisin ne compte pas. L'idée choque, mais elle a une logique. Après des décennies, les preuves se perdent, et il faut bien que quelqu'un soit sûr de son droit pour vendre ou construire. Le droit préfère alors la stabilité à la vérité d'origine. Elle rappelle qu'un droit jamais défendu peut finir par s'éteindre.",
+   "o": [
+    "Il peut en être reconnu propriétaire",
+    "Il doit payer 30 ans de loyer d'un coup",
+    "Il est automatiquement jugé pour vol",
+    "Le terrain revient aussitôt à la commune",
+    "Il reçoit seulement une médaille du travail",
+    "Il doit l'acheter au double de sa valeur",
+    "Le vrai propriétaire perd ses autres terrains",
+    "Rien, car la propriété ne change jamais ainsi"
+   ],
+   "q": "En France, quelqu'un entretient un terrain qui n'est pas à lui et s'y comporte ouvertement en propriétaire pendant plus de 30 ans, sans que personne proteste. Que peut-il arriver ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Face à une publicité, on active ses défenses. Face à quelqu'un qu'on suit depuis des mois, on écoute comme un ami : c'est justement cette confiance que la marque achète. La mention rend au spectateur une information qui change son jugement. En France, une loi de 2023 a renforcé cette obligation. Les journaux ont connu le même problème avec les articles payés par des annonceurs. Le bon réflexe devant un avis enthousiaste : se demander qui paie, avant de se demander si c'est vrai.",
+   "o": [
+    "On se méfie moins d'un ami que d'une publicité",
+    "On retient moins bien les vidéos les plus longues",
+    "Les marques refusent de montrer leurs produits",
+    "Les vidéos payées sont toujours mensongères",
+    "Les influenceurs n'ont pas le droit d'être rémunérés",
+    "Les plateformes ne savent pas compter les vues",
+    "Les jeunes ne regardent plus du tout la télévision",
+    "Les vidéos signalées rapportent plus à l'État"
+   ],
+   "q": "Pourquoi des pays comme la France obligent-ils les influenceurs à signaler clairement qu'une vidéo est payée par une marque ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Thomas Eisensee et David Strömberg ont publié ce résultat en 2007. Pendant les Jeux, les journaux télévisés ont moins de place, donc la catastrophe passe inaperçue, donc le gouvernement réagit moins. Le calendrier sportif n'a pourtant rien à voir avec les besoins des victimes : c'est ce qui prouve l'effet propre des médias. L'attention est une ressource limitée, et une nouvelle en chasse une autre. Cela aide à comprendre pourquoi des crises longues, sans images nouvelles, sont oubliées. Une cause invisible n'est pas forcément une petite cause.",
+   "o": [
+    "Être frappé pendant les Jeux olympiques",
+    "Être frappé pendant les vacances du Congrès",
+    "Être frappé au tout début d'un mois",
+    "Être frappé juste après un pays riche",
+    "Être frappé la nuit, heure de Washington",
+    "Être frappé deux années de suite",
+    "Être frappé avant une élection locale",
+    "Être frappé en pleine saison des pluies"
+   ],
+   "q": "Deux économistes ont étudié environ 5 000 catastrophes naturelles entre 1968 et 2002. Quelle malchance réduit les chances d'un pays de recevoir l'aide américaine ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Ricci comprend que les moines ont peu de prestige auprès des lettrés, qui gouvernent. Il apprend donc leurs classiques, offre des horloges et dessine une carte du monde. Convaincre le sommet devait ouvrir le reste. Les jésuites acceptent même que les convertis honorent Confucius et leurs ancêtres. Rome finit par l'interdire au XVIIIe siècle, et l'empereur Kangxi répond en bannissant la prédication. Pour s'implanter ailleurs, une idée doit s'adapter, mais ceux restés au centre craignent toujours qu'elle se perde.",
+   "o": [
+    "Gagner le respect de ceux qui dirigent le pays",
+    "Échapper à la police qui recherche les étrangers",
+    "Se convertir lui-même à la pensée de Confucius",
+    "Passer inaperçu parmi les paysans des campagnes",
+    "Obtenir le droit de commercer avec les Portugais",
+    "Protester contre les ordres envoyés par le pape",
+    "Ouvrir une école pour former des moines bouddhistes",
+    "Montrer que le christianisme vient en fait de Chine"
+   ],
+   "q": "À la fin du XVIe siècle, en Chine, le jésuite Matteo Ricci abandonne la robe de moine bouddhiste pour celle des lettrés confucéens. Quel est son calcul ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Dans un village, tout le monde se connaît, donc tricher coûte cher. Dans une ville de milliers d'inconnus, un « témoin » invisible peut jouer ce rôle : on se tient mieux quand on se croit observé. Ces groupes auraient alors mieux coopéré et grandi. L'ordre est très discuté : une équipe menée par Harvey Whitehouse pense que ces dieux viennent plutôt après les grandes sociétés. Son article de 2019 a été retiré pour un problème de données, puis refait. Tribunaux, police et avis en ligne remplissent aujourd'hui une fonction proche.",
+   "o": [
+    "Des inconnus peuvent se faire davantage confiance",
+    "Les savants peuvent expliquer les phénomènes naturels",
+    "Les paysans peuvent mieux prévoir les récoltes",
+    "Les rois peuvent se passer complètement d'armée",
+    "Les familles peuvent vivre isolées sans danger",
+    "Les prêtres peuvent fabriquer des outils plus efficaces",
+    "Les artistes peuvent exprimer librement leurs idées",
+    "Les enfants peuvent apprendre à lire plus facilement"
+   ],
+   "q": "Selon le psychologue Ara Norenzayan, quel avantage la croyance en des dieux qui surveillent et punissent a-t-elle pu donner à de grandes sociétés ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un signe pour un son, et non pour une idée : avec une vingtaine de lettres, on peut noter n'importe quel mot. Les Phéniciens, grands marchands, diffusent le système en Méditerranée. Les Grecs y ajoutent des voyelles, et nos lettres latines en descendent, comme l'arabe et l'hébreu viennent de cousins proches. Attention à l'idée reçue : un alphabet ne suffit pas à faire un peuple de lecteurs. Le Japon lit très bien avec des milliers de caractères, car l'école compte plus. Un outil simple ouvre la porte, une institution fait entrer tout le monde.",
+   "o": [
+    "Écrire s'apprend beaucoup plus vite",
+    "Les textes deviennent impossibles à copier",
+    "Seuls les prêtres ont le droit d'écrire",
+    "Chaque mot a désormais son propre dessin",
+    "Les livres cessent d'être utiles au commerce",
+    "Toutes les langues du monde deviennent identiques",
+    "Les rois ne peuvent plus envoyer de messages",
+    "L'écriture ne sert plus qu'à décorer les tombes"
+   ],
+   "q": "Vers 1000 av. J.-C., les Phéniciens utilisent un alphabet de 22 signes, alors que l'écriture égyptienne en compte des centaines. Qu'est-ce que cela change ?",
+   "t": "histoire"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Les deux pays se sont fait la guerre en 1962 et n'ont jamais fixé de frontière commune. L'accord de 1996 interdit les tirs et les explosifs à moins de 2 km de la ligne de contrôle. Le but est d'éviter l'engrenage : un coup de feu appelle une riposte, puis des renforts. Le système n'a pas empêché des morts en 2020, mais il a limité l'escalade. On retrouve la logique du téléphone rouge entre Washington et Moscou. Deux rivaux peuvent rester ennemis et s'entendre sur la façon de l'être.",
+   "o": [
+    "Un accord de 1996 interdit d'y ouvrir le feu",
+    "Les armes à feu ne marchent pas en altitude",
+    "L'ONU y confisque les armes des deux camps",
+    "Les deux armées manquent de munitions sur place",
+    "Le Népal contrôle l'accès à toute cette zone",
+    "Les soldats y sont en réalité des policiers civils",
+    "Les avalanches ont détruit tous leurs dépôts d'armes",
+    "La Russie menace d'attaquer le premier qui tire"
+   ],
+   "q": "Sur leur frontière disputée dans l'Himalaya, des soldats indiens et chinois se sont affrontés à mains nues ou avec des bâtons, alors que leurs pays ont l'arme nucléaire. Pourquoi pas de tirs ?",
+   "t": "geo"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Colleen Cunningham, Florian Ederer et Song Ma parlent d'« acquisitions tueuses ». Si un petit rival menace ton produit phare, l'acheter et fermer son projet peut rapporter plus que le développer. Ils estiment que 5 à 7 % des rachats étudiés sont de ce type, souvent juste sous le seuil qui déclenche un contrôle. La majorité des rachats, elle, peut aider une petite équipe à aboutir. Le débat s'est étendu aux géants du numérique. Le consommateur ne voit jamais la perte, puisqu'on ne regrette pas un produit qu'on n'a pas connu.",
+   "o": [
+    "À arrêter un futur concurrent avant sa sortie",
+    "À offrir gratuitement le produit aux hôpitaux",
+    "À obtenir une aide publique pour les petites firmes",
+    "À revendre aussitôt le brevet à un pays pauvre",
+    "À vérifier que les essais respectaient les règles",
+    "À embaucher des vendeurs déjà très expérimentés",
+    "À faire baisser le prix de leurs propres médicaments",
+    "À partager les découvertes avec leurs concurrents"
+   ],
+   "q": "Trois chercheurs ont suivi des milliers de médicaments en développement, dont beaucoup rachetés par de grands laboratoires. Dans certains cas, à quoi servait l'achat ?",
+   "t": "eco"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un glaçon qui flotte déplace déjà son poids d'eau : quand il fond, le verre ne déborde pas. La glace du Groenland et de l'Antarctique repose sur la terre, donc chaque tonne fondue s'ajoute à l'océan. La mer monte aussi parce que l'eau chaude prend plus de place. La fonte de la banquise n'est pas neutre pour autant : la glace blanche renvoie la lumière, l'eau sombre l'absorbe et se réchauffe. Le problème est donc réel, mais par un autre chemin. Vérifie toujours par quel mécanisme une cause agit.",
+   "o": [
+    "La banquise flotte déjà sur l'eau, pas l'autre glace",
+    "La banquise est faite d'une eau beaucoup plus légère",
+    "La banquise fond seulement pendant la nuit polaire",
+    "La glace du Groenland est bien plus chaude que l'autre",
+    "La glace du Groenland contient surtout de l'eau salée",
+    "La banquise s'évapore directement dans l'atmosphère",
+    "La banquise est trop loin des côtes pour compter",
+    "La glace du Groenland tombe au fond sans jamais fondre"
+   ],
+   "q": "Quand la banquise de l'Arctique fond, le niveau des mers ne monte presque pas. Quand la glace du Groenland fond, il monte. Pourquoi ?",
+   "t": "sciences"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Dans L'Art et l'Illusion (1960), Gombrich affirme que l'œil innocent n'existe pas. Un artiste chinois et un Anglais devant le même lac peignent deux lacs, car chacun arrive avec les formules de sa tradition. Il fait d'abord, il compare ensuite avec le réel, puis il corrige. L'art réaliste a donc une histoire, comme la science avec ses hypothèses. Le philosophe Nelson Goodman ira plus loin et dira que le réalisme n'est qu'une habitude. On ne voit jamais à partir de rien : on voit avec ce qu'on a déjà appris.",
+   "o": [
+    "Il part d'un schéma appris, puis le corrige",
+    "Il oublie tout pour voir avec un œil d'enfant",
+    "Il mesure chaque objet avant de le dessiner",
+    "Il peint surtout les émotions qu'il ressent",
+    "Il suit les règles fixées par son commanditaire",
+    "Il compose l'image à partir de ses rêves",
+    "Il recopie des couleurs vues chez ses rivaux",
+    "Il laisse le hasard décider des premières formes"
+   ],
+   "q": "Selon l'historien de l'art Ernst Gombrich, comment travaille vraiment un peintre qui veut copier fidèlement la nature ?",
+   "t": "arts"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "d": 2,
+   "e": "La guerre de Sept Ans élimine la France d'Amérique du Nord, mais elle ruine le vainqueur. Londres trouve normal que les colons paient leur défense, mais eux refusent des taxes votées par un Parlement où ils n'ont aucun élu. Et sans la menace française, ils ont moins besoin de l'armée britannique. En punissant Boston en 1774, Londres unit des colonies qui se jalousaient. Les idées des Lumières et l'envie de terres à l'ouest ont compté aussi. Une victoire peut supprimer l'ennemi qui rendait ton allié fidèle.",
+   "q": "Comment une victoire britannique a fini par coûter treize colonies, 1763-1776",
+   "s": [
+    "Londres gagne une guerre et en sort très endettée",
+    "Le Parlement taxe ses colonies d'Amérique",
+    "Des colons jettent une cargaison de thé à la mer",
+    "Londres ferme le port de Boston pour punir la ville",
+    "Les colonies proclament leur indépendance"
+   ],
+   "t": "histoire"
+  },
+  {
+   "d": 3,
+   "e": "Le Premier ministre Mossadegh voulait que son pays profite enfin de son sous-sol. Sans acheteurs ni navires, le pétrole nationalisé ne rapporte presque rien, et ses soutiens s'effritent. En août 1953, un coup d'État aidé par la CIA et les Britanniques renforce le chah. En 1954, des firmes américaines obtiennent 40 % du nouveau consortium, autant que l'ancien maître britannique. Les historiens débattent encore du poids des divisions iraniennes, mais le souvenir de 1953 pèsera lourd en 1979. Posséder une ressource ne suffit pas : il faut aussi pouvoir la vendre.",
+   "q": "D'une loi sur le pétrole iranien au partage entre géants occidentaux, 1951-1954",
+   "s": [
+    "L'Iran nationalise son pétrole, exploité par Londres",
+    "Londres organise le boycott du pétrole iranien",
+    "Les revenus de l'État iranien s'effondrent",
+    "Un coup d'État renverse le chef du gouvernement",
+    "Un consortium occidental exploite ce pétrole"
+   ],
+   "t": "energie"
+  },
+  {
+   "d": 1,
+   "e": "En mars 1911, le feu dans l'atelier Triangle fait 146 morts, surtout de jeunes immigrées. Les portes étaient fermées, selon les témoins, pour éviter vols et pauses. Les dangers étaient connus, et des grévistes les avaient dénoncés dès 1909. Il a fallu un drame visible, en plein Manhattan, pour que le coût politique change de camp. La commission créée en juin 1911 inspire des dizaines de lois, et une de ses enquêtrices, Frances Perkins, deviendra ministre de Roosevelt. Beaucoup de règles de sécurité racontent un accident passé.",
+   "q": "Comment une porte fermée à clé a changé la sécurité au travail à New York",
+   "s": [
+    "Un atelier verrouille ses portes pendant le travail",
+    "Un incendie piège les ouvrières dans les étages",
+    "L'indignation remplit les rues et les journaux",
+    "L'État de New York enquête dans les usines",
+    "De nouvelles lois imposent des sorties sûres"
+   ],
+   "t": "droit"
+  },
+  {
+   "d": 2,
+   "e": "Les dragons rendaient la vie impossible aux familles qui refusaient d'abjurer. Le roi peut alors dire que l'édit ne sert plus à rien, puisqu'il n'y aurait presque plus de protestants, et il le révoque en octobre 1685. Fuir est interdit, mais artisans, marchands et officiers partent quand même. Le Brandebourg les attire avec des terres et des avantages. L'effet sur l'économie française est discuté : l'historien Warren Scoville le juge plus faible qu'on ne le dit. Chasser une minorité, c'est souvent offrir des talents à ses rivaux.",
+   "q": "Comment Louis XIV a renforcé ses voisins en voulant unifier la foi, 1681-1700",
+   "s": [
+    "Des soldats sont logés chez les protestants",
+    "Les conversions forcées se comptent par milliers",
+    "Louis XIV révoque l'édit de Nantes",
+    "Environ 200 000 protestants fuient le royaume",
+    "Berlin et Londres profitent de leur savoir-faire"
+   ],
+   "t": "religions"
+  },
+  {
+   "d": 2,
+   "e": "Au XIXe siècle, chaque victoire électorale renvoyait des milliers d'employés et récompensait les fidèles. Charles Guiteau, instable et sûr de mériter un poste, tire sur Garfield en juillet 1881. Les réformateurs avaient déjà leur projet, mais les partis vivaient de ces faveurs. Le choc débloque tout : la loi Pendleton passe en janvier 1883. Elle ne couvre d'abord qu'environ un emploi fédéral sur dix, puis s'étend. L'enjeu reste actuel partout : un agent recruté pour sa loyauté sert un chef, un agent recruté sur concours peut lui dire non.",
+   "q": "Comment un homme déçu a changé le recrutement des fonctionnaires américains, 1881-1883",
+   "s": [
+    "Les élus donnent des postes publics à leurs partisans",
+    "Un partisan se voit refuser le poste qu'il réclame",
+    "Il tire sur le président Garfield",
+    "Le pays s'indigne contre le système des faveurs",
+    "Une loi crée des concours pour les emplois publics"
+   ],
+   "t": "pouvoir"
+  }
+ ]
+}
