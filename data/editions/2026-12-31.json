@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-31",
+ "headline": "Ostrom, calendrier, Bulgarie et Roumanie",
+ "culture": [
+  {
+   "key": "Une ressource partagée n'est pas condamnée : ce qui la détruit, c'est l'absence de règles. Très utile en SES, dans le chapitre sur l'environnement.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "Le berger n'est ni bête ni méchant : son calcul est logique pour lui, mais désastreux si tout le monde le fait. Les économistes parlent de ressource rivale et non excluable : ce que je prends te manque, et il est difficile de t'empêcher de te servir. La surpêche en haute mer fonctionne ainsi. Pour le climat, le mécanisme est proche : celui qui pollue ne paie qu'une petite part des dégâts.",
+     "o": [
+      "Il garde le gain et partage le coût",
+      "Il ignore que l'herbe peut s'épuiser",
+      "Il obéit à un quota fixé par l'État",
+      "Il veut faire baisser le prix du lait",
+      "Il possède seul la totalité du pré",
+      "Il reçoit une prime pour chaque vache",
+      "Il cherche à ruiner les autres bergers",
+      "Il doit rembourser un prêt collectif"
+     ],
+     "q": "Dans la « tragédie des communs », pourquoi chaque berger ajoute-t-il une vache de trop ?"
+    },
+    {
+     "a": 0,
+     "e": "Ostrom ne dit pas que l'autogestion marche partout : elle a aussi étudié des échecs. Elle cherche les conditions du succès, comme des limites claires, une surveillance et des sanctions graduées. C'est plus facile dans un groupe stable où les gens se connaissent. À l'échelle du climat, avec près de 200 États, la confiance et le contrôle sont bien plus durs à obtenir.",
+     "o": [
+      "Des usagers peuvent s'imposer des règles durables",
+      "Seule la privatisation protège une ressource",
+      "Seul l'État sait protéger une ressource",
+      "Les ressources partagées finissent toujours détruites",
+      "Les marchés fixent seuls les bons quotas",
+      "Les petits villages n'ont besoin d'aucune règle",
+      "Les sanctions très lourdes suffisent à tout régler",
+      "Les ressources naturelles sont en fait illimitées"
+     ],
+     "q": "Qu'est-ce que les travaux d'Elinor Ostrom ont montré ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "La Vie des idées",
+     "u": "https://laviedesidees.fr/Elinor-Ostrom-par-dela-la-tragedie-des-communs.html"
+    },
+    {
+     "n": "Annales des Mines",
+     "u": "https://www.annales.org/re/2015/re79/RE-79-Article-OSTROM-LAURENT.pdf"
+    },
+    {
+     "n": "Econlib",
+     "u": "https://www.econlib.org/library/Enc/bios/Ostrom.html?to_print=true"
+    }
+   ],
+   "text": [
+    "En 1968, le biologiste Garrett Hardin décrit la « tragédie des communs ». Imagine un pâturage ouvert à tous : chaque berger gagne à ajouter une vache, mais le coût de l'herbe abîmée est partagé entre tous. Résultat, chacun en ajoute, et le pré est détruit.",
+    "On en a tiré deux solutions : privatiser le pré, ou laisser l'État imposer des règles. La politologue américaine Elinor Ostrom est allée vérifier sur le terrain, en étudiant des pêcheries, des forêts et des systèmes d'irrigation.",
+    "Elle montre une troisième voie : des communautés gèrent parfois leur ressource pendant des siècles. À Törbel, en Suisse, un villageois ne pouvait envoyer à l'alpage que les vaches qu'il était capable de nourrir en hiver.",
+    "Mais ça ne marche pas par magie. Il faut savoir qui a le droit d'utiliser la ressource, surveiller, punir de façon progressive et laisser les usagers participer aux règles. En 2009, elle devient la première femme à recevoir le prix Nobel d'économie, partagé avec Oliver Williamson."
+   ],
+   "theme": "Économie, finance et entreprises",
+   "title": "Ostrom : partager sans tout détruire"
+  },
+  {
+   "key": "Une toute petite erreur répétée finit par devenir énorme. Le calendrier est un compromis entre l'astronomie, la religion et la politique.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "2100 est divisible par 4, mais c'est une année de siècle qui n'est pas divisible par 400 : pas de 29 février. 2400, elle, passe le test. Cette exception enlève trois jours tous les 400 ans, juste ce qu'il faut pour coller presque parfaitement aux saisons. Les programmeurs doivent en tenir compte : oublier cette règle provoque de vrais bugs dans les calculs de dates.",
+     "o": [
+      "2100",
+      "2028",
+      "2048",
+      "2096",
+      "2104",
+      "2120",
+      "2160",
+      "2400"
+     ],
+     "q": "Parmi ces années, laquelle ne sera pas bissextile ?"
+    },
+    {
+     "a": 0,
+     "e": "Pour ces Églises, c'est bien le 25 décembre, mais dans l'ancien calendrier, qui a aujourd'hui 13 jours de retard sur le nôtre. L'écart passera à 14 jours en 2100. La réforme venait d'un pape, donc les pays non catholiques ont traîné : 1752 pour la Grande-Bretagne, 1918 pour la Russie. C'est pour cette fête qu'une troisième trêve est prévue en Ukraine début janvier.",
+     "o": [
+      "Leur Église suit encore le calendrier julien",
+      "Leur tradition place la naissance de Jésus en janvier",
+      "Leur Noël dépend de la première pleine lune",
+      "Leur calendrier compte treize mois égaux",
+      "Leur fête a été déplacée par l'URSS",
+      "Leur année commence au solstice d'hiver",
+      "Leur pape a fixé une autre date en 1582",
+      "Leur jeûne dure deux semaines de plus"
+     ],
+     "q": "Pourquoi une partie des orthodoxes fête-t-elle Noël le 7 janvier ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "Universalis",
+     "u": "https://www.universalis.fr/encyclopedie/calendriers/3-la-reforme-gregorienne-de-1582/"
+    },
+    {
+     "n": "IMCCE, Observatoire de Paris",
+     "u": "https://www.imcce.fr/newsletter/docs/Evolution_dates_saisons.pdf"
+    },
+    {
+     "n": "Observatoire royal de Belgique",
+     "u": "https://robinfo.oma.be/fr/astro-info/calendrier/le-calendrier-gregorien/"
+    }
+   ],
+   "text": [
+    "Ce soir, l'année se termine à minuit pile. La Terre, elle, s'en moque : le cycle des saisons dure environ 365,2422 jours. Tout calendrier doit donc tricher un peu.",
+    "Jules César choisit une règle simple : un jour de plus tous les quatre ans, soit 365,25 jours en moyenne. C'est environ 11 minutes de trop par an. Ça paraît ridicule, mais ça fait un jour d'écart tous les 128 ans.",
+    "Au XVIe siècle, le printemps arrive une dizaine de jours trop tôt dans le calendrier, ce qui dérègle le calcul de Pâques. En 1582, le pape Grégoire XIII supprime dix jours : à Rome, le lendemain du jeudi 4 octobre est le vendredi 15.",
+    "Il corrige aussi la règle : les années de siècle ne sont bissextiles que si elles sont divisibles par 400. 2000 l'était, 2100 ne le sera pas. La moyenne tombe à 365,2425 jours, soit un jour d'erreur en 3 000 ans environ."
+   ],
+   "theme": "Sciences et technologies",
+   "title": "Pourquoi l'année ne tombe jamais juste"
+  }
+ ],
+ "geo": {
+  "actors": [
+   "Bulgarie : profiter de l'euro et des fonds européens, avec un gouvernement critique des sanctions contre Moscou",
+   "Roumanie : continuer son rattrapage et renforcer sa sécurité sur la mer Noire",
+   "Union européenne : garder l'unité des 27 face à Moscou et contenir l'euroscepticisme",
+   "Russie : conserver des relais d'influence dans la région"
+  ],
+  "chart": {
+   "note": "Source : Euronews, données en standard de pouvoir d'achat.",
+   "rows": [
+    {
+     "l": "Roumanie, 2004",
+     "v": 35
+    },
+    {
+     "l": "Roumanie, 2024",
+     "v": 78
+    },
+    {
+     "l": "Bulgarie, 2004",
+     "v": 35
+    },
+    {
+     "l": "Bulgarie, 2024",
+     "v": 66
+    }
+   ],
+   "title": "PIB par habitant, corrigé des prix (moyenne de l'UE = 100)",
+   "unit": "indice"
+  },
+  "key": "Entrer dans l'UE enrichit souvent un pays, mais ne garantit ni l'égalité entre ses régions ni l'adhésion des esprits.",
+  "quiz": [
+   {
+    "a": 0,
+    "e": "Avec 1 000 euros, tu achètes plus de choses à Sofia qu'à Paris, surtout des services et du logement. Le standard de pouvoir d'achat corrige cet écart pour comparer des niveaux de vie, pas des sommes. Pour acheter du pétrole ou un iPhone, dont le prix est à peu près mondial, c'est par contre le revenu en euros qui compte. Un chiffre sans sa méthode peut donc tromper.",
+    "o": [
+     "La vie coûte moins cher en Bulgarie",
+     "Les aides européennes sont ajoutées au calcul",
+     "Les Bulgares travaillent plus d'heures par an",
+     "Les émigrés sont comptés dans la population",
+     "L'inflation bulgare est retirée du calcul",
+     "Le travail au noir est ajouté au calcul",
+     "L'euro vaut plus à Sofia qu'à Paris",
+     "La dette publique bulgare est très faible"
+    ],
+    "q": "Le PIB par habitant bulgare vaut 43 % de la moyenne de l'UE en euros, mais 66 % « corrigé des prix ». Pourquoi ?"
+   },
+   {
+    "a": 0,
+    "e": "La Bulgarie est devenue le 21e pays de la zone euro le 1er janvier 2026. Pour adopter la monnaie unique, il faut respecter des critères sur l'inflation, le déficit, la dette et les taux. L'UE, Schengen et la zone euro sont trois cercles différents : la Suisse est dans Schengen sans être dans l'UE. Un pays de l'euro perd sa politique monétaire propre, mais gagne un siège à la BCE.",
+    "o": [
+     "L'adoption de l'euro",
+     "L'entrée dans l'OTAN",
+     "L'entrée dans l'Union européenne",
+     "L'entrée complète dans Schengen",
+     "Le droit de vote au Conseil européen",
+     "L'élection de députés européens",
+     "L'accès aux fonds européens",
+     "L'entrée dans le marché unique"
+    ],
+    "q": "Quelle étape la Bulgarie a-t-elle franchie, mais pas encore la Roumanie ?"
+   }
+  ],
+  "src": [
+   {
+    "n": "Toute l'Europe",
+    "u": "https://www.touteleurope.eu/pays/bulgarie/"
+   },
+   {
+    "n": "Euronews",
+    "u": "https://fr.euronews.com/business/2025/11/03/vingt-ans-apres-ladhesion-a-lue-a-t-elle-enrichi-les-nouveaux-entrants"
+   },
+   {
+    "n": "Presse Évasion, résumé du Monde",
+    "u": "https://www.presse-evasion.fr/article/revue-presse-31-12-2026"
+   }
+  ],
+  "text": [
+   "Demain, la Bulgarie et la Roumanie fêteront vingt ans dans l'Union européenne, qu'elles ont rejointe le 1er janvier 2007. Pour l'UE, c'était une façon d'ancrer à l'Ouest deux anciens pays du bloc de l'Est, et d'atteindre la mer Noire.",
+   "Le rattrapage économique est réel. Selon Euronews, le niveau de vie moyen de la Roumanie est passé de 35 % de la moyenne européenne en 2004 à 78 % en 2024, celui de la Bulgarie de 35 à 66 %. Mais cette moyenne cache de gros écarts entre les capitales et les campagnes.",
+   "L'intégration a été lente : l'entrée complète dans l'espace Schengen date seulement du 1er janvier 2025. La Bulgarie a pris l'euro le 1er janvier 2026, la Roumanie ne l'a toujours pas. Des habitants des deux pays disent se sentir citoyens de seconde zone, selon un reportage du Monde que je n'ai lu qu'en résumé.",
+   "L'enjeu est aussi stratégique : les deux pays sont membres de l'OTAN et bordent la mer Noire, face à la guerre en Ukraine. Or le Premier ministre bulgare Roumen Radev, au pouvoir depuis mai 2026, a critiqué les sanctions européennes contre la Russie."
+  ],
+  "title": "Bulgarie et Roumanie : vingt ans d'Europe, et des doutes",
+  "where": "Bulgarie, Roumanie, Union européenne"
+ },
+ "news": {
+  "items": [
+   {
+    "src": [
+     {
+      "n": "Libnanews",
+      "u": "https://libnanews.com/ukraine-et-russie-700-prisonniers-echanges-avant-la-treve-du-nouvel-an/"
+     },
+     {
+      "n": "WHAV avec AP",
+      "u": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+     }
+    ],
+    "title": "Ukraine : 700 prisonniers libérés avant la trêve",
+    "what": "Russie et Ukraine ont chacune rendu 350 prisonniers mercredi, avec la médiation des Émirats arabes unis et des États-Unis. Une autre série est attendue aujourd'hui. La trêve du Nouvel An devait commencer mercredi à 22 h 01, heure de Paris, pour 48 heures. Je n'ai pas pu vérifier si elle est respectée.",
+    "why": "Les échanges sont l'un des rares sujets où Moscou et Kiev s'entendent encore. La nuit précédente, des attaques russes avaient coupé l'eau et l'électricité dans des quartiers de Kiev et une grande partie d'Odessa, selon AP."
+   },
+   {
+    "src": [
+     {
+      "n": "Titres Presse, résumé de La Croix",
+      "u": "https://www.titrespresse.com/34662412603/conseil-essentiel-budget"
+     }
+    ],
+    "title": "Budget 2027 validé, la « taxe lapin » censurée",
+    "what": "Le Conseil constitutionnel a approuvé mercredi l'essentiel des budgets de l'État et de la Sécurité sociale. Il a retiré la pénalité prévue pour les rendez-vous médicaux non honorés. Un titre du Monde parle de onze mesures censurées. Je n'ai lu qu'un résumé de l'article de La Croix, sans les motifs.",
+    "why": "C'est la première fois depuis la dissolution de 2024 que la France a un budget en place dès le 1er janvier. Sans budget voté, l'État tourne au ralenti avec une loi spéciale."
+   },
+   {
+    "src": [
+     {
+      "n": "WHAV avec AP",
+      "u": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+     }
+    ],
+    "title": "Truth Social : un juge met en cause Donald Trump",
+    "what": "Des sociétés de Wall Street paieraient 100 000 dollars par mois pour recevoir avant le public les messages du président. Le juge fédéral J. Paul Oetken estime que cela viole probablement la Constitution. Il n'a rien bloqué pour l'instant et demande d'autres arguments. La Maison-Blanche annonce un appel.",
+    "why": "Un message de Trump peut faire bouger la Bourse. Le lire avant les autres donne un avantage énorme. L'affaire n'est pas jugée sur le fond."
+   },
+   {
+    "src": [
+     {
+      "n": "WHAV avec AP",
+      "u": "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+     }
+    ],
+    "title": "Yémen : 28 morts selon les Houthis",
+    "what": "Le ministère de la Santé tenu par les Houthis affirme qu'une frappe a tué au moins 28 personnes et accuse l'Arabie saoudite. Ce bilan vient d'un seul camp. Je n'ai pas trouvé de réponse saoudienne.",
+    "why": "Une reprise de la guerre entre Riyad et les Houthis menacerait encore plus la mer Rouge, et donc la route de Suez."
+   }
+  ],
+  "quiz": [
+   {
+    "a": 0,
+    "e": "Abou Dhabi dit avoir facilité 30 échanges, soit plus de 11 000 prisonniers libérés. Les Émirats parlent à tout le monde : ils sont proches de Washington, mais n'ont pas sanctionné Moscou. Pour un petit pays riche, la médiation est un moyen de compter dans le monde sans grande armée. Le Qatar joue souvent un rôle comparable. Un échange de prisonniers n'est pourtant pas un pas automatique vers la paix.",
+    "o": [
+     "Les Émirats arabes unis",
+     "Le Qatar",
+     "L'Arabie saoudite",
+     "Le Koweït",
+     "Bahreïn",
+     "Oman",
+     "L'Irak",
+     "L'Iran"
+    ],
+    "q": "Quel pays du Golfe a servi de médiateur dans l'échange de 700 prisonniers entre Russes et Ukrainiens ?"
+   },
+   {
+    "a": 0,
+    "e": "Un « lapin », c'est un rendez-vous manqué sans prévenir, d'où le surnom de « taxe lapin ». Le Conseil vérifie qu'une loi respecte la Constitution, pas qu'elle est une bonne idée. Il peut supprimer un article et laisser vivre le reste du texte. Une mesure peut donc être votée par le Parlement et ne jamais s'appliquer. La même idée peut revenir plus tard, dans une version corrigée.",
+    "o": [
+     "La pénalité pour rendez-vous médical manqué",
+     "La hausse de la TVA sur les médicaments",
+     "La taxe sur les petits colis importés",
+     "La suppression de deux jours fériés",
+     "La réduction du nombre de fonctionnaires",
+     "La taxe sur les billets d'avion",
+     "La baisse des aides au logement étudiant",
+     "Le gel complet des pensions de retraite"
+    ],
+    "q": "Quelle mesure du budget 2027 le Conseil constitutionnel a-t-il retirée ?"
+   },
+   {
+    "a": 0,
+    "e": "Si un message annonce des droits de douane, quelques secondes d'avance suffisent à gagner beaucoup d'argent en Bourse. L'égalité d'accès à l'information est une base des marchés : sans elle, les petits investisseurs jouent contre des gens qui voient les cartes. Le juge parle d'une violation probable, pas d'une condamnation. La plainte vient de The Intercept et d'une fondation pour la liberté de la presse.",
+    "o": [
+     "Des sociétés paient pour lire Trump avant le public",
+     "Des messages sont effacés juste après leur publication",
+     "Des comptes d'opposants sont bloqués par la plateforme",
+     "Des journalistes doivent payer pour ouvrir un compte",
+     "Des publicités politiques ne sont pas déclarées",
+     "Des données d'utilisateurs sont vendues à la Chine",
+     "Des faux comptes gonflent le nombre d'abonnés",
+     "Des fonctionnaires doivent publier sur la plateforme"
+    ],
+    "q": "Qu'est-ce qu'un juge américain reproche au système lié à Truth Social ?"
+   },
+   {
+    "a": 0,
+    "e": "Les Houthis contrôlent la capitale Sanaa et une grande partie du nord-ouest du pays, donc aussi le ministère de la Santé local. Ça ne prouve pas que le chiffre est faux : ça veut dire qu'il faut l'attribuer et attendre une confirmation. Dans une guerre, chaque camp a intérêt à grossir ou réduire un bilan. Le bon réflexe est toujours de demander qui parle et comment il le sait.",
+    "o": [
+     "Il vient d'une autorité tenue par un camp",
+     "Il date de plusieurs mois avant la frappe",
+     "Il a été démenti par une enquête de l'ONU",
+     "Il mélange les victimes de deux pays",
+     "Il a été calculé à partir d'images satellites",
+     "Il ne compte que les soldats étrangers",
+     "Il a été publié par un compte anonyme",
+     "Il provient d'une simple estimation saoudienne"
+    ],
+    "q": "Pourquoi faut-il rester prudent sur le bilan de 28 morts annoncé au Yémen ?"
+   }
+  ]
+ }
+}

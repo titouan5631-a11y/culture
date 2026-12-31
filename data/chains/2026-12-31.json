@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "d": 2,
+   "e": "Le psychologue Orval Mowrer décrit ce double piège en 1947 : on apprend d'abord la peur, puis on apprend à fuir, car fuir soulage. L'évitement marche si bien qu'il empêche de découvrir que la plupart des chiens sont gentils. Toutes les phobies ne naissent pas d'un accident, et tous les accidents n'en créent pas. Les thérapies efficaces font l'inverse : une approche douce et progressive. Le même cercle explique qu'on repousse un exposé ou un appel : le soulagement d'aujourd'hui nourrit la peur de demain.",
+   "q": "Comment une seule morsure peut installer une peur pour des années",
+   "s": [
+    "Un enfant se fait mordre par un chien",
+    "La seule vue d'un chien lui fait désormais peur",
+    "Il change de trottoir et se sent aussitôt soulagé",
+    "Ce soulagement le pousse à éviter tous les chiens",
+    "Sans rencontre rassurante, la peur reste intacte"
+   ],
+   "t": "psycho"
+  },
+  {
+   "d": 2,
+   "e": "William Russell, du Times, est l'un des premiers correspondants de guerre modernes. L'armée avait toujours connu ces désastres ; cette fois, le public les lit. À l'hôpital de Scutari, plus de 40 % des patients mouraient en février 1855. La baisse, souvent attribuée à la seule Florence Nightingale, doit beaucoup à la commission sanitaire arrivée en mars. L'arrivée des beaux jours a sans doute aidé aussi. Les états-majors ont retenu la leçon à leur façon : depuis, ils cherchent à encadrer les journalistes.",
+   "q": "Comment des articles de guerre ont fini par sauver des soldats, 1854-1855",
+   "s": [
+    "Un reporter décrit des soldats malades et mal soignés",
+    "L'opinion britannique s'indigne contre l'État",
+    "Le gouvernement Aberdeen tombe",
+    "Le nouveau cabinet envoie des experts en hygiène",
+    "Les égouts sont nettoyés et la mortalité chute"
+   ],
+   "t": "medias"
+  },
+  {
+   "d": 2,
+   "e": "Le phylloxéra ruine le vignoble à partir des années 1860. Pour combler le manque, on vend du vin de raisins secs ou de sucre. Quand les vignes repoussent, tout s'ajoute et les prix chutent ; en 1907, des centaines de milliers de personnes manifestent à Montpellier. La lutte contre la fraude est renforcée, puis l'AOC naît en 1935. D'autres crises ont joué, comme celle des années 1930. Une étiquette de qualité vient souvent d'un marché où le client ne savait plus à qui se fier.",
+   "q": "D'un insecte américain aux étiquettes de vin AOC, années 1860-1935",
+   "s": [
+    "Un insecte venu d'Amérique détruit les vignes",
+    "Le vin manque et les faux vins se multiplient",
+    "Vignes replantées et faux vins inondent le marché",
+    "Les prix s'écroulent et le Midi se révolte",
+    "L'État finit par garantir l'origine des vins"
+   ],
+   "t": "eco"
+  },
+  {
+   "d": 2,
+   "e": "Des Touaregs maliens servaient dans l'armée libyenne ; ils reviennent avec expérience et armes. La rébellion éclate en janvier 2012 ; le 22 mars, des militaires accusent le président de mal gérer la guerre et le chassent. Dans le chaos, les trois grandes villes du Nord tombent en trois jours. Des groupes djihadistes évincent ensuite les indépendantistes. La Libye n'explique pas tout : pauvreté du Nord, corruption et révoltes touarègues existaient avant. Quand un État tombe, demande-toi toujours où vont ses soldats et ses armes.",
+   "q": "De la chute de Kadhafi à la coupure du Mali en deux, 2011-2012",
+   "s": [
+    "Le régime de Kadhafi s'effondre en Libye",
+    "Des combattants touaregs rentrent au Mali, armés",
+    "Une rébellion fait reculer l'armée dans le Nord",
+    "Des soldats en colère renversent le président",
+    "Les rebelles prennent Gao et Tombouctou"
+   ],
+   "t": "geo"
+  },
+  {
+   "d": 3,
+   "e": "Les studios craignent surtout une censure de l'État : ils préfèrent se surveiller eux-mêmes. Hays arrive en 1922, le code en 1930, mais avec la crise, le scandale fait vendre. Il faut la menace de boycott de 1934 pour que la règle soit appliquée. Elle tiendra jusqu'en 1968. Les cinéastes ont appris à tout suggérer : une porte qui se ferme, une ellipse. Une règle sans sanction reste une promesse, et une industrie s'autorégule surtout quand on menace son portefeuille.",
+   "q": "Des scandales d'Hollywood aux baisers surveillés, 1921-1934",
+   "s": [
+    "Des scandales de stars choquent l'Amérique",
+    "Les studios engagent Will Hays pour rassurer",
+    "Un code moral est adopté, mais peu respecté",
+    "Des catholiques menacent de boycotter les films",
+    "Chaque film doit obtenir un visa avant de sortir"
+   ],
+   "t": "arts"
+  }
+ ]
+}

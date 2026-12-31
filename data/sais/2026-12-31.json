@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "Cambridge University Press, Transfer of the Court to Rio de Janeiro",
+     "u": "https://www.cambridge.org/core/product/identifier/9781108598248%23CN-BP-18/type/BOOK_PART"
+    },
+    {
+     "n": "Wikipedia, Transfer of the Portuguese court to Brazil",
+     "u": "https://en.wikipedia.org/wiki/Transfer_of_the_Portuguese_court_to_Brazil"
+    }
+   ],
+   "tag": "Histoire",
+   "text": [
+    "Fin 1807, les troupes de Napoléon marchent sur Lisbonne. Protégée par la marine britannique, la cour embarque : la famille royale, des ministres, des fonctionnaires, soit plusieurs milliers de personnes (les estimations vont jusqu'à 10 000 ou 15 000). En mars 1808, elle s'installe à Rio de Janeiro.",
+    "Rio devient la capitale de tout l'empire, une situation presque unique : c'est la colonie qui abrite le pouvoir. En 1815, le Brésil devient un royaume à égalité avec le Portugal. Le roi Jean VI ne rentre qu'en 1821, poussé par une révolution à Lisbonne. Dès 1822, son fils Pierre proclame l'indépendance du Brésil."
+   ],
+   "title": "Pendant treize ans, l'Empire portugais a été gouverné depuis sa colonie, le Brésil",
+   "why": "Cela aide à comprendre pourquoi le Brésil est resté un seul pays géant, alors que l'Amérique espagnole s'est divisée en nombreuses républiques. L'État, l'administration et même la dynastie étaient déjà sur place, et l'indépendance s'est faite sous un empereur. Des historiens ajoutent d'autres causes, comme la peur des élites de voir l'esclavage menacé en cas de désordre. L'esclavage n'y a été aboli qu'en 1888 : une transition calme peut aussi protéger les injustices en place."
+  },
+  {
+   "src": [
+    {
+     "n": "Banque mondiale, blog People Move",
+     "u": "https://blogs.worldbank.org/en/peoplemove/chinas-hukou-reform-remains-major-challenge-domestic-migrants-cities"
+    },
+    {
+     "n": "Direction générale du Trésor, Trésor-Éco n° 357 (2025)",
+     "u": "https://www.tresor.economie.gouv.fr/Articles/10f96f98-ccf3-47a5-9624-d1df2a6dcf7d/files/98781acd-e8b3-4c2e-a040-51d200ba1c08"
+    }
+   ],
+   "tag": "Population",
+   "text": [
+    "Depuis les années 1950, chaque Chinois a un « hukou », un enregistrement familial rattaché à un lieu et classé à l'origine rural ou urbain. Au recensement de 2020, 376 millions de personnes, soit 26,6 % du pays, vivaient ailleurs que là où elles étaient enregistrées.",
+    "Beaucoup sont des ouvriers venus des campagnes. Sans hukou de la ville où ils travaillent, ils accèdent plus difficilement à l'école publique, au logement aidé ou à l'aide sociale. Des dizaines de millions de familles vivent donc séparées, avec les enfants restés au village chez les grands-parents."
+   ],
+   "title": "En Chine, un quart de la population vit hors du lieu où elle est enregistrée, et cela limite ses droits",
+   "why": "On parle souvent du « miracle » chinois en oubliant ce mécanisme : les villes ont profité de travailleurs sans payer tous les services qui vont avec. Cela a contenu le coût du travail et aidé les exportations. Les défenseurs du système disent qu'il a évité d'immenses bidonvilles ; ses critiques y voient une inégalité de naissance entre citoyens d'un même pays. Des réformes l'ont assoupli, surtout dans les villes petites et moyennes. Une frontière peut donc exister à l'intérieur d'un pays, sans aucun mur."
+  },
+  {
+   "src": [
+    {
+     "n": "Timothy Fitzgerald, revue Choices (2014)",
+     "u": "https://www.choicesmagazine.org/choices-magazine/theme-articles/is-the-natural-gas-revolution-all-its-fracked-up-to-be-for-local-economies/importance-of-mineral-rights-and-royalty-interests-for-rural-residents-and-landowners"
+    },
+    {
+     "n": "Département de l'Intérieur des États-Unis",
+     "u": "https://revenuedata.doi.gov/how-revenue-works/ownership"
+    }
+   ],
+   "tag": "Ressources",
+   "text": [
+    "Dans la plupart des pays, posséder un terrain ne donne pas le pétrole ou le gaz qui se trouve dessous : le sous-sol relève de l'État. Aux États-Unis, il appartient au départ au propriétaire du sol. Selon l'économiste Timothy Fitzgerald, environ trois quarts de la production terrestre récente venait de minéraux privés (chiffres de 2012).",
+    "Une compagnie doit donc signer un bail avec des milliers de propriétaires et leur verser une part des ventes. On peut aussi vendre le sous-sol sans vendre le terrain : certains habitants découvrent alors qu'un puits peut s'installer chez eux sans rien leur rapporter."
+   ],
+   "title": "Aux États-Unis, le pétrole sous un champ appartient souvent à un particulier, et non à l'État",
+   "why": "Cette règle de droit aide à expliquer pourquoi le gaz et le pétrole de schiste ont explosé aux États-Unis dans les années 2000-2010 : beaucoup de voisins avaient intérêt à dire oui. En France, un propriétaire subirait le chantier sans toucher ces revenus, et la fracturation hydraulique y est interdite depuis 2011. Ses partisans y voient un moteur d'innovation et de richesse locale. Ses critiques rappellent que l'eau, l'air et le climat touchent aussi ceux qui n'ont rien signé. La géologie propose, mais c'est souvent le droit qui décide."
+  }
+ ]
+}
