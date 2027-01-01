@@ -1,0 +1,308 @@
+{
+ "date": "2027-01-01",
+ "headline": "Lincoln, Frankenstein et le Canada taxé",
+ "culture": [
+  {
+   "key": "La Proclamation de 1863 n'a pas aboli l'esclavage partout. Elle a changé le but de la guerre, et l'abolition générale est venue avec le 13e amendement en 1865.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "Lincoln s'appuie sur ses pouvoirs de chef des armées : il peut priver l'ennemi de sa main-d'œuvre, mais pas changer seul la loi dans les États fidèles. Il évite aussi de pousser le Kentucky ou le Missouri vers le Sud. La liberté promise dépendait donc de la victoire du Nord. C'est un bon exemple de décision à la fois morale, militaire et politique.",
+     "o": [
+      "Aux esclaves des États en rébellion",
+      "À tous les esclaves des États-Unis",
+      "Aux esclaves des États restés fidèles",
+      "Aux seuls esclaves engagés dans l'armée",
+      "Aux enfants d'esclaves nés après 1863",
+      "Aux esclaves dont le maître était indemnisé",
+      "Aux esclaves arrivés d'Afrique après 1808",
+      "Aux esclaves de la capitale, Washington"
+     ],
+     "q": "À qui la Proclamation d'émancipation de 1863 s'appliquait-elle ?"
+    },
+    {
+     "a": 0,
+     "e": "Une proclamation de guerre pouvait être contestée ou annulée une fois la paix revenue. Un amendement, lui, s'inscrit dans la Constitution et s'impose à tous les États. Celui de 1865 garde une exception très discutée : le travail forcé reste permis comme peine après une condamnation. La France, elle, avait aboli l'esclavage une première fois en 1794, puis définitivement en 1848.",
+     "o": [
+      "Le 13e amendement de 1865",
+      "La Déclaration d'indépendance",
+      "Le discours de Gettysburg",
+      "La Proclamation de 1863",
+      "Le 1er amendement de 1791",
+      "La loi sur les droits civiques",
+      "Le compromis du Missouri",
+      "Le 19e amendement de 1920"
+     ],
+     "q": "Quel texte a aboli l'esclavage dans tous les États-Unis ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "National Archives (États-Unis)",
+     "u": "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation"
+    }
+   ],
+   "text": [
+    "Au début de 1863, les États-Unis sont en pleine guerre civile. Onze États du Sud ont fait sécession pour défendre une économie fondée sur l'esclavage. Le 1er janvier, le président Abraham Lincoln signe la Proclamation d'émancipation : les esclaves des États rebelles sont déclarés libres.",
+    "Le texte a pourtant un gros trou. Il ne s'applique ni aux États esclavagistes restés fidèles au Nord, comme le Kentucky, ni aux zones du Sud déjà reprises. Lincoln libère donc surtout là où il ne contrôle encore rien. Il agit en chef des armées : c'est une mesure de guerre, et il craint de perdre ses alliés.",
+    "L'effet est quand même énorme. Chaque avancée des troupes du Nord libère désormais des gens, et les Noirs peuvent s'engager : près de 200 000 soldats et marins noirs ont combattu pour l'Union avant la fin du conflit. Soutenir le Sud devient aussi très gênant pour Londres et Paris, qui avaient déjà aboli l'esclavage.",
+    "L'abolition dans tout le pays vient en décembre 1865, avec le 13e amendement de la Constitution. Elle ne règle pas tout : la ségrégation s'installe ensuite dans le Sud pour des décennies."
+   ],
+   "theme": "Histoire",
+   "title": "1er janvier 1863 : Lincoln s'attaque à l'esclavage"
+  },
+  {
+   "key": "Frankenstein est le nom du savant, pas celui de la créature. Sa faute n'est pas seulement d'avoir créé : c'est d'avoir abandonné.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "La créature n'a pas de nom, et c'est un choix fort : son créateur ne la reconnaît même pas assez pour la nommer. La confusion vient surtout du théâtre puis du cinéma. Le film de 1931 a aussi imposé une créature presque muette, alors que celle du livre parle très bien et raisonne. Le roman y gagne : le lecteur entend ses arguments et peut la plaindre.",
+     "o": [
+      "Le savant qui crée l'être vivant",
+      "L'être fabriqué par le savant",
+      "Le capitaine qui raconte l'histoire",
+      "Le château où a lieu l'expérience",
+      "Le professeur qui forme le savant",
+      "Le village qui chasse la créature",
+      "L'assistant qui vole les corps",
+      "Le juge qui condamne la créature"
+     ],
+     "q": "Dans le roman de Mary Shelley, qui s'appelle Frankenstein ?"
+    },
+    {
+     "a": 0,
+     "e": "Dans la mythologie grecque, Prométhée donne le feu aux humains, et Zeus le punit durement. Certaines versions disent aussi qu'il a façonné l'homme avec de l'argile. Victor lui ressemble deux fois : il fabrique un être et dépasse une limite. Mais Prométhée agit pour les humains, alors que Victor cherche surtout la gloire. Ce sous-titre te donne un bon exemple de philo sur la technique et la responsabilité.",
+     "o": [
+      "Il a volé le feu aux dieux et en a été puni",
+      "Il a tué son père sans savoir qui il était",
+      "Il est tombé amoureux de son propre reflet",
+      "Il a volé trop près du Soleil avec des ailes",
+      "Il a ouvert une boîte pleine de malheurs",
+      "Il a été condamné à pousser un rocher",
+      "Il a changé en or tout ce qu'il touchait",
+      "Il a vaincu un monstre dans un labyrinthe"
+     ],
+     "q": "Pourquoi le sous-titre parle-t-il d'un « Prométhée moderne » ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "The Conversation",
+     "u": "https://theconversation.com/frankenstein-at-200-and-why-mary-shelley-was-far-more-than-the-sum-of-her-monsters-parts-90206"
+    },
+    {
+     "n": "Université d'Oxford",
+     "u": "https://www.english.ox.ac.uk/node/1278201"
+    }
+   ],
+   "text": [
+    "En janvier 1818 paraît à Londres un roman sans nom d'auteur : Frankenstein ou le Prométhée moderne. Certains l'attribuent au poète Percy Shelley. C'est en fait sa femme, Mary, qui l'a commencé à 18 ans.",
+    "L'idée naît pendant l'été 1816, au bord du lac Léman. Mary, Percy Shelley, Lord Byron et leurs amis discutent de l'origine de la vie et des expériences sur l'électricité. Le temps est affreux : l'éruption du volcan Tambora, en 1815, a déréglé le climat.",
+    "L'histoire : le jeune savant Victor Frankenstein donne vie à un être fabriqué, puis s'enfuit, horrifié par son apparence. La créature apprend à parler et à lire, cherche de l'affection et n'est que rejetée. C'est là qu'elle devient violente.",
+    "Le livre ne condamne pas la science en bloc. Il demande ce qu'on doit à ce qu'on a créé. Voilà pourquoi on cite encore Frankenstein à propos de la génétique ou de l'intelligence artificielle."
+   ],
+   "theme": "Arts, littérature et philo",
+   "title": "Frankenstein : qui est vraiment le monstre ?"
+  }
+ ],
+ "geo": {
+  "actors": [
+   "États-Unis : ramener des usines automobiles sur leur sol et garder un moyen de pression",
+   "Canada : protéger ses emplois industriels et vendre davantage à d'autres pays",
+   "Mexique : préserver l'accord nord-américain, dont son industrie dépend aussi",
+   "Constructeurs automobiles : garder des règles stables et une chaîne de production commune"
+  ],
+  "chart": {
+   "note": "Calcul d'exemple fait pour toi, pas une statistique. « Conforme » : respecte l'ACEUM, avec la moitié de sa valeur produite aux États-Unis, donc 20 000 $ taxés.",
+   "rows": [
+    {
+     "l": "Conforme, taux de 25 %",
+     "v": 5000
+    },
+    {
+     "l": "Conforme, taux de 35 %",
+     "v": 7000
+    },
+    {
+     "l": "Non conforme, taux de 35 %",
+     "v": 14000
+    }
+   ],
+   "title": "Taxe sur une voiture canadienne à 40 000 $ (exemple)",
+   "unit": "$"
+  },
+  "key": "Dans une guerre commerciale, celui qui dépend le moins de l'autre négocie en position de force, même si les deux y perdent.",
+  "quiz": [
+   {
+    "a": 0,
+    "e": "On ne taxe que la part non américaine : 20 000 dollars, dont 35 % font 7 000. Rapporté au prix total, le taux réel est de 17,5 %, pas de 35 %. Un taux affiché ne suffit donc jamais : il faut demander sur quelle base il s'applique. C'est le même piège avec l'impôt sur le revenu, où le taux de la dernière tranche ne touche pas tout le salaire.",
+    "o": [
+     "7 000 dollars",
+     "14 000 dollars",
+     "5 000 dollars",
+     "10 000 dollars",
+     "3 500 dollars",
+     "20 000 dollars",
+     "17 500 dollars",
+     "1 400 dollars"
+    ],
+    "q": "Une voiture conforme à l'ACEUM vaut 40 000 dollars, dont la moitié produite aux États-Unis. Quel droit de douane paie-t-elle au taux de 35 % ?"
+   },
+   {
+    "a": 0,
+    "e": "Quand un seul client prend la majorité de tes ventes, il peut te faire très mal en t'en achetant moins. Le Canada est aussi un gros acheteur de produits américains, mais l'économie américaine est plus de dix fois plus grande. Ottawa peut riposter, et l'a déjà fait, au risque de renchérir ses propres importations. Diversifier ses clients est la parade classique, mais la géographie la rend lente et coûteuse.",
+    "o": [
+     "Ses ventes dépendent bien plus du voisin",
+     "Ses lois lui interdisent toute riposte",
+     "Sa monnaie est fixée par Washington",
+     "Ses usines n'ont aucun client local",
+     "Ses ports sont fermés tout l'hiver",
+     "Ses exportations sont surtout agricoles",
+     "Ses entreprises appartiennent à l'État",
+     "Ses voisins européens refusent ses produits"
+    ],
+    "q": "Pourquoi les droits de douane américains pèsent-ils plus sur le Canada que l'inverse ?"
+   }
+  ],
+  "src": [
+   {
+    "n": "Dainik Jagran",
+    "u": "https://english.dainikjagranmpcg.com/international/world-news-roundup-new-year-2027-celebrations-trumps-canada-tariff/article-55759"
+   },
+   {
+    "n": "CTV News",
+    "u": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
+   },
+   {
+    "n": "CNBC",
+    "u": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+   }
+  ],
+  "text": [
+   "Jeudi, Donald Trump a annoncé que les droits de douane sur les voitures et les pièces canadiennes passeraient de 25 à 35 %. La hausse doit s'appliquer une semaine après la publication d'un avis officiel. Le Premier ministre Mark Carney la juge « totalement injustifiée » et estime qu'elle viole les engagements américains. Ottawa étudie une réponse.",
+   "Le problème du Canada tient en un ordre de grandeur : avant cette guerre commerciale, environ trois quarts de ses exportations partaient aux États-Unis. Les économistes parlent de dépendance asymétrique : chacun a besoin de l'autre, mais pas autant.",
+   "L'automobile est le cas le plus sensible. Depuis un accord de 1965, les usines des deux pays fonctionnent presque comme une seule : une pièce peut passer la frontière plusieurs fois avant d'arriver dans une voiture finie. Taxer le voisin, c'est donc aussi renchérir ses propres usines.",
+   "Il y a une nuance importante. Les véhicules conformes à l'ACEUM, l'accord entre les trois pays d'Amérique du Nord, ne sont taxés que sur leur part non américaine. Le taux réel est donc souvent bien plus bas que 35 %."
+  ],
+  "title": "Canada : quand ton meilleur client te taxe",
+  "where": "Canada, États-Unis, Mexique"
+ },
+ "news": {
+  "items": [
+   {
+    "src": [
+     {
+      "n": "Freedom",
+      "u": "https://freedom.fr/voeux-presidentiels-emmanuel-macron-dresse-son-bilan-et-appelle-les-francais-a-voter-en-2027/"
+     },
+     {
+      "n": "20 minutes (Suisse)",
+      "u": "https://www.20min.ch/fr/story/derniers-voeux-macron-clame-sa-fidelite-a-la-france-et-defend-son-bilan-103695023"
+     }
+    ],
+    "title": "Macron : ses derniers vœux de président",
+    "what": "Emmanuel Macron a prononcé jeudi soir ses derniers vœux depuis l'Élysée. Il a défendu dix ans de bilan, en admettant n'avoir pas tout réussi. Il n'a soutenu aucun candidat pour 2027 et a appelé à voter, en présentant le vote comme un acte de résistance.",
+    "why": "L'année s'ouvre sur une présidentielle sans président sortant. Il a aussi relié la guerre en Iran, commencée en février 2026, au pouvoir d'achat des Français."
+   },
+   {
+    "src": [
+     {
+      "n": "WHAV avec AP",
+      "u": "https://whav.net/2026/12/31/dec-31-national-world-news-summary/"
+     }
+    ],
+    "title": "Soudan : un journaliste d'Al Jazeera tué",
+    "what": "Le cameraman Eltayib Hassan est mort dans une attaque de drone contre un hôtel de l'est du Soudan, près de l'Éthiopie, selon sa chaîne. Le gouvernement soudanais affirme que le drone est parti du territoire éthiopien. C'est l'accusation d'un seul camp, et je n'ai pas trouvé la réponse d'Addis-Abeba.",
+    "why": "Khartoum avait déjà rappelé son ambassadeur en Éthiopie ces derniers jours. La guerre civile soudanaise risque de devenir un conflit entre États."
+   },
+   {
+    "src": [
+     {
+      "n": "WHAV avec AP",
+      "u": "https://whav.net/2026/12/31/dec-31-national-world-news-summary/"
+     },
+     {
+      "n": "Dainik Jagran",
+      "u": "https://english.dainikjagranmpcg.com/international/world-news-roundup-new-year-2027-celebrations-trumps-canada-tariff/article-55759"
+     }
+    ],
+    "title": "Iran : prêt à la guerre, mais aussi à recevoir",
+    "what": "Le ministre iranien des Affaires étrangères dit son pays prêt à la guerre, après de nouvelles menaces de frappes de Donald Trump. En même temps, Téhéran doit accueillir le 3 janvier les ministres du Pakistan, du Qatar, de la Turquie, de l'Arabie saoudite et de l'Égypte. Cette réunion n'est confirmée que par une seule de mes sources.",
+    "why": "Les voisins de l'Iran subiraient directement une nouvelle guerre, surtout par le pétrole et le détroit d'Ormuz."
+   },
+   {
+    "src": [
+     {
+      "n": "WHAV avec AP",
+      "u": "https://whav.net/2026/12/31/dec-31-national-world-news-summary/"
+     }
+    ],
+    "title": "Cuba : Trump écrit au Congrès après ses frappes",
+    "what": "Donald Trump a officiellement informé le Congrès des frappes de lundi sur un chantier naval de La Havane. Il les décrit comme limitées et mesurées. Selon une source anonyme citée par AP, Marco Rubio a parlé le jour même au petit-fils de Raúl Castro.",
+    "why": "La lettre suit la loi de 1973 sur les pouvoirs de guerre. L'appel suggère qu'un canal de discussion existe encore, malgré la rupture diplomatique."
+   }
+  ],
+  "quiz": [
+   {
+    "a": 0,
+    "e": "Cette limite date de la révision constitutionnelle de 2008. Avant, rien n'empêchait un président d'enchaîner les mandats : François Mitterrand a gouverné 14 ans. Le mot important est « consécutifs » : en théorie, Emmanuel Macron pourrait revenir à l'élection suivante. Les États-Unis sont plus stricts, avec deux élections au maximum dans une vie, depuis 1951.",
+    "o": [
+     "La Constitution limite à deux mandats de suite",
+     "La Constitution limite à un seul mandat",
+     "Son parti a déjà choisi un autre candidat",
+     "Il a dépassé la limite d'âge légale",
+     "La dissolution de 2024 le lui interdit",
+     "Le Conseil constitutionnel l'a écarté",
+     "Il n'a pas réuni les 500 parrainages",
+     "Le Parlement a voté contre sa candidature"
+    ],
+    "q": "Pourquoi Emmanuel Macron ne peut-il pas se représenter en 2027 ?"
+   },
+   {
+    "a": 0,
+    "e": "Une accusation n'est pas une preuve : il faudrait des débris, une trajectoire ou une enquête indépendante. Depuis avril 2023, l'armée soudanaise affronte une force paramilitaire, les FSR, et chaque camp accuse l'étranger d'aider l'autre. Les drones compliquent tout, car ils frappent loin et cachent leur auteur. Un journaliste est un civil protégé par le droit international, même en zone de guerre.",
+    "o": [
+     "Le drone est parti d'Éthiopie",
+     "Le drone est parti d'Égypte",
+     "Le drone était piloté par la Russie",
+     "Le drone visait un camp militaire",
+     "Le drone a été lancé par erreur",
+     "Le drone est parti de mer Rouge",
+     "Le drone appartenait à l'ONU",
+     "Le drone est parti du Tchad"
+    ],
+    "q": "Qu'affirme le Soudan au sujet de l'attaque qui a tué un cameraman d'Al Jazeera ?"
+   },
+   {
+    "a": 0,
+    "e": "Riyad, à majorité sunnite, et Téhéran, chiite, se disputent l'influence au Yémen, au Liban ou en Irak. La religion compte, mais c'est surtout une lutte de puissance. Ils ont rompu en 2016, puis renoué en 2023 avec l'aide de la Chine. Pour Riyad, une guerre dans le Golfe menacerait ses installations pétrolières. Se parler ne veut donc pas dire être alliés : c'est une façon de limiter les risques.",
+    "o": [
+     "Les deux pays sont de grands rivaux régionaux",
+     "Les deux pays n'ont jamais eu d'ambassade",
+     "Les deux pays sont en guerre directe depuis 2003",
+     "Les deux pays ont une longue frontière commune",
+     "Les deux pays utilisent la même monnaie",
+     "Les deux pays ont une armée commune",
+     "Les deux pays ont quitté l'OPEP ensemble",
+     "Les deux pays sont dirigés par des religieux chiites"
+    ],
+    "q": "En quoi la présence annoncée de l'Arabie saoudite à une réunion à Téhéran est-elle marquante ?"
+   },
+   {
+    "a": 0,
+    "e": "L'information vient d'une source anonyme citée par AP : elle est sérieuse, mais pas officielle. Rompre les relations ferme les ambassades, pas forcément les contacts. Les États ennemis gardent souvent un canal discret pour éviter une erreur fatale. Après la crise des missiles de Cuba, Moscou et Washington ont ainsi créé une ligne directe, le « téléphone rouge », qui était en réalité un télescripteur.",
+    "o": [
+     "Un appel de Rubio à un petit-fils Castro",
+     "Une visite de Trump dans la capitale cubaine",
+     "Une lettre du président cubain au Congrès",
+     "Une réouverture de l'ambassade américaine",
+     "Un échange de prisonniers sous l'égide du pape",
+     "Une levée partielle de l'embargo pétrolier",
+     "Un vote commun des deux pays à l'ONU",
+     "Une rencontre de ministres au Mexique"
+    ],
+    "q": "Quel indice suggère que Washington et La Havane se parlent encore malgré la rupture ?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "CEPR, Economic consequences of the 1953 London Debt Agreement",
+     "u": "https://cepr.org/voxeu/columns/economic-consequences-1953-london-debt-agreement"
+    },
+    {
+     "n": "NBER, The Economic Consequences of the 1953 London Debt Agreement",
+     "u": "https://nber.org/papers/w22557"
+    }
+   ],
+   "tag": "Argent",
+   "text": [
+    "Le 27 février 1953, à Londres, l'Allemagne de l'Ouest signe un accord avec ses créanciers, surtout les États-Unis, les Pays-Bas, le Royaume-Uni et la Suisse. Sa dette extérieure, née avant et après la guerre, passe d'environ 30 à 15 milliards de marks.",
+    "Le reste est étalé sur des décennies, et les remboursements sont liés à ses exportations. L'idée : pour être remboursés, les créanciers ont intérêt à acheter des produits allemands. Les demandes de réparations pour les dégâts de la guerre, elles, sont exclues et repoussées à plus tard."
+   ],
+   "title": "En 1953, les créanciers de l'Allemagne de l'Ouest ont accepté d'effacer environ la moitié de sa dette extérieure",
+   "why": "Cet accord montre qu'effacer une dette est un choix politique autant qu'un calcul. En pleine guerre froide, l'Ouest voulait une Allemagne solide face à l'URSS. Des chercheurs estiment qu'il a aidé la croissance en libérant de l'argent public et en stabilisant la monnaie ; d'autres pensent que la reconstruction et l'ouverture du commerce ont compté davantage. Pendant la crise grecque des années 2010, des économistes ont cité 1953 pour demander le même geste, et leurs opposants ont répondu que la situation était différente."
+  },
+  {
+   "src": [
+    {
+     "n": "Cline Center, The Endurance of National Constitutions",
+     "u": "https://clinecenter.illinois.edu/node/206"
+    },
+    {
+     "n": "Cambridge University Press, conclusion du livre",
+     "u": "https://www.cambridge.org/core/books/endurance-of-national-constitutions/conclusion/3FC6AE1356F3DE61EA2B52E5FBB96335"
+    },
+    {
+     "n": "Modern Law Review, compte rendu du livre",
+     "u": "https://comparativeconstitutionsproject.org/wp-content/uploads/Modern-Law-Review.pdf"
+    }
+   ],
+   "tag": "Droit",
+   "text": [
+    "Trois chercheurs, Zachary Elkins, Tom Ginsburg et James Melton, ont suivi les constitutions écrites de tous les pays depuis 1789. Publiée en 2009, leur étude montre que seule une moitié d'entre elles vit plus de dix-neuf ans.",
+    "Les écarts sont énormes. Celle des États-Unis, appliquée depuis 1789, et celle de la Norvège, de 1814, sont des exceptions. La France en a connu une quinzaine, et la République dominicaine plus de trente entre 1844 et 2002."
+   ],
+   "title": "Depuis 1789, la moitié des constitutions nationales n'ont pas dépassé dix-neuf ans, selon une grande étude",
+   "why": "Une constitution est censée être le socle qui dure quand les gouvernements passent. En pratique, elle tombe souvent avec le régime, après un coup d'État, une guerre ou une crise. Selon les auteurs, celles qui durent ont été négociées avec beaucoup de groupes et se modifient assez facilement. Certains, comme l'Américain Thomas Jefferson, voulaient que chaque génération réécrive la sienne ; d'autres, comme James Madison, y voyaient un risque d'instabilité. Un texte trop rigide casse, un texte trop souple ne protège plus."
+  },
+  {
+   "src": [
+    {
+     "n": "HCR, Tendances mondiales 2024 (communiqué)",
+     "u": "https://www.unhcr.org/europe/news/press-releases/global-trends-2024"
+    },
+    {
+     "n": "HCR, rapport Global Trends 2024",
+     "u": "https://www.developmentaid.org/api/frontend/cms/file/2025/06/global-trends-report-2024.pdf"
+    }
+   ],
+   "tag": "Population",
+   "text": [
+    "Selon l'agence de l'ONU pour les réfugiés, le monde comptait 42,7 millions de réfugiés fin 2024. Les pays à revenu faible ou intermédiaire en accueillaient 73 %, et 67 % vivaient dans un pays voisin du leur.",
+    "Et la plupart des gens chassés par la guerre ne passent aucune frontière : 73,5 millions étaient déplacés à l'intérieur de leur propre pays. Par rapport à sa population, le Liban accueillait le plus de réfugiés, environ un habitant sur huit."
+   ],
+   "title": "Fin 2024, près de trois réfugiés sur quatre vivaient dans un pays à revenu faible ou intermédiaire",
+   "why": "On fuit d'abord vers l'endroit sûr le plus proche, parce que le voyage coûte cher et qu'on espère rentrer. L'accueil dépend donc surtout de la géographie, bien plus que de la richesse. Il existe un vrai débat : certains demandent aux pays riches d'accueillir davantage, d'autres préfèrent financer l'aide dans les pays voisins, et soulignent que les demandes se concentrent aussi sur quelques pays riches. Ce décalage donne enfin un pouvoir de négociation aux États d'accueil, qui peuvent monnayer leur rôle."
+  }
+ ]
+}

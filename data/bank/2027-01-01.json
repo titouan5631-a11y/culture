@@ -1,0 +1,429 @@
+{
+ "qs": [
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Elle a étudié deux siècles de données : souvent, l'école s'étend après des révoltes qui ont effrayé les élites. Dès le XVIIIe siècle, la Prusse, une monarchie absolue, rend l'école obligatoire. On y apprend à lire, mais aussi à respecter l'ordre et la loi. D'autres chercheurs insistent plutôt sur l'industrie, la religion ou le besoin d'une langue commune. Et l'effet a pu échapper au pouvoir : un peuple qui lit peut aussi lire des journaux d'opposition. Un outil créé pour contrôler peut finir par libérer.",
+   "o": [
+    "Former un peuple obéissant et calme",
+    "Préparer les électeurs à bien voter",
+    "Fournir des ingénieurs aux usines",
+    "Occuper les enfants pendant les récoltes",
+    "Répondre à des grèves de parents",
+    "Faire baisser le nombre de naissances",
+    "Remplacer les impôts par du travail",
+    "Copier le modèle des écoles privées"
+   ],
+   "q": "Dans beaucoup de pays, l'État a développé l'école primaire pour tous bien avant la démocratie. Selon la politologue Agustina Paglayan, quel était surtout son but ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Goldin parle de métiers « gourmands » : dans la finance ou le droit, quelqu'un qui travaille 60 heures, soirs compris, gagne bien plus que le double de celui qui en fait 30. Quand un enfant arrive, un couple a donc intérêt à ce qu'un seul prenne ce type de poste, et c'est le plus souvent l'homme. La discrimination existe aussi, mais elle n'explique pas tout. En pharmacie, où les collègues peuvent se remplacer facilement, l'écart est devenu faible. L'organisation du travail crée parfois plus d'inégalité que les préjugés.",
+   "o": [
+    "Les postes toujours disponibles sont surpayés",
+    "Les femmes choisissent des études moins longues",
+    "Les hommes changent moins souvent de métier",
+    "Les femmes négocient mal leur premier salaire",
+    "Les syndicats défendent surtout les hommes",
+    "Les impôts pèsent plus sur les femmes mariées",
+    "Les hommes obtiennent de meilleures notes",
+    "Les petites entreprises refusent d'embaucher"
+   ],
+   "q": "Aux États-Unis, à diplôme égal, l'écart de salaire entre femmes et hommes se creuse surtout après quelques années de carrière. Selon l'économiste Claudia Goldin, quel mécanisme l'explique en grande partie ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "On appelle cela la paresse sociale. À la fin du XIXe siècle, l'ingénieur français Max Ringelmann mesure la force d'hommes qui tirent ensemble sur une corde : plus ils sont nombreux, moins chacun tire. Une partie vient de la mauvaise coordination, l'autre d'une baisse de motivation. L'effet diminue si chaque part est identifiable ou si la tâche compte vraiment pour le groupe. C'est pour cela qu'un bon chef de projet donne à chacun une mission précise avec son nom dessus.",
+   "o": [
+    "L'effort de chacun se voit moins",
+    "Les groupes ont toujours moins de temps",
+    "Le sujet devient plus difficile à plusieurs",
+    "Chacun a peur d'être meilleur que les autres",
+    "Les idées des autres empêchent de réfléchir",
+    "Le prof donne des consignes moins claires",
+    "Un groupe se fatigue plus vite qu'une personne",
+    "La mémoire fonctionne moins bien en public"
+   ],
+   "q": "Huit élèves préparent un exposé ensemble. Chacun travaille souvent moins que s'il était seul. Pourquoi ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Le premier test suivait surtout des enfants d'une école liée à l'université de Stanford. Avec un groupe plus varié, le lien est deux fois plus faible. Il perd encore environ deux tiers quand on compare des enfants de familles et de niveaux semblables. Attendre est aussi plus raisonnable si, chez toi, les promesses sont tenues et le frigo plein. La volonté n'est donc pas seulement un trait personnel. Avant de dire qu'une qualité cause la réussite, demande-toi ce qui a produit cette qualité.",
+   "o": [
+    "Le lien fond si l'on tient compte du milieu familial",
+    "Les enfants impatients réussissent mieux à 15 ans",
+    "Le lien est deux fois plus fort que prévu",
+    "Presque aucun enfant ne sait attendre à cet âge",
+    "Le résultat dépend surtout de la taille du bonbon",
+    "Les filles attendent toujours plus que les garçons",
+    "Le lien n'existe que dans les familles très riches",
+    "Les enfants mentent sur ce qu'ils ont mangé"
+   ],
+   "q": "Un test célèbre affirme que les enfants qui savent attendre avant de manger un marshmallow réussissent mieux plus tard. En 2018, des chercheurs le refont avec environ 900 enfants. Que trouvent-ils ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Sans elle, un gouvernement pourrait faire arrêter quelques opposants juste avant un vote serré. L'idée vient en partie d'Angleterre : en 1642, le roi Charles Ier entre au Parlement avec des soldats pour arrêter cinq députés, et la guerre civile éclate la même année. En France, la protection ne dispense pas d'être jugé : l'assemblée peut lever la mesure. Le risque inverse existe, car des élus corrompus s'en servent parfois comme bouclier. Une protection utile au système peut toujours être détournée par une personne.",
+   "o": [
+    "À empêcher le pouvoir d'écarter un opposant",
+    "À récompenser les élus pour leur travail",
+    "À éviter aux députés de payer leurs amendes",
+    "À protéger les secrets de la défense nationale",
+    "À réduire le nombre de procès dans le pays",
+    "À garantir que les lois soient votées plus vite",
+    "À laisser les députés voyager sans passeport",
+    "À permettre aux partis de choisir leurs juges"
+   ],
+   "q": "Dans beaucoup de démocraties, on ne peut pas arrêter un député sans l'accord de son assemblée. À quoi sert d'abord cette immunité ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Kuran parle de « falsification des préférences » : par peur, on applaudit un régime qu'on déteste. Chacun croit alors être presque seul à le détester. Quand quelques courageux manifestent sans être écrasés, les suivants osent, puis d'autres encore, et tout bascule. Même les opposants sont surpris, car personne ne connaît la vraie taille de la colère. Un silence général ne prouve donc pas l'adhésion. Cela vaut aussi dans une entreprise ou une classe où personne n'ose critiquer.",
+   "o": [
+    "Chacun cachait en public ce qu'il pensait",
+    "Les services secrets ne lisaient pas la presse",
+    "Les opposants préparaient un plan très secret",
+    "Les sondages avaient été achetés par l'Ouest",
+    "Les dirigeants avaient déjà prévu de partir",
+    "Les habitants ne s'intéressaient pas au pouvoir",
+    "Les armées avaient caché leurs défaites",
+    "Les frontières empêchaient toute information"
+   ],
+   "q": "En 1989, les régimes communistes d'Europe de l'Est tombent en quelques mois, et presque personne ne l'avait prévu. Selon l'économiste Timur Kuran, pourquoi ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Baisser les taux juste avant une élection crée un petit boom, et la facture, l'inflation, arrive plus tard. Si tout le monde s'attend à cette triche, salaires et prix montent d'avance. Confier les taux à des gens qui ne se font pas élire rend la promesse de prix stables plus crédible. Dans les années 1970, Nixon a fait pression sur la banque centrale américaine, et beaucoup d'économistes y voient une cause de l'inflation. Critique sérieuse : des experts non élus décident alors de choses qui touchent l'emploi de tous.",
+   "o": [
+    "Il serait tenté de relancer l'économie avant un vote",
+    "Il ne saurait pas imprimer des billets sûrs",
+    "Il doit laisser ce rôle aux banques privées",
+    "Il pourrait vendre la monnaie à un pays voisin",
+    "Il serait obligé de publier tous ses comptes",
+    "Il n'a pas le droit de posséder de l'or",
+    "Il pourrait oublier de payer ses fonctionnaires",
+    "Il devrait alors supprimer tous les impôts"
+   ],
+   "q": "Dans beaucoup de pays, le gouvernement n'a pas le droit de donner des ordres à la banque centrale. Quelle est la principale raison ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Après les faillites des années 1930, une règle appelée « Regulation Q » limite les intérêts pour éviter une course risquée entre banques. Mais la concurrence interdite par le prix réapparaît ailleurs : cadeaux, agences à chaque coin de rue. Quand l'inflation grimpe, l'épargne perd de la valeur, et les clients partent vers des fonds non soumis au plafond. Les limites sont presque toutes supprimées entre 1980 et 1986. Bloquer un prix ne supprime pas la concurrence, ça la déplace.",
+   "o": [
+    "La loi plafonnait les intérêts sur l'épargne",
+    "Les clients se méfiaient de l'argent liquide",
+    "Les intérêts étaient réservés aux entreprises",
+    "Les fabricants d'appareils possédaient ces banques",
+    "L'inflation avait complètement disparu du pays",
+    "Les objets étaient fournis par le gouvernement",
+    "Les banques n'avaient plus le droit de prêter",
+    "Les intérêts étaient versés par les électeurs"
+   ],
+   "q": "Dans les années 1960 et 1970, des banques américaines offrent un grille-pain ou de la vaisselle à ceux qui ouvrent un compte. Pourquoi ne versent-elles pas simplement plus d'intérêts ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Le propriétaire paierait des milliers d'euros, et le locataire empocherait les économies. Le locataire, lui, ne va pas investir dans un logement qu'il quittera. Résultat : un chantier utile pour la société ne se fait pas. Les économistes parlent d'incitations mal partagées. C'est une des raisons pour lesquelles des États imposent des normes, comme l'interdiction de louer les pires logements. Dans tout problème bloqué, cherche qui paie et qui gagne : si ce ne sont pas les mêmes, tu as souvent l'explication.",
+   "o": [
+    "Celui qui paierait n'est pas celui qui économiserait",
+    "L'isolation ne fait presque jamais baisser la facture",
+    "Les locataires préfèrent toujours les logements froids",
+    "Les propriétaires n'ont pas le droit de faire des travaux",
+    "Les fournisseurs d'énergie interdisent ce type de chantier",
+    "Les artisans refusent de travailler dans un logement loué",
+    "Le chauffage coûte moins cher dans un logement mal isolé",
+    "Les banques refusent tous les prêts pour des rénovations"
+   ],
+   "q": "Un propriétaire loue un appartement très mal isolé. Le locataire paie le chauffage. Pourquoi les travaux se font-ils souvent attendre ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Un sous-marin a besoin d'un réacteur compact, donc la marine finance l'eau sous pression. Quand le marché civil s'ouvre, cette technique a des années d'avance : ingénieurs formés, usines prêtes, pannes déjà connues. Chaque nouvelle centrale renforce l'écart. Cowan pense que d'autres modèles étaient peut-être meilleurs pour produire du courant, ce que des spécialistes contestent. On parle de verrouillage technologique. Une technique peut donc gagner parce qu'elle est partie la première, et pas parce qu'elle est la meilleure.",
+   "o": [
+    "Du choix de la marine américaine pour ses sous-marins",
+    "D'un traité qui interdisait toutes les autres techniques",
+    "Du prix de l'uranium, trop élevé pour les concurrents",
+    "D'un vote des savants réunis à Genève par l'ONU",
+    "De la supériorité technique prouvée dès les premiers essais",
+    "D'un accident qui a discrédité les réacteurs britanniques",
+    "De la volonté de produire aussi de l'eau potable",
+    "Du refus des Soviétiques de partager leurs brevets"
+   ],
+   "q": "La plupart des réacteurs nucléaires du monde sont refroidis à l'eau ordinaire, alors que d'autres techniques existaient dans les années 1950. Selon l'économiste Robin Cowan, d'où vient cette domination ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "La température baisse d'environ 6 °C tous les 1 000 mètres. Sous les tropiques, l'altitude offre donc un climat proche du printemps, et le moustique du paludisme s'y développe mal. Les sols volcaniques y sont parfois très riches. Des empires puissants y sont nés, comme ceux des Aztèques ou des Incas. Le revers, c'est l'isolement : transporter quoi que ce soit jusqu'à la côte coûte cher. Une carte du relief ne se lit donc pas pareil partout : en Europe on fuit la montagne, ailleurs on s'y réfugie.",
+   "o": [
+    "Le climat y est plus doux et le paludisme plus rare",
+    "L'air y contient plus d'oxygène pour travailler",
+    "Les navires de commerce y accostent plus facilement",
+    "Les terres y sont toujours plates et sans séisme",
+    "La pluie n'y tombe jamais pendant les récoltes",
+    "Le transport des marchandises y coûte moins cher",
+    "Les fleuves y sont plus larges et plus navigables",
+    "Le soleil y brille plus longtemps dans la journée"
+   ],
+   "q": "Mexico, Bogota, Quito, Addis-Abeba : sous les tropiques, beaucoup de grandes villes sont nées à plus de 2 000 mètres. Quel est l'avantage ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Les Britanniques ont tracé deux lignes : une droite en 1899, puis une autre en 1902 pour suivre les pâturages des tribus. Le Soudan défend la seconde, l'Égypte la première, car chacun veut le triangle de Halaïb, plus grand et au bord de la mer Rouge. Or la ligne qui donne Halaïb à un pays donne Bir Tawil à l'autre. Accepter le désert, ce serait reconnaître la mauvaise carte. En droit, réclamer une chose peut coûter bien plus que s'en passer, et le silence devient une stratégie.",
+   "o": [
+    "Le réclamer ferait perdre un territoire bien plus utile",
+    "Un traité de l'ONU l'a réservé à des bases scientifiques",
+    "Ses habitants ont voté pour rester indépendants",
+    "Les deux armées l'ont entièrement couvert de mines",
+    "Il appartient en secret au Royaume-Uni depuis 1899",
+    "Il est recouvert par les eaux du Nil une année sur deux",
+    "Les deux pays ignorent encore où il se trouve",
+    "Une ancienne malédiction empêche de s'y installer"
+   ],
+   "q": "Entre l'Égypte et le Soudan, un désert de 2 000 km², Bir Tawil, n'est réclamé par aucun des deux pays. Pourquoi ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Derrière un mur, quelques dizaines de défenseurs peuvent tenir face à des centaines d'hommes. Attendre que les réserves s'épuisent est donc plus sûr. Mais le siège use aussi l'attaquant : il faut nourrir toute une armée au même endroit, et les maladies s'y répandent. C'est une course entre deux estomacs. Voilà pourquoi beaucoup de sièges finissent par un accord, avec la vie sauve contre les clés. Dans un conflit, le temps est une arme, et elle sert celui qui peut attendre le plus longtemps.",
+   "o": [
+    "La faim coûte moins d'hommes qu'un assaut",
+    "Les soldats n'avaient pas le droit de se battre",
+    "Les châteaux étaient presque toujours vides",
+    "Le roi devait d'abord demander l'avis du pape",
+    "Les échelles n'avaient pas encore été inventées",
+    "L'armée profitait du siège pour cultiver la terre",
+    "Les chevaliers refusaient de combattre en été",
+    "Les assiégés finissaient toujours par s'enfuir"
+   ],
+   "q": "Au Moyen Âge, une armée encercle souvent un château pendant des mois au lieu de l'attaquer tout de suite. Pourquoi ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Un État envoie au front des hommes de groupes qu'il discrimine ou réprime. Ces soldats ont peu de raisons de mourir pour lui : ils désertent plus, et les unités se font moins confiance. L'armée doit alors menacer ses propres troupes pour les faire avancer. Selon Lyall, plus l'inégalité est forte, plus les pertes et les désertions augmentent. D'autres chercheurs donnent plus de poids au matériel ou à l'entraînement. Mais l'idée compte : une injustice en temps de paix peut devenir une faiblesse militaire.",
+   "o": [
+    "Maltraiter avant la guerre une partie de son peuple",
+    "Avoir un régime démocratique plutôt qu'autoritaire",
+    "Recruter des soldats trop jeunes et peu instruits",
+    "Dépendre d'armes achetées à des pays étrangers",
+    "Combattre loin de chez soi plus de deux années",
+    "Confier le commandement à un civil sans expérience",
+    "Avoir gagné trop facilement la guerre précédente",
+    "Posséder un territoire trop grand et mal peuplé"
+   ],
+   "q": "Le politologue Jason Lyall a comparé les armées de 250 guerres depuis 1800. Quel facteur annonce, selon lui, de mauvais résultats au combat ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Sans secret, un malade pourrait cacher une infection, une drogue ou une blessure, et se soigner trop tard. Toute la société y perdrait, surtout face à une maladie contagieuse. Le secret ne protège donc pas seulement une personne, il protège la confiance dans un métier. C'est la même logique pour l'avocat. Il existe des exceptions, par exemple pour signaler des violences sur un enfant. Le droit accepte parfois de perdre une information pour garder un bien plus précieux, la confiance.",
+   "o": [
+    "Que chacun ose se faire soigner et dire la vérité",
+    "Que le médecin puisse vendre ces informations plus tard",
+    "Que les hôpitaux aient moins de dossiers à remplir",
+    "Que les patients ne comparent pas leurs traitements",
+    "Que la police mène elle-même toutes ses enquêtes",
+    "Que les erreurs médicales restent toujours cachées",
+    "Que le prix des consultations ne soit pas connu",
+    "Que les familles ne demandent jamais de nouvelles"
+   ],
+   "q": "En France, un médecin n'a en principe pas le droit de révéler ce qu'un patient lui confie. Quel est le but principal de cette règle ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Elle n'avait rien acheté, donc aucun contrat ne la liait à personne. Avant, cela suffisait souvent à bloquer sa demande. Les juges posent alors une règle : tu dois faire attention à ceux que ton action peut raisonnablement toucher, même inconnus. On n'a d'ailleurs jamais prouvé devant un tribunal que l'escargot existait, car l'affaire s'est réglée à l'amiable. Ce principe de négligence s'est répandu du Canada à l'Inde. Avec la production de masse, le fabricant est loin du client : le droit a dû recréer le lien.",
+   "o": [
+    "On peut devoir réparation sans aucun contrat",
+    "Un juge peut fermer une usine sans procès",
+    "Un cadeau a la même valeur juridique qu'un achat",
+    "Un client doit vérifier lui-même ce qu'il consomme",
+    "Un vendeur répond toujours à la place du fabricant",
+    "Une entreprise peut aller en prison comme un humain",
+    "Un témoin suffit pour condamner un grand industriel",
+    "Une amende doit dépasser le bénéfice de l'entreprise"
+   ],
+   "q": "En 1928, en Écosse, May Donoghue dit avoir trouvé un escargot dans une bouteille offerte par une amie, et attaque le fabricant. Pourquoi la décision rendue en 1932 est-elle devenue si importante ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Dans les années 1930, la radio américaine vit de la publicité. Des fabricants comme Procter & Gamble veulent parler aux femmes au foyer, présentes en journée. Ils paient donc, et parfois produisent, des feuilletons sans fin qui font revenir chaque jour. L'horaire, le public visé et le suspense viennent du besoin de vendre de la lessive. Le contenu d'un média s'explique souvent par celui qui le paie. Aujourd'hui encore, la durée d'une vidéo en ligne dépend en partie des règles de rémunération des plateformes.",
+   "o": [
+    "Des marques de lessive finançaient ces émissions",
+    "Les premiers épisodes se passaient dans une laverie",
+    "Les acteurs chantaient en faisant le ménage",
+    "Les histoires devaient laver la morale du public",
+    "Un producteur célèbre s'appelait monsieur Soap",
+    "Les studios étaient installés dans une savonnerie",
+    "Le public recevait un savon à chaque épisode",
+    "Les scénarios glissaient d'un sujet à un autre"
+   ],
+   "q": "Aux États-Unis, les feuilletons quotidiens à l'eau de rose s'appellent des « soap operas », des « opéras du savon ». D'où vient ce nom ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Certaines personnes suivent beaucoup la politique et en parlent autour d'elles : Lazarsfeld les appelle des leaders d'opinion. Le message passe donc en deux temps, du média vers eux, puis vers leurs amis, qui leur font confiance. Des études suivantes ont nuancé : beaucoup d'informations arrivent aussi directement, et les leaders s'influencent entre eux. L'idée a pourtant changé la publicité et les campagnes. Le marketing d'influence repose dessus : on paie moins une audience qu'une relation de confiance.",
+   "o": [
+    "Par des proches plus informés, qui relaient les médias",
+    "Par les affiches vues chaque jour sur le trajet du travail",
+    "Par les discours entendus en direct dans les meetings",
+    "Par les curés et les pasteurs, le dimanche matin",
+    "Par les sondages publiés la semaine du scrutin",
+    "Par les professeurs des enfants de chaque foyer",
+    "Par les journaux distribués gratuitement aux portes",
+    "Par les films d'actualité projetés avant les séances"
+   ],
+   "q": "En 1940, l'équipe de Paul Lazarsfeld suit pendant des mois les électeurs d'un comté de l'Ohio. Elle s'attendait à voir la radio et la presse changer les votes. Par où passe surtout l'influence, selon elle ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Le calendrier de Jules César était un peu trop long et prenait du retard sur les saisons. En 1582, le pape Grégoire XIII le corrige en supprimant dix jours. Mais l'ordre vient de Rome : les protestants traînent, l'Angleterre attend 1752, et l'Église russe refuse. Pour elle, c'est donc bien le 25 décembre, mais dans l'ancien calendrier, décalé de treize jours aujourd'hui. D'autres Églises orthodoxes, comme celle de Grèce, fêtent Noël le 25. Même la mesure du temps est une question d'autorité.",
+   "o": [
+    "Elle n'a pas suivi la réforme du calendrier de 1582",
+    "Elle place la naissance de Jésus treize jours plus tard",
+    "Elle fête Noël en même temps que l'arrivée du printemps",
+    "Elle a voulu éviter de faire la fête pendant une famine",
+    "Elle suit les phases de la Lune pour fixer cette date",
+    "Elle attend la fin des vacances fixées par le pouvoir",
+    "Elle a choisi la date du baptême de la Russie",
+    "Elle calcule l'année à partir de la fondation de Moscou"
+   ],
+   "q": "En Russie, l'Église orthodoxe célèbre Noël le 7 janvier, et pas le 25 décembre. Quelle est l'origine de ce décalage ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Dans une société de castes, avec qui tu manges montre ton rang, et partager un plat avec quelqu'un jugé inférieur est vu comme une souillure. S'asseoir au même niveau et recevoir la même nourriture attaque donc la hiérarchie dans un geste quotidien. Les gourous sikhs en font une institution. Dans les faits, des différences de caste ont survécu chez certains sikhs. Mais la leçon est large : une idée abstraite comme l'égalité s'installe mieux quand on la transforme en rituel concret.",
+   "o": [
+    "La séparation entre les castes pendant les repas",
+    "Le droit des rois à prélever un impôt sur le grain",
+    "L'obligation de manger de la viande lors des fêtes",
+    "La règle qui réservait les temples aux voyageurs",
+    "Le pouvoir des marchands sur le prix du riz",
+    "L'interdiction de cuisiner à l'intérieur d'une ville",
+    "La coutume de jeûner pendant toute la mousson",
+    "Le monopole des moines bouddhistes sur l'aumône"
+   ],
+   "q": "Dans les temples sikhs, une cuisine gratuite, le langar, sert à tous le même repas, assis par terre côte à côte. Dans l'Inde du XVIe siècle, que remettait en cause ce geste ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Depuis 1878, il interdit les réunions et les journaux socialistes, mais le parti continue d'attirer des voix. Il ajoute donc la carotte au bâton : si l'État protège l'ouvrier, pourquoi faire la révolution ? Suivent l'assurance accidents et les retraites. Le calcul échoue à moitié, car les socialistes deviennent le premier parti au Parlement en 1912. Mais le modèle, financé par les cotisations, a inspiré beaucoup de pays. Des droits sociaux naissent parfois de la peur des puissants, pas seulement de leur générosité.",
+   "o": [
+    "Détourner les ouvriers du parti socialiste",
+    "Obtenir le soutien financier des Britanniques",
+    "Attirer les médecins français après la guerre",
+    "Affaiblir l'empereur en gagnant le peuple",
+    "Préparer le droit de vote pour les femmes",
+    "Faire payer les soins aux grands propriétaires",
+    "Convaincre les paysans de quitter la campagne",
+    "Remplacer l'armée par des soldats volontaires"
+   ],
+   "q": "En 1883, le chancelier Bismarck, un conservateur, crée une assurance maladie obligatoire pour les ouvriers allemands. Quel est son calcul politique ?",
+   "t": "histoire"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Quand l'URSS peut frapper l'Amérique, la promesse américaine devient moins crédible : qui risquerait sa propre ville pour celle d'un allié ? De Gaulle en conclut que la France doit pouvoir riposter seule. La première bombe française avait explosé en 1960. Le Royaume-Uni et l'Allemagne de l'Ouest ont choisi de rester plus dépendants de Washington. La question n'a jamais disparu, et elle se pose aussi au Japon ou en Corée du Sud. Une alliance ne vaut que ce que l'adversaire croit qu'elle vaut.",
+   "o": [
+    "Construire une force nucléaire française",
+    "Demander plus de soldats américains en France",
+    "Signer une alliance militaire avec Moscou",
+    "Faire entrer le Royaume-Uni dans l'Europe",
+    "Renoncer à toute arme atomique en Europe",
+    "Déplacer la capitale loin des frontières",
+    "Acheter tous les missiles à Washington",
+    "Accorder l'indépendance à l'Algérie"
+   ],
+   "q": "En 1961, de Gaulle demande à Kennedy si les États-Unis seraient vraiment prêts à sacrifier New York pour Paris. Quelle politique ce doute justifie-t-il ?",
+   "t": "geo"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "D'habitude, un magasin baisse ses prix pour voler des clients au voisin. Mais si le voisin s'aligne automatiquement, la baisse ne rapporte plus rien. Chacun garde donc ses prix, sans même se parler : l'effet ressemble à une entente. L'économiste Steven Salop l'a montré en 1986, et une étude sur des supermarchés américains est allée dans ce sens. D'autres travaux trouvent au contraire des cas où la garantie attise la concurrence. Une promesse faite au client peut aussi être un message envoyé aux rivaux.",
+   "o": [
+    "Un rival qui baisse ses prix ne gagne plus de clients",
+    "Le remboursement est payé par les impôts de tous",
+    "Les clients achètent alors des produits plus chers",
+    "Le magasin doit embaucher pour vérifier les preuves",
+    "Les fournisseurs augmentent leurs tarifs en réponse",
+    "Les produits comparés ne sont jamais les mêmes",
+    "La loi oblige à gonfler le prix de départ affiché",
+    "Les clients oublient presque toujours leur ticket"
+   ],
+   "q": "Un magasin promet : « Si vous trouvez moins cher ailleurs, on vous rembourse la différence. » Pourquoi des économistes soupçonnent-ils cette offre de faire monter les prix ?",
+   "t": "eco"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Chez la plupart des humains, l'enzyme qui digère le sucre du lait diminue après l'enfance. Une mutation la garde active, et elle s'est répandue très vite là où l'on élevait des vaches. D'autres mutations ont eu le même effet en Afrique de l'Est ou au Moyen-Orient. Une étude de 2022 précise que l'avantage aurait surtout joué pendant les famines et les épidémies, quand mal digérer le lait pouvait tuer. Notre culture peut donc modifier nos gènes : c'est l'élevage qui a changé le corps, et pas l'inverse.",
+   "o": [
+    "Une mutation favorisée chez des peuples d'éleveurs",
+    "Un vaccin donné aux enfants depuis un siècle",
+    "Une habitude que chacun peut prendre à l'âge adulte",
+    "Un lait de vache plus léger dans les pays froids",
+    "Une bactérie présente seulement dans l'eau du Nord",
+    "Un climat froid qui ralentit toute la digestion",
+    "Une cuisson du lait interdite dans les autres pays",
+    "Un régime sans viande pendant l'Antiquité"
+   ],
+   "q": "Environ deux tiers des adultes du monde digèrent mal le lait, mais la plupart des Européens du Nord le digèrent bien. Qu'est-ce qui explique cette différence ?",
+   "t": "sciences"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un grand tableau demande des mois de travail et des pigments chers : on peint donc ce qu'un client commande. L'Église a des murs à décorer et un message à transmettre à des fidèles qui lisent peu. Aux Pays-Bas protestants du XVIIe siècle, les temples se vident d'images et des bourgeois achètent pour leur maison. Les sujets changent aussitôt : paysages, repas, bouquets, scènes de rue. Pour comprendre l'art d'une époque, demande d'abord qui payait. La question marche aussi pour le cinéma ou les séries.",
+   "o": [
+    "L'Église commandait et payait beaucoup d'œuvres",
+    "Les peintres étaient tous des prêtres ou des moines",
+    "Les autres sujets étaient punis de la peine de mort",
+    "Les couleurs ne permettaient pas de peindre des paysages",
+    "Les peintres ne savaient pas encore représenter un visage",
+    "Les modèles vivants étaient impossibles à trouver",
+    "Les rois détestaient voir leur portrait accroché",
+    "Les acheteurs ne voulaient que des images sans texte"
+   ],
+   "q": "En Europe, avant le XVIIe siècle, une très grande partie des tableaux montre des scènes de la Bible. Quelle est la principale raison ?",
+   "t": "arts"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "Le pot-de-vin est petit, mais il fausse la décision. Ce n'est plus la meilleure entreprise qui gagne, c'est la plus généreuse, et elle récupère sa mise en gonflant la facture ou en rognant sur le béton. Des projets inutiles sont même choisis parce qu'ils rapportent des commissions. Les entreprises honnêtes finissent par ne plus essayer. Le vrai coût de la corruption est donc surtout invisible : ce sont les bons choix qui n'ont pas été faits.",
+     "o": [
+      "Le pont sera plus cher ou moins solide",
+      "Le ministre dépensera tout à l'étranger",
+      "L'entreprise refusera de payer ses ouvriers",
+      "Les juges coûteront plus cher que le pont",
+      "Le million devra être remboursé deux fois",
+      "Les autres ponts seront aussitôt fermés",
+      "La banque gardera une partie de la somme",
+      "Le pont appartiendra pour toujours au ministre"
+     ],
+     "q": "Un ministre accepte 1 million d'euros pour confier un pont à une entreprise. Pourquoi la société perd-elle souvent bien plus que ce million ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "En 1951, des policiers participent au vol d'une cargaison d'opium. La police ne pouvait pas enquêter correctement sur elle-même, donc un bureau séparé naît en 1952. À partir de 1960, il reçoit des pouvoirs bien plus forts, et il a enquêté jusque sur des ministres. De bons salaires publics ont ensuite aidé. Limite importante : ce bureau dépend du Premier ministre, et Singapour restreint l'opposition et la presse. Celui qui contrôle doit être hors d'atteinte de celui qui est contrôlé.",
+     "o": [
+      "Un bureau d'enquête indépendant de la police",
+      "Une amnistie générale tous les dix ans",
+      "Un tirage au sort de tous les fonctionnaires",
+      "Une interdiction totale de l'argent liquide",
+      "Une police dirigée par un pays étranger",
+      "Une prime versée aux entreprises honnêtes",
+      "Un vote annuel des habitants sur chaque agent",
+      "Une loi qui autorise les petits cadeaux"
+     ],
+     "q": "Dans les années 1950, la police de Singapour est très corrompue. Aujourd'hui, le pays est jugé l'un des plus propres du monde. Quel outil a beaucoup compté ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "C'est presque une expérience parfaite : même ville, même impunité, seule l'origine change. Les habitudes voyagent donc avec les gens, et des diplomates de pays peu corrompus n'ont aucune amende impayée. Mais en 2002, la ville peut enfin retirer les plaques des mauvais payeurs, et les infractions chutent d'environ 98 %. Les deux explications sont donc vraies en même temps : la culture compte, et la sanction compte encore plus vite. Attention à ne pas juger une personne d'après une moyenne.",
+     "o": [
+      "Ceux de pays corrompus en accumulent bien plus",
+      "Tous les diplomates se garent mal à égalité",
+      "Les diplomates des pays pauvres paient toujours",
+      "Les plus âgés sont ceux qui en reçoivent le plus",
+      "Ceux des pays voisins sont les moins respectueux",
+      "Les amendes baissent quand leur montant augmente",
+      "Ceux qui ont une famille ne respectent rien",
+      "Les diplomates imitent les conducteurs new-yorkais"
+     ],
+     "q": "Avant fin 2002, les diplomates de l'ONU à New York peuvent ignorer leurs amendes de stationnement sans aucun risque. Qu'observent les économistes Raymond Fisman et Edward Miguel ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Benjamin Olken fait creuser les routes par des ingénieurs pour comparer les matériaux utilisés et les factures. Quand le risque d'audit passe de 4 % à 100 %, l'argent manquant baisse d'environ 8 points. Les réunions de village ont bien moins d'effet : chacun surveille son propre salaire, mais presque personne ne vérifie le gravier, qui concerne tout le monde. La participation citoyenne ne suffit donc pas toujours. Un bien commun est mal surveillé quand chacun compte sur les autres pour le faire.",
+     "o": [
+      "Annoncer que chaque chantier sera contrôlé par l'État",
+      "Inviter les habitants à des réunions sur les comptes",
+      "Doubler le budget prévu pour chacun des villages",
+      "Remplacer les chefs de village par des ingénieurs",
+      "Afficher des slogans contre les voleurs sur la route",
+      "Confier tous les travaux à une seule entreprise",
+      "Payer les ouvriers en nourriture et non en argent",
+      "Publier la liste des routes terminées à la radio"
+     ],
+     "q": "En Indonésie, un chercheur suit la construction de plus de 600 routes de village, où une partie de l'argent disparaît. Qu'est-ce qui réduit nettement les vols ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Chaque barrage peut bloquer le trajet, comme un petit monopole. Avec beaucoup de barrages, chacun se limite, sinon le voyage ne vaut plus le coup. Quand leur nombre baisse, les autres récupèrent une partie de la place libérée. Benjamin Olken et Patrick Barron ont vérifié cela en montant dans les camions, sur 304 trajets et plus de 6 000 paiements illégaux. Le total payé diminue, mais moins que prévu. Même un racket suit donc une logique de marché, et supprimer la moitié des corrompus ne supprime pas la moitié de la corruption.",
+     "o": [
+      "Ils demandent plus à chaque camion",
+      "Ils cessent vite de demander de l'argent",
+      "Ils gardent exactement les mêmes tarifs",
+      "Ils ne font plus payer que les étrangers",
+      "Ils réclament une part de la marchandise",
+      "Ils s'installent tous au même endroit",
+      "Ils vendent des abonnements au mois",
+      "Ils paient les camions pour passer"
+     ],
+     "q": "Dans la province indonésienne d'Aceh, les camionneurs paient des pots-de-vin à une longue série de barrages. Vers 2005-2006, l'armée se retire et beaucoup de barrages disparaissent. Que font ceux qui restent ?"
+    }
+   ],
+   "t": "pouvoir",
+   "title": "La corruption"
+  },
+  {
+   "qs": [
+    {
+     "a": 0,
+     "d": 1,
+     "e": "Le courant ne disparaît pas : il passe aussitôt par les autres chemins. S'ils étaient déjà presque pleins, ils surchauffent ou se coupent par sécurité, et reportent à leur tour la charge. C'est une cascade, comme des dominos. Les opérateurs suivent donc une règle : le réseau doit toujours pouvoir survivre à la perte d'un élément. Les banques ont le même problème, quand la chute de l'une fragilise les autres. Ce qui relie et rend efficace en temps normal propage aussi les pannes.",
+     "o": [
+      "Le courant se reporte sur d'autres lignes, qui saturent",
+      "Les centrales s'arrêtent dès qu'une ligne est réparée",
+      "L'électricité restante devient trop froide pour circuler",
+      "Les habitants allument aussitôt tous leurs appareils",
+      "La ligne tombée aspire l'électricité des villes voisines",
+      "Les pylônes sont tous reliés au même interrupteur",
+      "Le courant repart en arrière et vide les centrales",
+      "Les compteurs des maisons se bloquent par sécurité"
+     ],
+     "q": "Sur un réseau électrique chargé, une seule ligne à haute tension tombe en panne. Pourquoi cela peut-il finir par plonger toute une région dans le noir ?"
+    },
+    {
+     "a": 0,
+     "d": 2,
+     "e": "Si la demande dépasse l'offre, la fréquence du réseau baisse, et sous un certain seuil les centrales se déconnectent pour se protéger. Il manque alors encore plus de courant, et tout peut tomber en quelques secondes. Couper deux heures des zones choisies, en épargnant les hôpitaux, est donc un moindre mal. L'Afrique du Sud l'a fait pendant des années, avec un coût énorme pour son économie. C'est un raisonnement de pompier : on sacrifie une petite partie pour garder le reste.",
+     "o": [
+      "Pour éviter que tout le réseau ne s'effondre",
+      "Pour punir les quartiers qui consomment trop",
+      "Pour vendre ce courant plus cher à l'étranger",
+      "Pour laisser refroidir les câbles souterrains",
+      "Pour vérifier que les groupes de secours marchent",
+      "Pour obliger les centrales à baisser leurs prix",
+      "Pour réparer les lignes pendant qu'elles sont vides",
+      "Pour faire remonter la température des turbines"
+     ],
+     "q": "Un soir d'hiver, l'électricité produite ne suffit plus. Pourquoi un gestionnaire de réseau peut-il choisir de couper lui-même quelques quartiers, à tour de rôle ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "Un bug avait figé les alarmes de l'entreprise FirstEnergy. Ses opérateurs voyaient des écrans rassurants et répondaient que tout allait bien, alors que les lignes tombaient l'une après l'autre. L'enquête accuse aussi l'élagage négligé et le manque de coordination entre réseaux. Après cela, les règles de fiabilité sont devenues obligatoires aux États-Unis. Une alarme cassée est pire que pas d'alarme : elle donne confiance. Devant un silence, demande-toi si tout va bien ou si le capteur est mort.",
+     "o": [
+      "Le système d'alarme était en panne sans qu'on le sache",
+      "Les techniciens étaient en grève depuis la veille",
+      "Une cyberattaque avait effacé les plans du réseau",
+      "La loi interdisait de couper des lignes en été",
+      "Le téléphone ne fonctionnait plus entre les deux pays",
+      "Les centrales nucléaires refusaient de ralentir",
+      "Un ouragan avait détruit les postes électriques",
+      "Les prix trop bas avaient fait fermer les centrales"
+     ],
+     "q": "Le 14 août 2003, environ 50 millions d'Américains et de Canadiens perdent l'électricité. Des lignes ont touché des arbres dans l'Ohio. Qu'est-ce qui a empêché de réagir à temps ?"
+    },
+    {
+     "a": 0,
+     "d": 3,
+     "e": "La ligne passe au-dessus du fleuve Ems, et on l'éteint pour qu'un grand navire sorte du chantier sans danger. C'était une opération habituelle, mais elle a été avancée sans refaire tous les calculs. Le courant s'est reporté, d'autres lignes ont lâché, et le réseau européen s'est coupé en trois morceaux. À l'ouest, il manquait du courant, donc des coupures automatiques ont sauvé l'ensemble. L'interconnexion fait de chaque pays le secours de l'autre, mais aussi la victime possible de ses erreurs.",
+     "o": [
+      "Ouvrir une ligne pour laisser passer un paquebot",
+      "Arrêter d'un coup toutes les centrales à charbon",
+      "Tester une nouvelle éolienne un soir de tempête",
+      "Débrancher la France après une facture impayée",
+      "Illuminer un stade pour un match de football",
+      "Repeindre des pylônes sans prévenir personne",
+      "Changer l'heure officielle avec un jour de retard",
+      "Brancher trop vite un câble venu de Norvège"
+     ],
+     "q": "Le 4 novembre 2006, plus de 15 millions de foyers européens, dont beaucoup en France, sont coupés. Quelle décision, prise en Allemagne, déclenche l'enchaînement ?"
+    },
+    {
+     "a": 0,
+     "d": 4,
+     "e": "Il faut du courant pour faire du courant : une centrale à gaz ou nucléaire a besoin de pompes et de ventilateurs avant de produire. Un barrage équipé ouvre ses vannes avec une batterie ou un petit moteur, et la gravité fait le reste. Il réveille ensuite une centrale voisine, et l'on forme des îlots qu'on relie un par un. Ce « démarrage à froid » a servi en Espagne et au Portugal en avril 2025. Pour juger un système, ne demande pas seulement s'il marche, mais s'il sait repartir de zéro.",
+     "o": [
+      "Ils redémarrent presque sans courant extérieur",
+      "Ils sont toujours situés au centre du réseau",
+      "Ils produisent un courant plus propre à transporter",
+      "Ils appartiennent à l'armée et restent surveillés",
+      "Ils continuent à tourner pendant toute la panne",
+      "Ils coûtent moins cher à l'heure que les autres",
+      "Ils stockent l'électricité directement dans l'eau",
+      "Ils sont les seuls à pouvoir alimenter des villes"
+     ],
+     "q": "Après une panne totale, plus aucune centrale ne tourne. Pourquoi les opérateurs comptent-ils souvent d'abord sur certains barrages ?"
+    }
+   ],
+   "t": "energie",
+   "title": "Les pannes géantes"
+  }
+ ]
+}
