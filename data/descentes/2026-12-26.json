@@ -4,7 +4,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "La mer semble immense, mais les routes se resserrent en quelques couloirs. À cette distance, des mines, des missiles ou de simples vedettes suffisent. Il n'est même pas nécessaire de couler beaucoup de bateaux : si le risque monte, les assureurs augmentent leurs prix et les armateurs évitent la zone. Un acteur modeste gagne ainsi un poids énorme dans une négociation. Le pouvoir ne vient pas toujours de la taille, il vient parfois de l'endroit.",
      "o": [
       "Les navires doivent passer tout près de ses côtes",
@@ -20,7 +20,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Si la mer Rouge devient dangereuse, on contourne l'Afrique : c'est long et cher, mais on passe. Le golfe Persique, lui, est un cul-de-sac. L'Arabie saoudite et les Émirats ont des oléoducs qui évitent Ormuz, mais ils ne suffisent pas à tout remplacer, et le gaz du Qatar n'a pas cette solution. Bloquer coûte aussi très cher à celui qui bloque, s'il exporte par là. Pour juger un point de passage, demande d'abord : quel est le plan B ?",
      "o": [
       "Aucune autre mer ne permet de sortir du golfe Persique",
@@ -36,7 +36,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Si tu déclares trop peu, tu risques d'être racheté à ce prix ridicule. Si tu déclares trop, tu paies trop de taxe. Le mieux est donc de dire vrai, sans aucun contrôle : la règle rend l'honnêteté rentable. Ce péage a fourni jusqu'aux deux tiers des revenus du royaume. Des économistes s'inspirent encore de l'idée pour taxer des terrains ou des brevets. Les puissances maritimes ont racheté le péage en 1857, contre une grosse somme versée une fois pour toutes.",
      "o": [
       "Le roi peut acheter la cargaison au prix déclaré",
@@ -52,7 +52,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Deux ennemis se retrouvent du même côté, car leurs flottes ont besoin de circuler partout. Dans des eaux territoriales ordinaires, un sous-marin doit naviguer en surface et l'État côtier peut suspendre le passage. Avec le « passage en transit », ni l'un ni l'autre ne vaut dans les détroits internationaux. Les États côtiers ont obtenu, eux, de larges zones économiques. Les États-Unis n'ont pourtant jamais ratifié le traité, même s'ils défendent cette règle. Le droit de la mer est un troc entre géographies.",
      "o": [
       "Un droit de passage que le riverain ne peut pas suspendre",
@@ -68,7 +68,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Le Japon s'interdit de posséder, de produire ou de laisser entrer des armes nucléaires. Or il dépend de la protection américaine, et des navires qui pouvaient en porter traversaient ces détroits. En gardant une bande de haute mer au milieu, la règle restait intacte sur le papier. D'anciens diplomates l'ont raconté en 2009 ; officiellement, il s'agissait de faciliter la navigation. Conséquence imprévue : des navires chinois et russes ont emprunté ce couloir en 2021. Une frontière peut servir à ne pas voir.",
      "o": [
       "Éviter que des armes nucléaires américaines passent chez lui",
@@ -90,7 +90,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "Martine est le prénom le plus donné aux filles en 1955, et Kevin domine chez les garçons au début des années 1990. Un prénom plaît d'abord parce qu'il est neuf, puis il devient courant, donc il lasse. Personne ne décide de la mode, mais chacun la fabrique en croyant suivre son goût. C'est ce qui fascine les sociologues : le choix le plus intime obéit à des courbes très régulières. Tes goûts personnels sont aussi ceux de ta génération.",
      "o": [
       "Leur prénom n'a été à la mode que quelques années",
@@ -106,7 +106,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Avant, une loi de 1803 limitait les choix, et l'employé pouvait refuser. Désormais, les parents sont libres et le contrôle vient après : le procureur peut saisir un juge, qui peut supprimer le prénom. « Titeuf » a été écarté ainsi. La loi a surtout suivi un mouvement déjà lancé, car la diversité augmentait bien avant. Le même changement existe ailleurs : on passe d'une autorisation avant à une sanction après. C'est plus de liberté, avec un juge en dernier recours.",
      "o": [
       "Il l'inscrit, puis prévient le procureur",
@@ -122,7 +122,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Selon le sociologue Baptiste Coulmont, les classes populaires puisent dans les prénoms anglo-saxons dès les années 1960, et les classes dominantes ne suivent pas. Le prénom devient alors une étiquette sociale, et les moqueries visent en fait un milieu. En 2015, environ 2 % des Dylan ont eu mention très bien au bac, contre 22 % des Joséphine. Le prénom n'y est pour rien : il révèle surtout la famille. Se moquer d'un goût est souvent une façon polie de classer les gens.",
      "o": [
       "Les milieux populaires l'ont lancée sans copier les élites",
@@ -138,7 +138,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Avec un CV comparable, Emily ou Greg recevaient environ 50 % d'appels de plus que Lakisha ou Jamal, à Boston et à Chicago. On pourrait croire qu'un meilleur dossier efface le doute : au contraire, l'écart s'élargissait. Si l'effort rapporte moins, on a moins de raisons d'en faire, et l'inégalité se nourrit elle-même. Des critiques notent que ces prénoms signalent aussi un milieu social. La méthode a été reprise en France et ailleurs. Pour voir une discrimination, change une seule chose et compare.",
      "o": [
       "Le candidat au prénom « blanc » en profite bien plus",
@@ -154,7 +154,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Un cliquet est une roue qui ne tourne que dans un sens. Pour paraître neuf, il faut s'éloigner du passé récent, donc continuer un peu plus loin. Arrivée à l'extrême, la mode doit changer de direction, et l'ancien, oublié, redevient frais : voilà pourquoi Louise est revenue. Lieberson aime les prénoms, car aucune publicité ne les vend : la mode y tourne toute seule. Le goût peut donc bouger sans que la société change. Avant d'expliquer une tendance par « l'époque », pense à ce moteur interne.",
      "o": [
       "Reculer ferait ressembler à la mode que l'on vient de quitter",

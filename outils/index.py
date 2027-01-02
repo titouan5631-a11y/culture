@@ -5,7 +5,7 @@ T = {'histoire','geo','societe','pouvoir','psycho','argent','eco','energie','geo
 err, idx, n = [], {}, 0
 ns = set()
 def niv(q, w):
-    if q.get('d') not in (1, 2, 3, 4): err.append(f'{w} : niveau d absent ou hors de 1 à 4 : {q.get("q")}')
+    if q.get('d') not in range(1, 7): err.append(f'{w} : niveau d absent ou hors de 1 à 6 : {q.get("q")}')
 def qcm(q, w):
     niv(q, w)
     if len(set(q.get('o', []))) != 8 or q.get('a') not in range(8) or not q.get('q') or len(q.get('e', '')) < 80: err.append(f'{w} : question invalide : {q.get("q")}')

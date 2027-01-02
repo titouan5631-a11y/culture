@@ -1,0 +1,378 @@
+{
+ "qs": [
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Autour de quoi tourne la Terre ?",
+   "o": [
+    "Le Soleil",
+    "La Lune",
+    "Mars",
+    "Jupiter",
+    "L'étoile Polaire",
+    "Vénus",
+    "Saturne",
+    "Rien, elle est fixe"
+   ],
+   "a": 0,
+   "e": "Elle en fait le tour en un peu plus de 365 jours. Pendant des siècles, on a cru l'inverse, car c'est ce que nos yeux semblent voir. Copernic puis Galilée ont renversé cette idée, contre l'avis de l'Église."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Quelle planète est la plus proche du Soleil ?",
+   "o": [
+    "Mercure",
+    "Vénus",
+    "Mars",
+    "La Terre",
+    "Jupiter",
+    "Saturne",
+    "Uranus",
+    "Neptune"
+   ],
+   "a": 0,
+   "e": "Il y fait plus de 400 °C le jour, mais très froid la nuit, car elle n'a presque pas d'atmosphère. Vénus, pourtant plus loin, est encore plus chaude. Son épaisse couche de CO2 y piège la chaleur."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Pourquoi y a-t-il des saisons ?",
+   "o": [
+    "L'axe de la Terre est penché",
+    "La Terre s'approche du Soleil en été",
+    "La Lune cache le Soleil",
+    "Le Soleil s'éteint un peu",
+    "Les nuages changent",
+    "Les océans gèlent",
+    "La Terre tourne plus vite",
+    "Le vent change de sens"
+   ],
+   "a": 0,
+   "e": "Quand l'hémisphère Nord penche vers le Soleil, il reçoit des rayons plus directs et des jours plus longs. Au même moment, c'est l'hiver en Australie. Surprise : la Terre est même un peu plus proche du Soleil en janvier."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Quel organe pompe le sang dans le corps ?",
+   "o": [
+    "Le cœur",
+    "Le foie",
+    "Les poumons",
+    "L'estomac",
+    "Le cerveau",
+    "Les reins",
+    "La rate",
+    "L'intestin"
+   ],
+   "a": 0,
+   "e": "Il bat environ 100 000 fois par jour. Le sang apporte l'oxygène et le sucre aux organes et remporte les déchets. Comme tout muscle, il se renforce avec l'activité physique."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Que font les plantes grâce à la photosynthèse ?",
+   "o": [
+    "Elles fabriquent leur nourriture avec la lumière",
+    "Elles dorment",
+    "Elles digèrent des insectes",
+    "Elles produisent de la chaleur",
+    "Elles boivent l'eau salée",
+    "Elles changent de sexe",
+    "Elles attirent la pluie",
+    "Elles transforment la terre en oxygène pendant la nuit"
+   ],
+   "a": 0,
+   "e": "Avec de l'eau, du CO2 et du soleil, elles font du sucre et rejettent de l'oxygène. Presque toute notre nourriture en dépend, directement ou non. Même le pétrole est de la vie ancienne, nourrie jadis par le soleil."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "À quelle température l'eau pure gèle-t-elle au niveau de la mer ?",
+   "o": [
+    "0 °C",
+    "10 °C",
+    "4 °C",
+    "-10 °C",
+    "-18 °C",
+    "32 °C",
+    "100 °C",
+    "-40 °C"
+   ],
+   "a": 0,
+   "e": "L'échelle Celsius a été construite sur ce point et sur l'ébullition à 100 °C. L'eau salée gèle un peu plus bas, d'où le sel sur les routes en hiver. Autre bizarrerie : la glace prend plus de place que l'eau, et fait éclater les tuyaux."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Quelle molécule porte les informations de notre hérédité ?",
+   "o": [
+    "L'ADN",
+    "L'eau",
+    "Le sucre",
+    "Le sel",
+    "L'oxygène",
+    "Le calcium",
+    "La caféine",
+    "Le cholestérol"
+   ],
+   "a": 0,
+   "e": "Elle se trouve dans presque chacune de nos cellules. Deux humains pris au hasard ont environ 99,9 % de cette information en commun. Elle sert à identifier un suspect, mais aussi à comprendre des maladies."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Quel savant est célèbre pour sa théorie de l'évolution ?",
+   "o": [
+    "Charles Darwin",
+    "Isaac Newton",
+    "Albert Einstein",
+    "Louis Pasteur",
+    "Galilée",
+    "Marie Curie",
+    "Nicolas Copernic",
+    "Alfred Nobel"
+   ],
+   "a": 0,
+   "e": "Les individus les mieux adaptés laissent plus de descendants, et l'espèce change peu à peu. Il publie son livre en 1859 et choque, car l'humain devient un animal parmi d'autres. Et non, nous ne descendons pas des singes actuels : nous avons des ancêtres communs."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Qu'est-ce qui fait retomber une pomme vers le sol ?",
+   "o": [
+    "La gravité",
+    "Le vent",
+    "Le magnétisme",
+    "La chaleur",
+    "L'électricité",
+    "La pression du Soleil",
+    "L'inertie",
+    "La lumière"
+   ],
+   "a": 0,
+   "e": "Newton comprend que la même force retient la Lune autour de la Terre. C'était une révolution : les mêmes lois valent au ciel et sur terre. Sans air, une plume et un marteau tomberaient à la même vitesse."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Qui marche le premier sur la Lune en 1969 ?",
+   "o": [
+    "Neil Armstrong",
+    "Youri Gagarine",
+    "Buzz Aldrin",
+    "Michael Collins",
+    "Thomas Pesquet",
+    "John Glenn",
+    "Alan Shepard",
+    "Laïka"
+   ],
+   "a": 0,
+   "e": "Il est suivi quelques minutes plus tard par Buzz Aldrin. L'exploit est aussi politique : les Soviétiques avaient envoyé le premier satellite et le premier homme dans l'espace. Une fois la course gagnée, le budget a vite fondu."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "À quoi sert un vaccin ?",
+   "o": [
+    "À entraîner le corps contre une maladie",
+    "À soigner une fracture",
+    "À faire baisser la fièvre",
+    "À tuer les bactéries dans l'eau",
+    "À remplacer le sommeil",
+    "À calmer la douleur",
+    "À nettoyer le sang",
+    "À remplacer les globules rouges trop abîmés"
+   ],
+   "a": 0,
+   "e": "Il montre au système immunitaire une version inoffensive ou un morceau du microbe. Si le vrai arrive, la défense est déjà prête. C'est grâce à cela que la variole a disparu."
+  },
+  {
+   "t": "sciences",
+   "d": 1,
+   "q": "Que mange un animal herbivore ?",
+   "o": [
+    "Des plantes",
+    "De la viande",
+    "Des insectes",
+    "Du poisson",
+    "Des œufs",
+    "Des os",
+    "Du sang",
+    "Un peu de tout"
+   ],
+   "a": 0,
+   "e": "Il faut beaucoup de plantes pour nourrir peu d'animaux, et encore moins de prédateurs. C'est pourquoi les lions sont bien plus rares que les gazelles. Le même principe explique pourquoi produire de la viande demande tant de terres."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "Pourquoi voit-on l'éclair avant d'entendre le tonnerre ?",
+   "o": [
+    "La lumière va plus vite que le son",
+    "Le tonnerre part plus tard",
+    "Nos oreilles sont lentes",
+    "Le son monte d'abord",
+    "L'éclair est plus proche",
+    "La pluie bloque le bruit",
+    "Les nuages retiennent le son",
+    "Le tonnerre naît beaucoup plus haut que l'éclair"
+   ],
+   "a": 0,
+   "e": "Le son parcourt environ 340 mètres par seconde, la lumière presque 300 000 kilomètres. Compte les secondes et divise par trois : tu obtiens la distance de l'orage en kilomètres. C'est une mesure scientifique faite sans aucun instrument."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "De quoi est surtout composé l'air que nous respirons ?",
+   "o": [
+    "D'azote",
+    "D'oxygène",
+    "De dioxyde de carbone",
+    "D'hydrogène",
+    "D'hélium",
+    "De vapeur d'eau",
+    "D'ozone",
+    "De méthane"
+   ],
+   "a": 0,
+   "e": "Il y en a environ 78 %, contre 21 % d'oxygène. Le CO2 ne représente qu'environ 0,04 %, mais suffit à changer le climat. Une petite quantité peut donc avoir un très grand effet."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "Quelle scientifique a reçu deux prix Nobel pour ses travaux sur la radioactivité et le radium ?",
+   "o": [
+    "Marie Curie",
+    "Rosalind Franklin",
+    "Ada Lovelace",
+    "Jane Goodall",
+    "Simone Veil",
+    "Katherine Johnson",
+    "Émilie du Châtelet",
+    "Hypatie"
+   ],
+   "a": 0,
+   "e": "Elle reçoit celui de physique en 1903 puis celui de chimie en 1911. Pendant la guerre, elle équipe des voitures de radiographie pour les blessés. L'Académie des sciences française avait pourtant refusé de l'élire en 1911."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "Qu'est-ce qu'une année-lumière ?",
+   "o": [
+    "Une distance",
+    "Une durée",
+    "Une vitesse",
+    "Une température",
+    "Une puissance",
+    "Un poids",
+    "Une couleur",
+    "Une fréquence"
+   ],
+   "a": 0,
+   "e": "C'est le chemin fait par la lumière en un an, environ 9 500 milliards de kilomètres. L'étoile la plus proche après le Soleil est à un peu plus de 4 années-lumière. Regarder le ciel, c'est donc voir le passé."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "Pourquoi le ciel est-il bleu en plein jour ?",
+   "o": [
+    "L'air disperse surtout la lumière bleue",
+    "Il reflète la mer",
+    "L'espace est bleu",
+    "Le Soleil est bleu",
+    "L'ozone est peint par le Soleil",
+    "Les nuages sont bleus",
+    "Nos yeux inventent la couleur",
+    "Les océans envoient leur couleur vers le haut"
+   ],
+   "a": 0,
+   "e": "La lumière du Soleil contient toutes les couleurs. Le soir, elle traverse plus d'air, le bleu se perd en route et il reste l'orange et le rouge. Beaucoup croient que le ciel reflète la mer : c'est plutôt en partie l'inverse."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "Que sont les fossiles ?",
+   "o": [
+    "Des traces d'êtres vivants conservées dans la roche",
+    "Des pierres venues de l'espace",
+    "Des outils préhistoriques",
+    "Des métaux précieux",
+    "Des os d'animaux récents",
+    "Des volcans éteints",
+    "Des coquillages peints",
+    "Des cailloux dont la forme ressemble par hasard à un animal"
+   ],
+   "a": 0,
+   "e": "Il faut un enfouissement rapide, dans la boue par exemple. C'est rare : la plupart des espèces disparues n'ont laissé aucune trace. Plus la couche est profonde, plus elle est en général ancienne, ce qui permet de remonter le temps."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "Pourquoi les marées existent-elles ?",
+   "o": [
+    "La Lune attire l'eau des océans",
+    "Le vent pousse la mer",
+    "Les volcans chauffent l'eau",
+    "Les fleuves débordent",
+    "Les poissons se déplacent",
+    "La Terre respire",
+    "Les bateaux font des vagues",
+    "La pluie remplit la mer"
+   ],
+   "a": 0,
+   "e": "Le Soleil joue aussi, mais moins, car il est beaucoup plus loin. Quand ils s'alignent, à la pleine ou à la nouvelle lune, les marées sont plus fortes. En France, l'usine de la Rance s'en sert pour produire de l'électricité."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "Que signifie qu'une machine « apprend » en intelligence artificielle ?",
+   "o": [
+    "Elle règle ses calculs à partir d'exemples",
+    "Elle lit comme un humain",
+    "Elle va à l'école",
+    "Elle devient consciente",
+    "Elle copie un cerveau vivant",
+    "Elle change de matériel",
+    "Elle suit une seule règle fixe",
+    "Elle demande à un humain de valider chaque réponse"
+   ],
+   "a": 0,
+   "e": "On lui montre par exemple des milliers de photos de chats, et elle ajuste ses paramètres. Si les exemples sont biaisés, ses réponses le seront aussi. Elle peut se tromper avec beaucoup d'assurance, donc vérifie."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "Pourquoi se laver les mains avec du savon protège-t-il des maladies ?",
+   "o": [
+    "Il décolle et détruit des microbes",
+    "Il réchauffe la peau",
+    "Il rend la peau imperméable",
+    "Il parfume les bactéries",
+    "Il nourrit la peau",
+    "Il colore les virus",
+    "Il remplace les vaccins",
+    "Il forme une couche qui repousse les microbes"
+   ],
+   "a": 0,
+   "e": "Au XIXe siècle, le médecin Semmelweis montre que se désinfecter les mains fait chuter la mort des jeunes mères à l'hôpital. Ses collègues refusent longtemps de le croire. Une preuve ne suffit pas toujours quand elle dérange les habitudes."
+  },
+  {
+   "t": "sciences",
+   "d": 2,
+   "q": "Si une pièce tombe cinq fois de suite sur pile, quelle est la probabilité d'avoir face au lancer suivant ?",
+   "o": [
+    "Une chance sur deux",
+    "Une chance sur trois",
+    "Une chance sur cinq",
+    "Une chance sur six",
+    "Deux chances sur trois",
+    "Cinq chances sur six",
+    "Presque certaine",
+    "Presque nulle"
+   ],
+   "a": 0,
+   "e": "La pièce n'a pas de mémoire : chaque lancer est indépendant. Croire que face est « en retard » s'appelle l'erreur du joueur. Les casinos gagnent beaucoup d'argent grâce à elle."
+  }
+ ]
+}

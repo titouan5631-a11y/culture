@@ -1,0 +1,378 @@
+{
+ "qs": [
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "En quelle année a lieu la prise de la Bastille ?",
+   "o": [
+    "1789",
+    "1492",
+    "1515",
+    "1610",
+    "1715",
+    "1815",
+    "1848",
+    "1914"
+   ],
+   "a": 0,
+   "e": "Le 14 juillet 1789, des Parisiens prennent cette prison royale, surtout pour y trouver de la poudre. Elle ne contenait que sept prisonniers, mais elle représentait le pouvoir du roi. C'est pour cela que sa chute est devenue un symbole, puis la fête nationale."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Qui devient empereur des Français en 1804 ?",
+   "o": [
+    "Napoléon Bonaparte",
+    "Louis XVI",
+    "Charlemagne",
+    "Louis XIV",
+    "Robespierre",
+    "Louis-Philippe",
+    "Henri IV",
+    "Charles de Gaulle"
+   ],
+   "a": 0,
+   "e": "Général devenu célèbre pendant la Révolution, il prend le pouvoir en 1799 puis se fait sacrer empereur. Il garde certaines idées de 1789, comme l'égalité devant la loi, mais supprime beaucoup de libertés. Son Code civil a marqué durablement le droit français."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Quel navigateur atteint l'Amérique en 1492 pour le compte de l'Espagne ?",
+   "o": [
+    "Christophe Colomb",
+    "Vasco de Gama",
+    "Fernand de Magellan",
+    "Jacques Cartier",
+    "Marco Polo",
+    "James Cook",
+    "Amerigo Vespucci",
+    "Francis Drake"
+   ],
+   "a": 0,
+   "e": "Il cherchait une route vers l'Asie par l'ouest et a cru l'avoir trouvée, d'où le mot « Indiens ». Des millions de personnes vivaient déjà là. Les maladies venues d'Europe et la conquête ont ensuite fait disparaître une très grande partie d'entre elles."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Quel peuple de l'Antiquité a construit les pyramides de Gizeh ?",
+   "o": [
+    "Les Égyptiens",
+    "Les Romains",
+    "Les Grecs",
+    "Les Mayas",
+    "Les Perses",
+    "Les Gaulois",
+    "Les Phéniciens",
+    "Les Vikings"
+   ],
+   "a": 0,
+   "e": "Ces pyramides sont des tombeaux de pharaons, bâtis il y a environ 4 500 ans. Les fouilles ont montré que les bâtisseurs étaient des ouvriers nourris et logés, et non des foules d'esclaves. Un tel chantier montre la puissance d'un État bien organisé."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Quelle guerre se déroule de 1914 à 1918 ?",
+   "o": [
+    "La Première Guerre mondiale",
+    "La guerre de Cent Ans",
+    "La guerre de Sécession",
+    "La Seconde Guerre mondiale",
+    "La guerre d'Algérie",
+    "La guerre froide",
+    "La guerre de Corée",
+    "La guerre de Crimée"
+   ],
+   "a": 0,
+   "e": "Elle fait environ 10 millions de morts chez les soldats et détruit quatre empires : allemand, austro-hongrois, russe et ottoman. En France, presque chaque village a un monument aux morts. Les rancœurs qu'elle laisse aident à préparer la guerre suivante."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Quel roi de France est surnommé le « Roi-Soleil » ?",
+   "o": [
+    "Louis XIV",
+    "François Ier",
+    "Louis XVI",
+    "Saint Louis",
+    "Henri IV",
+    "Louis XV",
+    "Clovis",
+    "Charles X"
+   ],
+   "a": 0,
+   "e": "Il choisit le soleil comme emblème pour dire que tout le royaume tourne autour de lui. Il règne 72 ans, jusqu'en 1715, et fait de Versailles le centre du pouvoir. Ses guerres laissent pourtant un pays très endetté."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Quel chef gaulois est battu par César à Alésia ?",
+   "o": [
+    "Vercingétorix",
+    "Clovis",
+    "Spartacus",
+    "Attila",
+    "Hannibal",
+    "Brennus",
+    "Charles Martel",
+    "Alaric"
+   ],
+   "a": 0,
+   "e": "En 52 av. J.-C., il avait réussi à unir beaucoup de peuples gaulois, d'habitude rivaux. Encerclé à Alésia, il se rend à César. La Gaule devient romaine et adopte peu à peu le latin, d'où vient le français."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Qui lance l'appel du 18 juin 1940 depuis Londres ?",
+   "o": [
+    "Charles de Gaulle",
+    "Philippe Pétain",
+    "Jean Moulin",
+    "Winston Churchill",
+    "Georges Clemenceau",
+    "Léon Blum",
+    "Jean Jaurès",
+    "Pierre Laval"
+   ],
+   "a": 0,
+   "e": "La veille, Pétain avait annoncé qu'il fallait cesser le combat. De Gaulle, alors peu connu, appelle à continuer la guerre aux côtés des Britanniques. Peu de Français l'entendent ce jour-là, mais cet appel devient le point de départ de la France libre."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Quel mur, symbole de la guerre froide, tombe en novembre 1989 ?",
+   "o": [
+    "Le mur de Berlin",
+    "Le mur d'Hadrien",
+    "La Grande Muraille",
+    "Le mur des Lamentations",
+    "Le mur de Varsovie",
+    "Le mur de Prague",
+    "Le mur de l'Atlantique",
+    "Le mur de Budapest"
+   ],
+   "a": 0,
+   "e": "L'Allemagne de l'Est l'avait bâti en 1961 pour empêcher ses habitants de fuir vers l'Ouest. Sa chute ouvre la voie à la réunification allemande en 1990. Deux ans plus tard, l'Union soviétique disparaît à son tour."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Quelle jeune fille aide à libérer Orléans des Anglais en 1429 ?",
+   "o": [
+    "Jeanne d'Arc",
+    "Aliénor d'Aquitaine",
+    "Catherine de Médicis",
+    "Marie Curie",
+    "Olympe de Gouges",
+    "Sainte Geneviève",
+    "Anne de Bretagne",
+    "Charlotte Corday"
+   ],
+   "a": 0,
+   "e": "Cette victoire redonne confiance au camp de Charles VII pendant la guerre de Cent Ans. Capturée, elle est jugée puis brûlée à Rouen en 1431. Un second procès annule sa condamnation vingt-cinq ans plus tard."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Comment appelle-t-on la période qui précède l'invention de l'écriture ?",
+   "o": [
+    "La Préhistoire",
+    "L'Antiquité",
+    "Le Moyen Âge",
+    "La Renaissance",
+    "L'Époque moderne",
+    "L'Ancien Régime",
+    "L'Âge classique",
+    "La Belle Époque"
+   ],
+   "a": 0,
+   "e": "L'écriture apparaît il y a un peu plus de 5 000 ans en Mésopotamie. Avant elle, on comprend les humains grâce aux outils, aux os et aux peintures. Cette période sans écrits couvre plus de 99 % de l'histoire humaine."
+  },
+  {
+   "t": "histoire",
+   "d": 1,
+   "q": "Quel dictateur dirige l'Allemagne de 1933 à 1945 ?",
+   "o": [
+    "Adolf Hitler",
+    "Benito Mussolini",
+    "Joseph Staline",
+    "Francisco Franco",
+    "Otto von Bismarck",
+    "Guillaume II",
+    "Lénine",
+    "Hermann Göring"
+   ],
+   "a": 0,
+   "e": "Nommé chancelier légalement en janvier 1933, il supprime les libertés en quelques mois. Le chômage de masse et l'humiliation de la défaite de 1918 avaient nourri son succès. Son régime a déclenché la guerre en Europe et organisé le génocide des Juifs."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Quelle invention de Gutenberg, vers 1450, accélère la diffusion des idées en Europe ?",
+   "o": [
+    "L'imprimerie à caractères mobiles",
+    "Le papier",
+    "La machine à vapeur",
+    "La boussole",
+    "Le télescope",
+    "L'horloge mécanique",
+    "Le télégraphe",
+    "La gravure des textes sur des plaques de pierre"
+   ],
+   "a": 0,
+   "e": "Avant lui, un livre était souvent copié à la main pendant des mois. Avec des lettres en métal réutilisables, il devient bien moins cher. Les idées de la Réforme ou de la science circulent alors trop vite pour être facilement bloquées."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Quel système interdisait aux Noirs et aux Blancs de vivre ensemble en Afrique du Sud jusqu'au début des années 1990 ?",
+   "o": [
+    "L'apartheid",
+    "La perestroïka",
+    "Le féodalisme",
+    "Le New Deal",
+    "La décolonisation",
+    "Le maccarthysme",
+    "Le protectorat",
+    "Le servage"
+   ],
+   "a": 0,
+   "e": "Mis en place à partir de 1948, il séparait les quartiers, les écoles et même les plages. Nelson Mandela passe 27 ans en prison pour l'avoir combattu, puis devient président en 1994. Les sanctions et les boycotts étrangers ont aussi pesé."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Dans la société du Moyen Âge, qui cultive la terre du seigneur ?",
+   "o": [
+    "Les paysans",
+    "Les chevaliers",
+    "Les moines copistes",
+    "Les évêques",
+    "Les marchands",
+    "Les troubadours",
+    "Les écuyers",
+    "Les notaires"
+   ],
+   "a": 0,
+   "e": "Ils formaient environ neuf habitants sur dix. En échange de la terre et d'une protection, ils devaient au seigneur une part des récoltes et des journées de travail. Toute la société reposait donc sur ce qu'ils produisaient."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Quel peuple venu de Scandinavie pille puis s'installe en Normandie au Moyen Âge ?",
+   "o": [
+    "Les Vikings",
+    "Les Huns",
+    "Les Wisigoths",
+    "Les Maures",
+    "Les Mongols",
+    "Les Celtes",
+    "Les Lombards",
+    "Les Ottomans"
+   ],
+   "a": 0,
+   "e": "Leurs bateaux, longs et peu profonds, remontaient les fleuves jusqu'à Paris. En 911, le roi donne une région à leur chef Rollon pour obtenir la paix : d'où le nom de Normandie, « pays des hommes du Nord ». Ils étaient aussi marchands et explorateurs."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Pourquoi appelle-t-on 1936 l'année des premiers congés payés en France ?",
+   "o": [
+    "Une loi accorde deux semaines de repos",
+    "Les usines ferment tout l'été",
+    "Le dimanche devient chômé",
+    "L'État offre des voyages",
+    "Les écoles ouvrent en août",
+    "Le travail de nuit est interdit",
+    "La retraite passe à 60 ans",
+    "Le gouvernement offre un billet de train à chacun"
+   ],
+   "a": 0,
+   "e": "Le Front populaire vient de gagner les élections et de grandes grèves bloquent les usines. Le gouvernement de Léon Blum fait voter quinze jours de congés et la semaine de 40 heures. Beaucoup d'ouvriers voient la mer pour la première fois."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Quel pays Gandhi a-t-il aidé à conduire à l'indépendance ?",
+   "o": [
+    "L'Inde",
+    "L'Égypte",
+    "L'Afrique du Sud",
+    "L'Indonésie",
+    "Le Kenya",
+    "La Birmanie",
+    "Le Vietnam",
+    "L'Algérie"
+   ],
+   "a": 0,
+   "e": "Sa méthode est la non-violence : boycotts, grèves et désobéissance aux lois jugées injustes. L'indépendance arrive en 1947, mais le pays est coupé en deux avec la création du Pakistan. Gandhi est assassiné quelques mois plus tard."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Quel événement de décembre 1941 fait entrer les États-Unis dans la Seconde Guerre mondiale ?",
+   "o": [
+    "L'attaque japonaise de Pearl Harbor",
+    "L'invasion de la Pologne",
+    "La chute de Paris",
+    "Le débarquement en Sicile",
+    "La bataille de Stalingrad",
+    "Le bombardement de Londres",
+    "La prise de Berlin",
+    "La déclaration de guerre de l'Union soviétique"
+   ],
+   "a": 0,
+   "e": "Le Japon voulait détruire la flotte américaine du Pacifique pour avoir les mains libres en Asie. L'effet est inverse : l'opinion américaine, jusque-là réticente, soutient la guerre. L'énorme industrie du pays fait ensuite pencher la balance."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Quel leader se bat contre la ségrégation aux États-Unis et prononce « I have a dream » en 1963 ?",
+   "o": [
+    "Martin Luther King",
+    "Nelson Mandela",
+    "Malcolm X",
+    "Barack Obama",
+    "Rosa Parks",
+    "Abraham Lincoln",
+    "John Kennedy",
+    "Desmond Tutu"
+   ],
+   "a": 0,
+   "e": "La ségrégation séparait Noirs et Blancs à l'école, dans les bus ou les restaurants. Son discours à Washington réunit environ 250 000 personnes. De grandes lois contre les discriminations sont votées en 1964 et 1965 ; il est assassiné en 1968."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Dans quelle région du monde apparaissent les plus anciennes villes et l'écriture connues ?",
+   "o": [
+    "La Mésopotamie",
+    "La Gaule",
+    "La Scandinavie",
+    "La Sibérie",
+    "L'Australie",
+    "La Patagonie",
+    "L'Angleterre",
+    "Le Canada"
+   ],
+   "a": 0,
+   "e": "Cette région se trouve surtout dans l'Irak actuel, entre le Tigre et l'Euphrate. L'irrigation y permettait de grosses récoltes, donc des villes. L'écriture y sert d'abord à compter : grains, bétail et dettes."
+  },
+  {
+   "t": "histoire",
+   "d": 2,
+   "q": "Qu'est-ce qui pousse beaucoup de paysans européens vers les villes au XIXe siècle ?",
+   "o": [
+    "Le travail dans les usines",
+    "La fin des impôts",
+    "L'air plus pur",
+    "La peur des loups",
+    "Le service militaire",
+    "La baisse des loyers",
+    "Les terres gratuites",
+    "L'interdiction de cultiver"
+   ],
+   "a": 0,
+   "e": "Les machines agricoles réduisent le besoin de bras à la campagne, tandis que les usines embauchent. C'est l'exode rural. Les villes grossissent plus vite que les logements, d'où des quartiers ouvriers pauvres et insalubres."
+  }
+ ]
+}

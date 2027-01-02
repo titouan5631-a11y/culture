@@ -4,7 +4,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "Une chaîne de contagion s'arrête quand elle tombe sur des gens immunisés. C'est vital pour ceux qu'on ne peut pas vacciner : nourrissons ou malades aux défenses affaiblies. Cela suppose que le vaccin réduise la transmission, ce qui varie d'une maladie à l'autre. Il y a aussi un piège : si chacun compte sur les autres, la protection s'effondre. C'est un bien commun, comme l'air propre, et chacun peut être tenté d'en profiter sans y participer.",
      "o": [
       "Le microbe trouve moins de personnes à infecter",
@@ -20,7 +20,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Dans une population sans défense, un cas de rougeole en provoque en général 12 à 18 : le virus reste en suspension dans l'air d'une pièce. Pour que l'épidémie recule, chaque malade doit contaminer moins d'une personne en moyenne. Plus un microbe est contagieux, plus il faut de gens immunisés pour y arriver. D'où un effet trompeur : passer de 95 à 85 % de vaccinés semble peu, mais cela suffit à faire revenir des épidémies, surtout dans des quartiers mal couverts.",
      "o": [
       "Un malade contamine beaucoup plus de personnes",
@@ -36,7 +36,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Sur 5 contacts, il faut qu'au moins 4 soient protégés pour qu'il n'en reste qu'un : 4 sur 5, soit 80 %. La formule générale est 1 moins 1 divisé par le nombre de contaminés. Avec 2, on trouve 50 %. En vrai, on vise plus haut, car aucun vaccin n'est parfait et les gens ne se croisent pas au hasard. C'est la beauté des seuils : juste au-dessus, tout s'éteint ; juste en dessous, tout repart. Rumeurs et modes suivent une logique proche.",
      "o": [
       "80 %",
@@ -52,7 +52,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Des missionnaires reliés par radio signalent les malades, puis on protège un anneau de contacts autour d'eux. La vaccination de masse visait un pourcentage ; ici, on coupe les chaînes de transmission. Cela marche car la variole se voit sur la peau, n'infecte que l'humain et se transmet assez lentement. La maladie est déclarée éradiquée en 1980. Cette méthode a aussi servi contre Ebola. Une information précise peut donc remplacer une énorme quantité de moyens.",
      "o": [
       "Vacciner l'entourage de chaque cas repéré",
@@ -68,7 +68,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Le vaccin oral contient un virus vivant affaibli. Là où peu d'enfants sont vaccinés, il peut circuler longtemps, muter et redevenir dangereux. Le type 2 sauvage ayant disparu, garder la souche faisait plus de mal que de bien. Mais le pari a mal tourné : l'immunité a baissé et des virus dérivés ont touché des dizaines de pays. En 2024, la version provisoire d'une évaluation commandée par le programme mondial parlait d'échec total. Sortir d'une solution demande parfois plus de préparation qu'y entrer.",
      "o": [
       "Cette souche vivante causait désormais les derniers cas de type 2",
@@ -90,7 +90,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "Une révolution mobilise des foules et veut souvent changer la société. Un putsch vient de militaires ou de responsables qui utilisent les outils de l'État contre son chef. Il n'a donc pas besoin d'être populaire, seulement d'être rapide. La limite est parfois floue : en Égypte en 2013, l'armée renverse le président après d'immenses manifestations, et les deux camps se disputent encore le mot. Le choix du mot n'est pas neutre, car certains pays doivent couper leur aide après un « coup d'État ».",
      "o": [
       "Il est mené par un petit groupe déjà placé dans l'État",
@@ -106,7 +106,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "La plupart des militaires ne sont ni pour ni contre : ils attendent de voir qui va l'emporter, car se tromper de camp coûte cher. Annoncer calmement qu'on contrôle le pays pousse les hésitants à suivre, ce qui rend l'annonce vraie. Le politologue Naunihal Singh compare le putsch à un jeu de coordination plus qu'à une bataille. Avec les téléphones, ce monopole est cassé : en Turquie, en 2016, le président a pu appeler ses partisans en visio. Le pouvoir repose beaucoup sur ce que chacun croit que les autres croient.",
      "o": [
       "Pour faire croire que la partie est déjà gagnée",
@@ -122,7 +122,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Le lieutenant-colonel Tejero et le général Milans del Bosch affirmaient agir avec l'accord du roi. En apparaissant vers une heure du matin en chef des armées, Juan Carlos détruit cette croyance, et les régions militaires restent loyales. Le putsch s'effondre en moins d'un jour. L'Espagne n'était démocratique que depuis quelques années, et le roi y gagne une énorme légitimité. Son rôle exact a longtemps nourri des soupçons, mais la leçon demeure : une institution tient quand quelqu'un d'écouté dit non, vite et en public.",
      "o": [
       "Le roi condamne le putsch à la télévision, en uniforme",
@@ -138,7 +138,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Un général brillant et populaire est utile à la guerre, mais dangereux pour le chef. Alors on nomme des proches, on crée des gardes rivales et on limite les exercices communs. La politologue Caitlin Talmadge le montre avec l'Irak de Saddam Hussein : son armée peine contre l'Iran, puis progresse quand il relâche ce contrôle, à la fin des années 1980. Le chef choisit donc entre deux dangers. Beaucoup d'entreprises connaissent la même chose : un patron qui craint ses adjoints s'entoure de gens faibles.",
      "o": [
       "Il promeut les fidèles et divise ses propres troupes",
@@ -154,7 +154,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Pendant la guerre froide, un putschiste trouvait facilement un parrain à Washington ou à Moscou, et gardait la place. Ensuite, l'aide occidentale dépend davantage du retour aux urnes, surtout pour les pays qui en vivent. Leur étude, parue en 2014, s'arrête au milieu des années 2000. Cela ne rend pas les putschs bons : ils restent, selon eux, la première cause de chute des démocraties, et une élection peut être organisée par le vainqueur. Le contexte mondial change donc ce qu'un même acte produit.",
      "o": [
       "La plupart sont suivis d'élections disputées",

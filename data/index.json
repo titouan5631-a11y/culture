@@ -25,7 +25,22 @@
   "base-psycho",
   "base-religions",
   "base-sciences",
-  "base-societe"
+  "base-societe",
+  "simple-argent",
+  "simple-arts",
+  "simple-droit",
+  "simple-eco",
+  "simple-energie",
+  "simple-geo",
+  "simple-geocachee",
+  "simple-guerre",
+  "simple-histoire",
+  "simple-medias",
+  "simple-pouvoir",
+  "simple-psycho",
+  "simple-religions",
+  "simple-sciences",
+  "simple-societe"
  ],
  "chains": [
   "2026-12-23",

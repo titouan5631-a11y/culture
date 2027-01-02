@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Pourquoi beaucoup de grandes villes sont-elles nées au bord d'un fleuve ?",
+   "o": [
+    "Pour l'eau et le transport",
+    "Pour la vue",
+    "Pour éviter la pluie",
+    "Pour les ponts",
+    "Pour avoir moins de voisins",
+    "Pour le froid",
+    "Pour les plages",
+    "Pour être loin des routes"
+   ],
+   "a": 0,
+   "e": "Avant les camions, le bateau était de loin le moyen le moins cher de déplacer du blé ou du bois. Le fleuve donnait aussi à boire et faisait tourner des moulins. Paris, Londres, Le Caire ou Bagdad en sont des exemples."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Quel est le plus haut sommet du monde au-dessus du niveau de la mer ?",
+   "o": [
+    "L'Everest",
+    "Le mont Blanc",
+    "Le Kilimandjaro",
+    "Le K2",
+    "L'Aconcagua",
+    "Le mont Fuji",
+    "L'Etna",
+    "Le mont McKinley"
+   ],
+   "a": 0,
+   "e": "Il culmine à environ 8 849 mètres, entre le Népal et la Chine. L'Himalaya s'élève parce que l'Inde pousse contre l'Asie. Cette barrière a longtemps limité les échanges et les guerres entre les deux géants."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+   "o": [
+    "Les Pyrénées",
+    "Les Alpes",
+    "Le Jura",
+    "Les Vosges",
+    "Le Massif central",
+    "Les Carpates",
+    "Les Andes",
+    "Les Apennins"
+   ],
+   "a": 0,
+   "e": "Une montagne est une frontière pratique, car peu d'endroits permettent de passer. Celle-ci est fixée par un traité en 1659. Elle n'a pourtant jamais tout arrêté : des langues comme le basque et le catalan vivent des deux côtés."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Quel océan sépare l'Europe de l'Amérique ?",
+   "o": [
+    "L'Atlantique",
+    "Le Pacifique",
+    "L'océan Indien",
+    "L'Arctique",
+    "L'océan Austral",
+    "La Méditerranée",
+    "La mer Noire",
+    "La mer Rouge"
+   ],
+   "a": 0,
+   "e": "Pendant longtemps, il a protégé les États-Unis des guerres européennes. Il est aussi devenu l'une des routes les plus importantes du commerce. Aujourd'hui, l'essentiel d'internet entre les deux continents passe par des câbles posés au fond."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Quel grand désert occupe le nord de l'Afrique ?",
+   "o": [
+    "Le Sahara",
+    "Le Gobi",
+    "Le Kalahari",
+    "L'Atacama",
+    "Le Namib",
+    "Le Néguev",
+    "La Mongolie",
+    "La Patagonie"
+   ],
+   "a": 0,
+   "e": "Il est presque aussi grand que les États-Unis. Des caravanes de chameaux y échangeaient autrefois du sel contre de l'or. Il y a environ 8 000 ans, il était bien plus vert, avec des lacs et des troupeaux."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Pourquoi le Japon subit-il autant de séismes ?",
+   "o": [
+    "Il est au contact de plusieurs plaques",
+    "Il est trop peuplé",
+    "Il est entouré de glace",
+    "Ses villes sont trop hautes",
+    "Il est proche de l'équateur",
+    "Ses mines sont profondes",
+    "Il est très plat",
+    "Il possède les mines les plus profondes du monde"
+   ],
+   "a": 0,
+   "e": "Quatre plaques se rencontrent dans la région. Le pays a donc développé des bâtiments capables de se balancer et des exercices dès l'école. Le même séisme fait souvent bien plus de morts dans un pays pauvre mal préparé."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Quelle île-continent se trouve entre l'océan Indien et le Pacifique ?",
+   "o": [
+    "L'Australie",
+    "Madagascar",
+    "Le Groenland",
+    "L'Islande",
+    "Cuba",
+    "Le Sri Lanka",
+    "Bornéo",
+    "La Nouvelle-Guinée"
+   ],
+   "a": 0,
+   "e": "Son isolement explique ses animaux uniques, comme le kangourou. Le centre est si sec que la grande majorité des habitants vit près des côtes. Elle vend surtout des minerais, en particulier à la Chine."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Qu'est-ce qu'un archipel ?",
+   "o": [
+    "Un groupe d'îles",
+    "Un grand désert",
+    "Une vallée étroite",
+    "Un volcan éteint",
+    "Un lac salé",
+    "Une forêt froide",
+    "Une plaine fertile",
+    "Un port abrité"
+   ],
+   "a": 0,
+   "e": "L'Indonésie en compte plus de 17 000, le Japon et les Philippines plusieurs milliers. Gouverner un tel pays est difficile, car il faut relier des peuples éloignés. En échange, on contrôle d'immenses zones de mer."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Quelle mer borde à la fois la France, l'Italie, l'Algérie et la Turquie ?",
+   "o": [
+    "La Méditerranée",
+    "La mer du Nord",
+    "La Baltique",
+    "La mer Rouge",
+    "La Manche",
+    "La mer Caspienne",
+    "La mer de Chine",
+    "La mer des Caraïbes"
+   ],
+   "a": 0,
+   "e": "Les Romains l'appelaient « notre mer », car ils en contrôlaient toutes les rives. Presque fermée, elle a servi de route aux marchands, aux religions et aux armées. Elle est aussi devenue une route migratoire très meurtrière."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Pourquoi vit-il si peu de monde en Antarctique ?",
+   "o": [
+    "Il y fait beaucoup trop froid",
+    "Le sol est trop chaud",
+    "L'accès est payant",
+    "Il y a trop de villes",
+    "Les animaux sont dangereux",
+    "Les loyers sont chers",
+    "La pluie est constante",
+    "Il appartient à un roi"
+   ],
+   "a": 0,
+   "e": "Seuls des scientifiques et du personnel y séjournent. Un traité de 1959 en fait un continent réservé à la paix et à la science. C'est un rare exemple de territoire où les pays ont mis leurs revendications en pause."
+  },
+  {
+   "t": "geocachee",
+   "d": 1,
+   "q": "Pourquoi la plupart des marchandises voyagent-elles par bateau ?",
+   "o": [
+    "C'est le moyen le moins cher",
+    "C'est le plus rapide",
+    "C'est le plus joli",
+    "Les avions sont interdits",
+    "Les routes sont fermées",
+    "Les ports sont gratuits",
+    "Les camions sont trop petits pour rouler",
+    "La mer appartient à tous"
+   ],
+   "a": 0,
+   "e": "Un seul porte-conteneurs peut porter plus de 20 000 boîtes. Transporter un tee-shirt d'Asie en Europe ne coûte souvent que quelques centimes. C'est ce qui a permis de fabriquer si loin ce que nous portons."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Pourquoi l'Angleterre a-t-elle été si rarement envahie depuis 1066 ?",
+   "o": [
+    "C'est une île protégée par la mer",
+    "Elle n'avait pas d'ennemis",
+    "Ses villes étaient cachées",
+    "Elle payait ses voisins",
+    "Son climat est trop chaud",
+    "Elle avait trop de montagnes",
+    "Elle était trop pauvre",
+    "Elle avait signé la paix avec toute l'Europe"
+   ],
+   "a": 0,
+   "e": "Napoléon puis Hitler ont dû renoncer à traverser la Manche. Protégée, elle a pu garder une petite armée et investir dans une énorme marine. Cette flotte l'a aidée à bâtir un empire mondial."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Comment la Russie a-t-elle souvent été sauvée des invasions venues de l'ouest ?",
+   "o": [
+    "Par l'immensité du pays et l'hiver",
+    "Par des montagnes infranchissables",
+    "Par un mur géant",
+    "Par des îles fortifiées",
+    "Par un désert brûlant",
+    "Par une mer intérieure",
+    "Par des volcans",
+    "Par des forêts tropicales"
+   ],
+   "a": 0,
+   "e": "Napoléon en 1812 et Hitler en 1941 se sont épuisés loin de leurs bases. Mais la plaine qui s'étend vers l'ouest reste facile à traverser. Beaucoup y voient une raison de l'obsession russe pour ses voisins."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Qu'est-ce qu'un delta ?",
+   "o": [
+    "L'endroit où un fleuve se divise avant la mer",
+    "La source d'une rivière",
+    "Le sommet d'une montagne",
+    "Un lac artificiel",
+    "Une cascade très haute",
+    "Un désert de sel",
+    "Un port creusé",
+    "Un bras de mer qui sépare deux grandes îles voisines"
+   ],
+   "a": 0,
+   "e": "Le fleuve y dépose de la boue, ce qui donne des terres très fertiles. Des millions de personnes y vivent, comme au Bangladesh ou en Égypte. Très basses, ces zones sont les premières menacées par la montée des mers."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Pourquoi le climat de Londres est-il plus doux que celui de villes canadiennes à la même latitude ?",
+   "o": [
+    "L'océan et ses courants la réchauffent",
+    "Elle est plus proche de l'équateur",
+    "Elle est en altitude",
+    "Ses usines chauffent l'air",
+    "Le Soleil y est plus près",
+    "Elle est entourée de désert",
+    "Il y a plus d'habitants",
+    "Elle est chauffée par des sources d'eau souterraines"
+   ],
+   "a": 0,
+   "e": "L'Atlantique garde la chaleur et les vents d'ouest l'apportent sur l'Europe. L'intérieur d'un continent, lui, se refroidit vite. La latitude ne suffit donc pas à expliquer un climat."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Quel passage artificiel relie l'Atlantique au Pacifique en Amérique centrale ?",
+   "o": [
+    "Le canal de Panama",
+    "Le canal de Suez",
+    "Le détroit d'Ormuz",
+    "Le détroit de Gibraltar",
+    "Le canal de Kiel",
+    "Le Bosphore",
+    "Le détroit de Malacca",
+    "Le cap Horn"
+   ],
+   "a": 0,
+   "e": "Ouvert en 1914, il évite de contourner toute l'Amérique du Sud. Les bateaux y montent et descendent grâce à des écluses remplies d'eau douce. Quand la pluie manque, comme en 2023, il faut réduire le nombre de passages."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Pourquoi beaucoup de frontières africaines sont-elles toutes droites ?",
+   "o": [
+    "Des Européens les ont tracées sur des cartes",
+    "Le sol y est plat",
+    "Elles suivent des rivières",
+    "Elles ont été votées",
+    "Elles suivent des routes",
+    "Les animaux les ont formées",
+    "Elles suivent l'équateur",
+    "Des rois africains les avaient choisies au Moyen Âge"
+   ],
+   "a": 0,
+   "e": "Au XIXe siècle, les puissances coloniales se partagent le continent sans demander aux habitants. Des peuples sont coupés en deux, d'autres réunis malgré eux. Après l'indépendance, les États ont gardé ces lignes pour éviter des guerres sans fin."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Pourquoi cultive-t-on souvent en terrasses sur les pentes ?",
+   "o": [
+    "Pour retenir l'eau et la terre",
+    "Pour avoir plus de vent",
+    "Pour éloigner les voisins",
+    "Pour faire joli",
+    "Pour garder la neige",
+    "Pour pêcher",
+    "Pour attirer les oiseaux",
+    "Pour empêcher les animaux de descendre"
+   ],
+   "a": 0,
+   "e": "Sans ces marches, la pluie emporterait la terre fertile vers la vallée. On en trouve au Pérou, en Chine, aux Philippines ou dans les Cévennes. Des peuples éloignés ont trouvé la même solution au même problème."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Quel détroit sépare l'Espagne du Maroc ?",
+   "o": [
+    "Gibraltar",
+    "Ormuz",
+    "Malacca",
+    "Béring",
+    "Le Bosphore",
+    "Magellan",
+    "Messine",
+    "Bab el-Mandeb"
+   ],
+   "a": 0,
+   "e": "Il ne fait qu'environ 14 km de large au plus étroit. C'est la seule porte naturelle entre l'Atlantique et la Méditerranée. Le Royaume-Uni garde d'ailleurs un petit territoire à cet endroit depuis 1713."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Pourquoi les volcans attirent-ils des habitants malgré le danger ?",
+   "o": [
+    "Leurs sols sont très fertiles",
+    "Leur fumée est saine",
+    "Les maisons y sont gratuites",
+    "L'air y est plus frais",
+    "Les éruptions sont annoncées un an avant",
+    "Il n'y pleut jamais",
+    "On y trouve du charbon",
+    "Les routes y sont meilleures"
+   ],
+   "a": 0,
+   "e": "Les cendres apportent des minéraux qui nourrissent les plantes. Autour du Vésuve ou à Java, des millions de personnes vivent donc à risque. On accepte souvent un danger rare en échange d'un avantage quotidien."
+  },
+  {
+   "t": "geocachee",
+   "d": 2,
+   "q": "Pourquoi la ville de Venise a-t-elle été bâtie sur l'eau ?",
+   "o": [
+    "Pour se protéger des envahisseurs",
+    "Pour attirer les touristes",
+    "Pour pêcher la baleine",
+    "Pour éviter les impôts du pape",
+    "Pour fuir la neige",
+    "Pour se rapprocher de Rome",
+    "Pour exploiter le pétrole",
+    "Pour cultiver du riz"
+   ],
+   "a": 0,
+   "e": "À la chute de Rome, des habitants se réfugient dans la lagune, difficile à attaquer. Sans champs, ils se tournent vers le commerce et deviennent très riches. Une contrainte géographique a ainsi créé une puissance maritime."
+  }
+ ]
+}

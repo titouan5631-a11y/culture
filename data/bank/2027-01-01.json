@@ -2,7 +2,7 @@
  "qs": [
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Elle a étudié deux siècles de données : souvent, l'école s'étend après des révoltes qui ont effrayé les élites. Dès le XVIIIe siècle, la Prusse, une monarchie absolue, rend l'école obligatoire. On y apprend à lire, mais aussi à respecter l'ordre et la loi. D'autres chercheurs insistent plutôt sur l'industrie, la religion ou le besoin d'une langue commune. Et l'effet a pu échapper au pouvoir : un peuple qui lit peut aussi lire des journaux d'opposition. Un outil créé pour contrôler peut finir par libérer.",
    "o": [
     "Former un peuple obéissant et calme",
@@ -19,7 +19,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Goldin parle de métiers « gourmands » : dans la finance ou le droit, quelqu'un qui travaille 60 heures, soirs compris, gagne bien plus que le double de celui qui en fait 30. Quand un enfant arrive, un couple a donc intérêt à ce qu'un seul prenne ce type de poste, et c'est le plus souvent l'homme. La discrimination existe aussi, mais elle n'explique pas tout. En pharmacie, où les collègues peuvent se remplacer facilement, l'écart est devenu faible. L'organisation du travail crée parfois plus d'inégalité que les préjugés.",
    "o": [
     "Les postes toujours disponibles sont surpayés",
@@ -36,7 +36,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "On appelle cela la paresse sociale. À la fin du XIXe siècle, l'ingénieur français Max Ringelmann mesure la force d'hommes qui tirent ensemble sur une corde : plus ils sont nombreux, moins chacun tire. Une partie vient de la mauvaise coordination, l'autre d'une baisse de motivation. L'effet diminue si chaque part est identifiable ou si la tâche compte vraiment pour le groupe. C'est pour cela qu'un bon chef de projet donne à chacun une mission précise avec son nom dessus.",
    "o": [
     "L'effort de chacun se voit moins",
@@ -53,7 +53,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Le premier test suivait surtout des enfants d'une école liée à l'université de Stanford. Avec un groupe plus varié, le lien est deux fois plus faible. Il perd encore environ deux tiers quand on compare des enfants de familles et de niveaux semblables. Attendre est aussi plus raisonnable si, chez toi, les promesses sont tenues et le frigo plein. La volonté n'est donc pas seulement un trait personnel. Avant de dire qu'une qualité cause la réussite, demande-toi ce qui a produit cette qualité.",
    "o": [
     "Le lien fond si l'on tient compte du milieu familial",
@@ -70,7 +70,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Sans elle, un gouvernement pourrait faire arrêter quelques opposants juste avant un vote serré. L'idée vient en partie d'Angleterre : en 1642, le roi Charles Ier entre au Parlement avec des soldats pour arrêter cinq députés, et la guerre civile éclate la même année. En France, la protection ne dispense pas d'être jugé : l'assemblée peut lever la mesure. Le risque inverse existe, car des élus corrompus s'en servent parfois comme bouclier. Une protection utile au système peut toujours être détournée par une personne.",
    "o": [
     "À empêcher le pouvoir d'écarter un opposant",
@@ -87,7 +87,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Kuran parle de « falsification des préférences » : par peur, on applaudit un régime qu'on déteste. Chacun croit alors être presque seul à le détester. Quand quelques courageux manifestent sans être écrasés, les suivants osent, puis d'autres encore, et tout bascule. Même les opposants sont surpris, car personne ne connaît la vraie taille de la colère. Un silence général ne prouve donc pas l'adhésion. Cela vaut aussi dans une entreprise ou une classe où personne n'ose critiquer.",
    "o": [
     "Chacun cachait en public ce qu'il pensait",
@@ -104,7 +104,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Baisser les taux juste avant une élection crée un petit boom, et la facture, l'inflation, arrive plus tard. Si tout le monde s'attend à cette triche, salaires et prix montent d'avance. Confier les taux à des gens qui ne se font pas élire rend la promesse de prix stables plus crédible. Dans les années 1970, Nixon a fait pression sur la banque centrale américaine, et beaucoup d'économistes y voient une cause de l'inflation. Critique sérieuse : des experts non élus décident alors de choses qui touchent l'emploi de tous.",
    "o": [
     "Il serait tenté de relancer l'économie avant un vote",
@@ -121,7 +121,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Après les faillites des années 1930, une règle appelée « Regulation Q » limite les intérêts pour éviter une course risquée entre banques. Mais la concurrence interdite par le prix réapparaît ailleurs : cadeaux, agences à chaque coin de rue. Quand l'inflation grimpe, l'épargne perd de la valeur, et les clients partent vers des fonds non soumis au plafond. Les limites sont presque toutes supprimées entre 1980 et 1986. Bloquer un prix ne supprime pas la concurrence, ça la déplace.",
    "o": [
     "La loi plafonnait les intérêts sur l'épargne",
@@ -138,7 +138,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Le propriétaire paierait des milliers d'euros, et le locataire empocherait les économies. Le locataire, lui, ne va pas investir dans un logement qu'il quittera. Résultat : un chantier utile pour la société ne se fait pas. Les économistes parlent d'incitations mal partagées. C'est une des raisons pour lesquelles des États imposent des normes, comme l'interdiction de louer les pires logements. Dans tout problème bloqué, cherche qui paie et qui gagne : si ce ne sont pas les mêmes, tu as souvent l'explication.",
    "o": [
     "Celui qui paierait n'est pas celui qui économiserait",
@@ -155,7 +155,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "Un sous-marin a besoin d'un réacteur compact, donc la marine finance l'eau sous pression. Quand le marché civil s'ouvre, cette technique a des années d'avance : ingénieurs formés, usines prêtes, pannes déjà connues. Chaque nouvelle centrale renforce l'écart. Cowan pense que d'autres modèles étaient peut-être meilleurs pour produire du courant, ce que des spécialistes contestent. On parle de verrouillage technologique. Une technique peut donc gagner parce qu'elle est partie la première, et pas parce qu'elle est la meilleure.",
    "o": [
     "Du choix de la marine américaine pour ses sous-marins",
@@ -172,7 +172,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "La température baisse d'environ 6 °C tous les 1 000 mètres. Sous les tropiques, l'altitude offre donc un climat proche du printemps, et le moustique du paludisme s'y développe mal. Les sols volcaniques y sont parfois très riches. Des empires puissants y sont nés, comme ceux des Aztèques ou des Incas. Le revers, c'est l'isolement : transporter quoi que ce soit jusqu'à la côte coûte cher. Une carte du relief ne se lit donc pas pareil partout : en Europe on fuit la montagne, ailleurs on s'y réfugie.",
    "o": [
     "Le climat y est plus doux et le paludisme plus rare",
@@ -189,7 +189,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Les Britanniques ont tracé deux lignes : une droite en 1899, puis une autre en 1902 pour suivre les pâturages des tribus. Le Soudan défend la seconde, l'Égypte la première, car chacun veut le triangle de Halaïb, plus grand et au bord de la mer Rouge. Or la ligne qui donne Halaïb à un pays donne Bir Tawil à l'autre. Accepter le désert, ce serait reconnaître la mauvaise carte. En droit, réclamer une chose peut coûter bien plus que s'en passer, et le silence devient une stratégie.",
    "o": [
     "Le réclamer ferait perdre un territoire bien plus utile",
@@ -206,7 +206,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Derrière un mur, quelques dizaines de défenseurs peuvent tenir face à des centaines d'hommes. Attendre que les réserves s'épuisent est donc plus sûr. Mais le siège use aussi l'attaquant : il faut nourrir toute une armée au même endroit, et les maladies s'y répandent. C'est une course entre deux estomacs. Voilà pourquoi beaucoup de sièges finissent par un accord, avec la vie sauve contre les clés. Dans un conflit, le temps est une arme, et elle sert celui qui peut attendre le plus longtemps.",
    "o": [
     "La faim coûte moins d'hommes qu'un assaut",
@@ -223,7 +223,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "Un État envoie au front des hommes de groupes qu'il discrimine ou réprime. Ces soldats ont peu de raisons de mourir pour lui : ils désertent plus, et les unités se font moins confiance. L'armée doit alors menacer ses propres troupes pour les faire avancer. Selon Lyall, plus l'inégalité est forte, plus les pertes et les désertions augmentent. D'autres chercheurs donnent plus de poids au matériel ou à l'entraînement. Mais l'idée compte : une injustice en temps de paix peut devenir une faiblesse militaire.",
    "o": [
     "Maltraiter avant la guerre une partie de son peuple",
@@ -240,7 +240,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Sans secret, un malade pourrait cacher une infection, une drogue ou une blessure, et se soigner trop tard. Toute la société y perdrait, surtout face à une maladie contagieuse. Le secret ne protège donc pas seulement une personne, il protège la confiance dans un métier. C'est la même logique pour l'avocat. Il existe des exceptions, par exemple pour signaler des violences sur un enfant. Le droit accepte parfois de perdre une information pour garder un bien plus précieux, la confiance.",
    "o": [
     "Que chacun ose se faire soigner et dire la vérité",
@@ -257,7 +257,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "Elle n'avait rien acheté, donc aucun contrat ne la liait à personne. Avant, cela suffisait souvent à bloquer sa demande. Les juges posent alors une règle : tu dois faire attention à ceux que ton action peut raisonnablement toucher, même inconnus. On n'a d'ailleurs jamais prouvé devant un tribunal que l'escargot existait, car l'affaire s'est réglée à l'amiable. Ce principe de négligence s'est répandu du Canada à l'Inde. Avec la production de masse, le fabricant est loin du client : le droit a dû recréer le lien.",
    "o": [
     "On peut devoir réparation sans aucun contrat",
@@ -274,7 +274,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Dans les années 1930, la radio américaine vit de la publicité. Des fabricants comme Procter & Gamble veulent parler aux femmes au foyer, présentes en journée. Ils paient donc, et parfois produisent, des feuilletons sans fin qui font revenir chaque jour. L'horaire, le public visé et le suspense viennent du besoin de vendre de la lessive. Le contenu d'un média s'explique souvent par celui qui le paie. Aujourd'hui encore, la durée d'une vidéo en ligne dépend en partie des règles de rémunération des plateformes.",
    "o": [
     "Des marques de lessive finançaient ces émissions",
@@ -291,7 +291,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "Certaines personnes suivent beaucoup la politique et en parlent autour d'elles : Lazarsfeld les appelle des leaders d'opinion. Le message passe donc en deux temps, du média vers eux, puis vers leurs amis, qui leur font confiance. Des études suivantes ont nuancé : beaucoup d'informations arrivent aussi directement, et les leaders s'influencent entre eux. L'idée a pourtant changé la publicité et les campagnes. Le marketing d'influence repose dessus : on paie moins une audience qu'une relation de confiance.",
    "o": [
     "Par des proches plus informés, qui relaient les médias",
@@ -308,7 +308,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Le calendrier de Jules César était un peu trop long et prenait du retard sur les saisons. En 1582, le pape Grégoire XIII le corrige en supprimant dix jours. Mais l'ordre vient de Rome : les protestants traînent, l'Angleterre attend 1752, et l'Église russe refuse. Pour elle, c'est donc bien le 25 décembre, mais dans l'ancien calendrier, décalé de treize jours aujourd'hui. D'autres Églises orthodoxes, comme celle de Grèce, fêtent Noël le 25. Même la mesure du temps est une question d'autorité.",
    "o": [
     "Elle n'a pas suivi la réforme du calendrier de 1582",
@@ -325,7 +325,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Dans une société de castes, avec qui tu manges montre ton rang, et partager un plat avec quelqu'un jugé inférieur est vu comme une souillure. S'asseoir au même niveau et recevoir la même nourriture attaque donc la hiérarchie dans un geste quotidien. Les gourous sikhs en font une institution. Dans les faits, des différences de caste ont survécu chez certains sikhs. Mais la leçon est large : une idée abstraite comme l'égalité s'installe mieux quand on la transforme en rituel concret.",
    "o": [
     "La séparation entre les castes pendant les repas",
@@ -342,7 +342,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Depuis 1878, il interdit les réunions et les journaux socialistes, mais le parti continue d'attirer des voix. Il ajoute donc la carotte au bâton : si l'État protège l'ouvrier, pourquoi faire la révolution ? Suivent l'assurance accidents et les retraites. Le calcul échoue à moitié, car les socialistes deviennent le premier parti au Parlement en 1912. Mais le modèle, financé par les cotisations, a inspiré beaucoup de pays. Des droits sociaux naissent parfois de la peur des puissants, pas seulement de leur générosité.",
    "o": [
     "Détourner les ouvriers du parti socialiste",
@@ -359,7 +359,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Quand l'URSS peut frapper l'Amérique, la promesse américaine devient moins crédible : qui risquerait sa propre ville pour celle d'un allié ? De Gaulle en conclut que la France doit pouvoir riposter seule. La première bombe française avait explosé en 1960. Le Royaume-Uni et l'Allemagne de l'Ouest ont choisi de rester plus dépendants de Washington. La question n'a jamais disparu, et elle se pose aussi au Japon ou en Corée du Sud. Une alliance ne vaut que ce que l'adversaire croit qu'elle vaut.",
    "o": [
     "Construire une force nucléaire française",
@@ -376,7 +376,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "D'habitude, un magasin baisse ses prix pour voler des clients au voisin. Mais si le voisin s'aligne automatiquement, la baisse ne rapporte plus rien. Chacun garde donc ses prix, sans même se parler : l'effet ressemble à une entente. L'économiste Steven Salop l'a montré en 1986, et une étude sur des supermarchés américains est allée dans ce sens. D'autres travaux trouvent au contraire des cas où la garantie attise la concurrence. Une promesse faite au client peut aussi être un message envoyé aux rivaux.",
    "o": [
     "Un rival qui baisse ses prix ne gagne plus de clients",
@@ -393,7 +393,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Chez la plupart des humains, l'enzyme qui digère le sucre du lait diminue après l'enfance. Une mutation la garde active, et elle s'est répandue très vite là où l'on élevait des vaches. D'autres mutations ont eu le même effet en Afrique de l'Est ou au Moyen-Orient. Une étude de 2022 précise que l'avantage aurait surtout joué pendant les famines et les épidémies, quand mal digérer le lait pouvait tuer. Notre culture peut donc modifier nos gènes : c'est l'élevage qui a changé le corps, et pas l'inverse.",
    "o": [
     "Une mutation favorisée chez des peuples d'éleveurs",
@@ -410,7 +410,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Un grand tableau demande des mois de travail et des pigments chers : on peint donc ce qu'un client commande. L'Église a des murs à décorer et un message à transmettre à des fidèles qui lisent peu. Aux Pays-Bas protestants du XVIIe siècle, les temples se vident d'images et des bourgeois achètent pour leur maison. Les sujets changent aussitôt : paysages, repas, bouquets, scènes de rue. Pour comprendre l'art d'une époque, demande d'abord qui payait. La question marche aussi pour le cinéma ou les séries.",
    "o": [
     "L'Église commandait et payait beaucoup d'œuvres",

@@ -4,7 +4,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "Le pot-de-vin est petit, mais il fausse la décision. Ce n'est plus la meilleure entreprise qui gagne, c'est la plus généreuse, et elle récupère sa mise en gonflant la facture ou en rognant sur le béton. Des projets inutiles sont même choisis parce qu'ils rapportent des commissions. Les entreprises honnêtes finissent par ne plus essayer. Le vrai coût de la corruption est donc surtout invisible : ce sont les bons choix qui n'ont pas été faits.",
      "o": [
       "Le pont sera plus cher ou moins solide",
@@ -20,7 +20,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "En 1951, des policiers participent au vol d'une cargaison d'opium. La police ne pouvait pas enquêter correctement sur elle-même, donc un bureau séparé naît en 1952. À partir de 1960, il reçoit des pouvoirs bien plus forts, et il a enquêté jusque sur des ministres. De bons salaires publics ont ensuite aidé. Limite importante : ce bureau dépend du Premier ministre, et Singapour restreint l'opposition et la presse. Celui qui contrôle doit être hors d'atteinte de celui qui est contrôlé.",
      "o": [
       "Un bureau d'enquête indépendant de la police",
@@ -36,7 +36,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "C'est presque une expérience parfaite : même ville, même impunité, seule l'origine change. Les habitudes voyagent donc avec les gens, et des diplomates de pays peu corrompus n'ont aucune amende impayée. Mais en 2002, la ville peut enfin retirer les plaques des mauvais payeurs, et les infractions chutent d'environ 98 %. Les deux explications sont donc vraies en même temps : la culture compte, et la sanction compte encore plus vite. Attention à ne pas juger une personne d'après une moyenne.",
      "o": [
       "Ceux de pays corrompus en accumulent bien plus",
@@ -52,7 +52,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Benjamin Olken fait creuser les routes par des ingénieurs pour comparer les matériaux utilisés et les factures. Quand le risque d'audit passe de 4 % à 100 %, l'argent manquant baisse d'environ 8 points. Les réunions de village ont bien moins d'effet : chacun surveille son propre salaire, mais presque personne ne vérifie le gravier, qui concerne tout le monde. La participation citoyenne ne suffit donc pas toujours. Un bien commun est mal surveillé quand chacun compte sur les autres pour le faire.",
      "o": [
       "Annoncer que chaque chantier sera contrôlé par l'État",
@@ -68,7 +68,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Chaque barrage peut bloquer le trajet, comme un petit monopole. Avec beaucoup de barrages, chacun se limite, sinon le voyage ne vaut plus le coup. Quand leur nombre baisse, les autres récupèrent une partie de la place libérée. Benjamin Olken et Patrick Barron ont vérifié cela en montant dans les camions, sur 304 trajets et plus de 6 000 paiements illégaux. Le total payé diminue, mais moins que prévu. Même un racket suit donc une logique de marché, et supprimer la moitié des corrompus ne supprime pas la moitié de la corruption.",
      "o": [
       "Ils demandent plus à chaque camion",
@@ -90,7 +90,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "Le courant ne disparaît pas : il passe aussitôt par les autres chemins. S'ils étaient déjà presque pleins, ils surchauffent ou se coupent par sécurité, et reportent à leur tour la charge. C'est une cascade, comme des dominos. Les opérateurs suivent donc une règle : le réseau doit toujours pouvoir survivre à la perte d'un élément. Les banques ont le même problème, quand la chute de l'une fragilise les autres. Ce qui relie et rend efficace en temps normal propage aussi les pannes.",
      "o": [
       "Le courant se reporte sur d'autres lignes, qui saturent",
@@ -106,7 +106,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Si la demande dépasse l'offre, la fréquence du réseau baisse, et sous un certain seuil les centrales se déconnectent pour se protéger. Il manque alors encore plus de courant, et tout peut tomber en quelques secondes. Couper deux heures des zones choisies, en épargnant les hôpitaux, est donc un moindre mal. L'Afrique du Sud l'a fait pendant des années, avec un coût énorme pour son économie. C'est un raisonnement de pompier : on sacrifie une petite partie pour garder le reste.",
      "o": [
       "Pour éviter que tout le réseau ne s'effondre",
@@ -122,7 +122,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Un bug avait figé les alarmes de l'entreprise FirstEnergy. Ses opérateurs voyaient des écrans rassurants et répondaient que tout allait bien, alors que les lignes tombaient l'une après l'autre. L'enquête accuse aussi l'élagage négligé et le manque de coordination entre réseaux. Après cela, les règles de fiabilité sont devenues obligatoires aux États-Unis. Une alarme cassée est pire que pas d'alarme : elle donne confiance. Devant un silence, demande-toi si tout va bien ou si le capteur est mort.",
      "o": [
       "Le système d'alarme était en panne sans qu'on le sache",
@@ -138,7 +138,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "La ligne passe au-dessus du fleuve Ems, et on l'éteint pour qu'un grand navire sorte du chantier sans danger. C'était une opération habituelle, mais elle a été avancée sans refaire tous les calculs. Le courant s'est reporté, d'autres lignes ont lâché, et le réseau européen s'est coupé en trois morceaux. À l'ouest, il manquait du courant, donc des coupures automatiques ont sauvé l'ensemble. L'interconnexion fait de chaque pays le secours de l'autre, mais aussi la victime possible de ses erreurs.",
      "o": [
       "Ouvrir une ligne pour laisser passer un paquebot",
@@ -154,7 +154,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Il faut du courant pour faire du courant : une centrale à gaz ou nucléaire a besoin de pompes et de ventilateurs avant de produire. Un barrage équipé ouvre ses vannes avec une batterie ou un petit moteur, et la gravité fait le reste. Il réveille ensuite une centrale voisine, et l'on forme des îlots qu'on relie un par un. Ce « démarrage à froid » a servi en Espagne et au Portugal en avril 2025. Pour juger un système, ne demande pas seulement s'il marche, mais s'il sait repartir de zéro.",
      "o": [
       "Ils redémarrent presque sans courant extérieur",

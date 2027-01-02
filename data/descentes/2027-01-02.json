@@ -4,7 +4,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "Dans une société où l'enfer fait vraiment peur, cette promesse compte énormément. L'appel répond aussi à une demande d'aide de l'empereur byzantin, menacé par les Turcs. Le pape y gagne de l'autorité : c'est lui, et non un roi, qui met l'Europe en mouvement. On a longtemps dit que les croisés partaient pour s'enrichir. Des historiens comme Jonathan Riley-Smith ont montré que beaucoup se ruinaient pour ce voyage. Les motifs religieux et matériels se mêlaient souvent.",
      "o": [
       "Le pardon de leurs péchés",
@@ -20,7 +20,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "L'empire des Turcs seldjoukides se déchire entre héritiers, et un califat rival règne au Caire. Chaque prince croit d'abord à un problème du voisin. La prise de la ville s'accompagne d'un massacre d'habitants musulmans et juifs, dont le souvenir reste vif. La situation s'inverse au XIIe siècle : des chefs comme Nur ad-Din, puis Saladin, unissent la région et reprennent Jérusalem en 1187. Une conquête facile en dit souvent plus sur la division des vaincus que sur la force du vainqueur.",
      "o": [
       "Les pouvoirs musulmans sont divisés et rivaux",
@@ -36,7 +36,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "L'ordre a des maisons fortifiées d'un bout à l'autre du voyage et une réputation d'honnêteté. Un document suffit donc à remplacer un sac de pièces. Les Templiers finissent par gérer l'argent de rois, et le trésor du roi de France est gardé dans leur maison de Paris. Cette puissance les perd : très endetté, Philippe le Bel les fait arrêter en 1307. Prêter aux puissants rapporte beaucoup, mais un roi peut toujours changer les règles.",
      "o": [
       "Il dépose chez eux en Europe et retire en Orient",
@@ -52,7 +52,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Venise avait construit des navires pour plus de 30 000 hommes, mais un tiers environ se présente et ne peut pas tout payer. Les croisés prennent alors une ville rivale pour les Vénitiens. Puis un prince byzantin leur promet une fortune s'ils lui rendent le trône. Une fois empereur, il ne peut pas tenir parole, et tout finit en pillage, alors que le pape avait interdit d'attaquer des chrétiens. Les historiens débattent encore : plan prévu ou suite d'accidents. Byzance, elle, ne s'en remettra jamais vraiment.",
      "o": [
       "Une dette envers Venise, puis la promesse d'un prince",
@@ -68,7 +68,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Pour financer leur départ, des nobles vendent des terres, et certains ne reviennent pas. Les rois ont moins de rivaux et apprennent à lever des impôts pour la croisade. Le commerce avec l'Orient grandit aussi et nourrit les villes. Ce serait donc une étape vers l'État moderne, des siècles avant la date habituelle. C'est une corrélation, même si les auteurs tiennent compte de la richesse et de la religion de départ. Une expédition qui échoue au loin peut transformer ceux qui sont restés.",
      "o": [
       "Des États plus stables et davantage de villes",
@@ -90,7 +90,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "L'eau passe d'abord chez lui : un barrage, une usine ou de grands champs irrigués changent ce qui arrive plus bas. Le pays d'en bas dépend donc de décisions prises ailleurs. Mais la position ne fait pas tout. Longtemps, l'Égypte, tout en bas du Nil, a imposé ses conditions grâce à son poids militaire et à des traités de l'époque coloniale. Environ 300 bassins sont partagés entre plusieurs pays. La géographie donne un atout, mais la puissance décide si on peut s'en servir.",
      "o": [
       "Il peut retenir ou salir l'eau avant l'autre",
@@ -106,7 +106,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Beaucoup de fleuves débordent quelques semaines, puis deviennent maigres pendant des mois. Un grand lac garde le trop-plein et le relâche plus tard : moins d'inondations, plus d'eau en saison sèche, et des centrales qui tournent mieux en aval. Il y a un prix : de l'eau s'évapore, la boue fertile reste coincée et le remplissage du lac peut priver le voisin pendant des années. Tout dépend donc de qui décide des lâchers. Un même barrage peut être une arme ou un outil commun.",
      "o": [
       "Il étale l'eau des crues sur toute l'année",
@@ -122,7 +122,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Environ deux tiers de ces échanges sont des accords ou des gestes de coopération, et les violences armées sont très rares. Se battre pour un fleuve rapporte peu : il continue de couler, et il faudra toujours s'entendre. Le danger augmente surtout quand un pays change vite les choses, par exemple avec un grand barrage, sans accord ni institution pour en parler. Des chercheurs préviennent que le climat pourrait durcir ces tensions. Ce n'est pas le manque qui crée le conflit, c'est le changement sans règles.",
      "o": [
       "Les pays coopèrent bien plus qu'ils ne s'affrontent",
@@ -138,7 +138,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Partager l'eau d'une même rivière aurait demandé de se faire confiance tous les jours. Séparer évite cela : les rivières de l'est à l'Inde, celles de l'ouest, bien plus abondantes, au Pakistan. La Banque mondiale a servi d'intermédiaire et aidé à financer les canaux. L'accord a tenu malgré plusieurs guerres, ce qui en a fait un modèle. L'Inde l'a pourtant suspendu en 2025, après un attentat. Un bon traité limite les occasions de se disputer, mais il ne remplace pas la volonté politique.",
      "o": [
       "Donner trois rivières à chacun des deux pays",
@@ -154,7 +154,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Au lieu de partager l'eau, on partage ce qu'elle rapporte. Les barrages canadiens régularisent le fleuve, donc les centrales américaines produisent plus, et ce surplus est divisé en deux. N'en ayant pas encore besoin, la Colombie-Britannique vend ses trente premières années pour 254 millions de dollars, qui paient une partie des travaux. Mais des vallées ont été noyées, plus de 2 000 habitants déplacés, et les peuples autochtones n'ont pas été consultés. Pour sortir d'une dispute, cherche à agrandir le gâteau avant de le couper.",
      "o": [
       "La moitié du courant produit en plus en aval",

@@ -1,0 +1,378 @@
+{
+ "qs": [
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Que se passe-t-il en général quand un produit très demandé devient rare ?",
+   "o": [
+    "Son prix monte",
+    "Son prix baisse",
+    "Il devient gratuit",
+    "Il disparaît des lois",
+    "Sa qualité double",
+    "Son prix reste fixe",
+    "Il change de nom",
+    "Il est remboursé"
+   ],
+   "a": 0,
+   "e": "C'est la loi de l'offre et de la demande : plusieurs acheteurs se disputent peu d'objets. Un prix plus haut pousse aussi d'autres producteurs à en fabriquer. Billets de concert, baskets limitées ou pétrole suivent la même logique."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Qu'est-ce qu'un monopole ?",
+   "o": [
+    "Un seul vendeur sur un marché",
+    "Un jeu réservé aux adultes",
+    "Un marché en plein air",
+    "Une vente aux enchères",
+    "Deux entreprises alliées",
+    "Un magasin d'État",
+    "Une monnaie unique",
+    "Un impôt sur le luxe"
+   ],
+   "a": 0,
+   "e": "Sans concurrent, il peut augmenter ses prix ou négliger la qualité. C'est pourquoi des autorités surveillent les grandes entreprises et les fusions. Certains monopoles sont acceptés, car construire deux réseaux de rails côte à côte serait absurde."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Qu'est-ce qu'une exportation ?",
+   "o": [
+    "Un produit vendu à l'étranger",
+    "Un produit acheté à l'étranger",
+    "Un produit jeté",
+    "Un produit en solde",
+    "Un produit loué",
+    "Un produit fabriqué à la maison",
+    "Un produit interdit",
+    "Un produit d'occasion"
+   ],
+   "a": 0,
+   "e": "L'inverse est l'importation. Quand un pays achète plus qu'il ne vend, sa balance commerciale est en déficit : c'est le cas de la France depuis des années. Elle reste pourtant forte dans l'aéronautique, le luxe et le vin."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Quel est le but principal de la publicité ?",
+   "o": [
+    "Donner envie d'acheter",
+    "Informer sans parti pris",
+    "Baisser les prix",
+    "Payer des impôts",
+    "Former les vendeurs",
+    "Protéger la nature",
+    "Tester un produit",
+    "Remplacer les notices"
+   ],
+   "a": 0,
+   "e": "Elle associe souvent un produit à une émotion : liberté, amitié, réussite. On croit ne pas être influencé, mais les marques dépensent des fortunes parce que cela fonctionne. À force de voir un nom, il nous paraît plus fiable."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Comment appelle-t-on l'argent qu'il reste à une entreprise une fois tout payé ?",
+   "o": [
+    "Le bénéfice",
+    "Le chiffre d'affaires",
+    "Le capital",
+    "La facture",
+    "La dette",
+    "Le stock",
+    "La cotisation",
+    "Le salaire"
+   ],
+   "a": 0,
+   "e": "Le chiffre d'affaires, lui, est le total des ventes. Le bénéfice peut servir à investir, à payer des primes ou à verser des dividendes aux actionnaires. Le partage entre ces trois usages est une source classique de conflit."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Que signifie « délocaliser » une usine ?",
+   "o": [
+    "La déplacer dans un autre pays",
+    "La repeindre",
+    "La vendre à l'État",
+    "L'agrandir",
+    "La fermer l'été",
+    "L'automatiser",
+    "La rendre plus propre",
+    "La transformer en entrepôt de livraison"
+   ],
+   "a": 0,
+   "e": "L'entreprise cherche souvent des salaires plus bas ou des clients plus proches. Les prix peuvent baisser, mais des régions entières perdent leurs emplois. Depuis le Covid, certains pays veulent faire revenir des productions jugées vitales."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Pourquoi Amazon, Shein ou Temu peuvent-ils proposer autant de produits ?",
+   "o": [
+    "Ils vendent en ligne dans le monde entier",
+    "Ils ont une boutique par rue",
+    "Ils fabriquent tout eux-mêmes",
+    "Ils refusent les retours",
+    "Ils n'ont aucun employé",
+    "Ils vendent à perte toujours",
+    "Ils ont un seul entrepôt",
+    "Ils obligent leurs clients à acheter par lots"
+   ],
+   "a": 0,
+   "e": "Sans rayons, le catalogue peut être presque infini, et beaucoup d'articles viennent de vendeurs extérieurs. Ce modèle repose sur d'énormes entrepôts et des livraisons rapides. Les critiques portent sur les conditions de travail, la pollution et les produits non conformes."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Qu'est-ce qu'une start-up ?",
+   "o": [
+    "Une jeune entreprise qui vise à grandir vite",
+    "Une vieille usine",
+    "Un magasin de quartier",
+    "Une banque publique",
+    "Un service de l'État",
+    "Une école d'ingénieurs",
+    "Une association sportive",
+    "Une grande entreprise rachetée par ses salariés"
+   ],
+   "a": 0,
+   "e": "Elle cherche une idée qu'on peut vendre à beaucoup de gens sans tout multiplier, comme une application. Des investisseurs acceptent de perdre souvent pour gagner énorme une fois. La grande majorité échoue, même si on entend surtout parler des réussites."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Quel secteur regroupe l'agriculture, la pêche et la forêt ?",
+   "o": [
+    "Le secteur primaire",
+    "Le secteur secondaire",
+    "Le secteur tertiaire",
+    "Le secteur public",
+    "Le secteur bancaire",
+    "Le secteur privé",
+    "Le secteur associatif",
+    "Le secteur numérique"
+   ],
+   "a": 0,
+   "e": "Le secondaire transforme, comme les usines ; le tertiaire rend des services. Quand un pays s'enrichit, les emplois glissent en général du premier vers le troisième. En France, environ trois emplois sur quatre sont aujourd'hui dans les services."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Quel pays est souvent surnommé « l'atelier du monde » ?",
+   "o": [
+    "La Chine",
+    "Le Canada",
+    "L'Australie",
+    "L'Arabie saoudite",
+    "L'Islande",
+    "Le Maroc",
+    "La Grèce",
+    "L'Argentine"
+   ],
+   "a": 0,
+   "e": "À partir de 1978, elle s'ouvre aux entreprises étrangères et offre une main-d'œuvre nombreuse et bon marché. Elle est devenue le premier exportateur mondial. Elle ne fait plus seulement des jouets : elle est en tête pour les batteries ou les panneaux solaires."
+  },
+  {
+   "t": "eco",
+   "d": 1,
+   "q": "Que se passe-t-il quand une entreprise fait faillite ?",
+   "o": [
+    "Elle ne peut plus payer ses dettes",
+    "Elle change de patron",
+    "Elle double ses salaires",
+    "Elle entre en Bourse",
+    "Elle part en vacances",
+    "Elle baisse ses prix",
+    "Elle ouvre un magasin",
+    "Elle distribue ses bénéfices à ses clients"
+   ],
+   "a": 0,
+   "e": "Un tribunal peut essayer de la sauver ou vendre ce qu'elle possède. Ses fournisseurs, non payés, peuvent tomber à leur tour. Même une entreprise qui vend bien peut échouer si l'argent rentre trop tard."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Qu'est-ce qu'un droit de douane ?",
+   "o": [
+    "Une taxe sur les produits importés",
+    "Un passeport pour marchandises",
+    "Une amende de circulation",
+    "Un droit de visite",
+    "Un prix réduit au port",
+    "Un salaire de policier",
+    "Une taxe sur les touristes",
+    "Une aide versée aux entreprises qui exportent"
+   ],
+   "a": 0,
+   "e": "Il rend les produits étrangers plus chers pour protéger les producteurs du pays. Mais ce sont souvent les acheteurs locaux qui paient la différence. Et le pays visé peut répondre de la même façon : c'est une guerre commerciale."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Pourquoi les soldes existent-elles ?",
+   "o": [
+    "Pour vider les stocks avant la nouvelle saison",
+    "Pour remercier les vendeurs",
+    "Pour respecter les vacances",
+    "Pour tester des prix plus hauts",
+    "Pour payer moins de loyer",
+    "Pour aider les usines",
+    "Pour remplacer les caisses",
+    "Pour permettre aux marques de tester de nouveaux prix"
+   ],
+   "a": 0,
+   "e": "Un manteau invendu en mars prend de la place et perd de la valeur. Mieux vaut le vendre moins cher que pas du tout. En France, les dates sont encadrées par la loi, et la vente à perte n'est permise que dans ce type de cas."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Qu'est-ce qu'une récession ?",
+   "o": [
+    "Une période où l'économie recule",
+    "Une hausse des naissances",
+    "Une baisse des impôts",
+    "Un excès de production",
+    "Une grève générale",
+    "Une fête nationale",
+    "Une nouvelle monnaie",
+    "Une ouverture des frontières"
+   ],
+   "a": 0,
+   "e": "On en parle souvent quand la production baisse deux trimestres de suite. Les entreprises vendent moins, embauchent moins, et les ménages dépensent moins : le cercle s'entretient. Les États essaient alors de le casser en dépensant davantage."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Pourquoi les marques de luxe ne baissent-elles presque jamais leurs prix ?",
+   "o": [
+    "Le prix élevé fait partie de l'envie",
+    "La loi l'interdit",
+    "Elles fabriquent trop peu",
+    "Elles n'ont pas de stock",
+    "Leurs clients ignorent les prix",
+    "Leurs usines sont loin",
+    "Elles paient plus de TVA",
+    "Leurs magasins n'ont pas le droit de faire de publicité"
+   ],
+   "a": 0,
+   "e": "Si tout le monde peut l'acheter, l'objet ne distingue plus personne. Une grosse promotion abîmerait donc l'image. L'économiste Veblen avait déjà décrit ces achats faits en partie pour montrer sa richesse."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Comment un service gratuit comme une application de cartes gagne-t-il de l'argent ?",
+   "o": [
+    "Avec la publicité et les données",
+    "Avec les amendes de vitesse",
+    "Avec un impôt spécial",
+    "Avec la vente de routes",
+    "Avec les timbres",
+    "Avec les péages",
+    "Avec les dons de l'armée",
+    "Avec une taxe payée par chaque automobiliste"
+   ],
+   "a": 0,
+   "e": "Des commerces paient pour être plus visibles, et l'entreprise apprend beaucoup sur nos habitudes. L'utilisateur paie donc avec son attention et ses informations. En Europe, le RGPD limite ce que l'on peut faire de ces données."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Qu'est-ce que la dette publique ?",
+   "o": [
+    "L'argent que l'État doit à ses prêteurs",
+    "L'argent volé à l'État",
+    "Les impôts non payés",
+    "Les prêts des familles",
+    "Le salaire des ministres",
+    "Le prix des écoles",
+    "Les pertes des banques",
+    "L'argent que les citoyens doivent au fisc"
+   ],
+   "a": 0,
+   "e": "L'État emprunte quand il dépense plus qu'il ne reçoit. Cela peut être utile pour construire ou traverser une crise. Le problème vient quand les intérêts prennent trop de place et réduisent l'argent pour l'école ou la santé."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Pourquoi les entreprises lancent-elles des robots dans leurs usines ?",
+   "o": [
+    "Pour produire plus vite et à moindre coût",
+    "Pour payer plus d'impôts",
+    "Pour supprimer les clients",
+    "Pour polluer davantage",
+    "Pour occuper l'espace",
+    "Pour respecter les syndicats",
+    "Pour éviter l'électricité",
+    "Pour obtenir le droit de vendre à l'étranger"
+   ],
+   "a": 0,
+   "e": "Des postes répétitifs disparaissent, d'autres se créent pour concevoir et réparer les machines. Mais ce ne sont pas toujours les mêmes personnes ni les mêmes régions. Le bilan global est débattu entre économistes."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Qu'appelle-t-on une franchise, comme beaucoup de McDonald's ?",
+   "o": [
+    "Un commerçant exploite une marque en payant",
+    "Un magasin sans employés",
+    "Un restaurant d'État",
+    "Un prix réduit",
+    "Une marque volée",
+    "Une usine secrète",
+    "Un magasin sans loyer",
+    "Un magasin qui ne paie aucun impôt pendant un an"
+   ],
+   "a": 0,
+   "e": "Le patron local investit son argent et suit des règles strictes. La marque grandit vite sans tout payer et touche une part des ventes, souvent aussi un loyer. Le client, lui, retrouve la même chose partout."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Pourquoi un fabricant peut-il avoir intérêt à ce qu'un appareil ne dure pas trop longtemps ?",
+   "o": [
+    "Les clients en rachètent un plus tôt",
+    "Les impôts sont plus bas",
+    "Le transport est gratuit",
+    "La garantie est plus longue",
+    "L'appareil est plus lourd",
+    "Les vendeurs sont plus jeunes",
+    "Le recyclage est interdit",
+    "Les anciens modèles deviennent alors interdits"
+   ],
+   "a": 0,
+   "e": "Faire exprès de réduire la durée de vie s'appelle l'obsolescence programmée, un délit en France depuis 2015. Elle est difficile à prouver. Un indice de réparabilité a donc été créé pour aider à choisir des produits qui durent."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Que veut dire « entrer en Bourse » pour une entreprise ?",
+   "o": [
+    "Vendre une partie d'elle-même au public",
+    "Ouvrir une banque",
+    "Recevoir une aide scolaire",
+    "Payer ses dettes en or",
+    "Devenir un service public",
+    "Fusionner avec l'État",
+    "Fermer ses comptes",
+    "Placer tout son argent à la banque centrale"
+   ],
+   "a": 0,
+   "e": "Elle récolte de l'argent pour se développer sans emprunter. En échange, elle doit publier ses comptes et répondre à ses actionnaires. Cela peut la pousser à chercher des résultats rapides plutôt que des projets longs."
+  },
+  {
+   "t": "eco",
+   "d": 2,
+   "q": "Pourquoi un pays ne fabrique-t-il pas tout ce dont il a besoin ?",
+   "o": [
+    "Échanger permet de se spécialiser",
+    "C'est interdit par l'ONU",
+    "Les usines sont trop grandes",
+    "Les habitants refusent",
+    "Les routes manquent",
+    "La monnaie l'empêche",
+    "Les produits sont identiques",
+    "Les matières premières sont interdites à la vente"
+   ],
+   "a": 0,
+   "e": "La France ne fait pas pousser de café, mais vend des avions. Chacun gagne à faire ce qu'il réussit le mieux et à échanger le reste. L'inconvénient est la dépendance, visible quand les masques ou les puces viennent à manquer."
+  }
+ ]
+}

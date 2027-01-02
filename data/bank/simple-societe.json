@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "Jusqu'à quel âge l'instruction est-elle obligatoire en France ?",
+   "o": [
+    "16 ans",
+    "12 ans",
+    "13 ans",
+    "14 ans",
+    "15 ans",
+    "18 ans",
+    "20 ans",
+    "21 ans"
+   ],
+   "a": 0,
+   "e": "Elle commence à 3 ans depuis 2019. Ensuite, entre 16 et 18 ans, chaque jeune doit être en études, en formation, en emploi ou accompagné. Rendre l'instruction obligatoire visait aussi à protéger les enfants du travail."
+  },
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "Que signifie « parité » entre les femmes et les hommes ?",
+   "o": [
+    "Autant des unes que des autres",
+    "Un salaire unique pour tous",
+    "Des écoles séparées",
+    "Des métiers réservés",
+    "Une retraite plus courte",
+    "Un vote à deux tours",
+    "Une loi sur le mariage",
+    "L'interdiction de travailler le dimanche"
+   ],
+   "a": 0,
+   "e": "En France, des lois imposent la parité sur beaucoup de listes électorales depuis 2000. L'idée : sans règle, les hommes déjà en place gardent les postes. Les critiques disent qu'un quota peut faire douter du mérite des élues, à tort ou à raison."
+  },
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "À quoi sert la Sécurité sociale en France ?",
+   "o": [
+    "À rembourser une partie des soins",
+    "À surveiller les rues",
+    "À protéger les ordinateurs",
+    "À garder les frontières",
+    "À former les policiers",
+    "À louer des logements",
+    "À organiser les élections",
+    "À surveiller la sécurité des bâtiments publics"
+   ],
+   "a": 0,
+   "e": "Créée en 1945, elle couvre la maladie, les retraites, les accidents du travail et la famille. Chacun cotise selon ses revenus et reçoit selon ses besoins. Une opération très chère ne ruine donc pas une famille."
+  },
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "Comment appelle-t-on l'arrivée de personnes étrangères venues vivre dans un pays ?",
+   "o": [
+    "L'immigration",
+    "L'émigration",
+    "L'inflation",
+    "L'urbanisation",
+    "L'intégration",
+    "La natalité",
+    "La migration saisonnière",
+    "La décentralisation"
+   ],
+   "a": 0,
+   "e": "La même personne est émigrée pour son pays de départ et immigrée pour son pays d'arrivée. On part pour travailler, étudier, rejoindre sa famille ou fuir un danger. La plupart des humains, environ 96 %, vivent dans leur pays de naissance."
+  },
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "Que mesure le taux de chômage ?",
+   "o": [
+    "La part des actifs sans emploi qui en cherchent un",
+    "La part des pauvres",
+    "Le nombre de retraités",
+    "La part des étudiants",
+    "Le nombre d'usines fermées",
+    "La durée du travail",
+    "Le nombre de grèves",
+    "La part des salariés qui ont changé d'emploi dans l'année"
+   ],
+   "a": 0,
+   "e": "On ne compte que ceux qui cherchent un emploi et sont disponibles. Une personne découragée qui ne cherche plus n'y figure donc pas. C'est pourquoi il faut toujours regarder comment un chiffre est construit avant de le commenter."
+  },
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "Qu'est-ce qu'un syndicat de salariés ?",
+   "o": [
+    "Un groupe qui défend les travailleurs",
+    "Une école de commerce",
+    "Un bureau des impôts",
+    "Une banque d'entreprise",
+    "Un parti au pouvoir",
+    "Un club de patrons",
+    "Une agence d'intérim",
+    "Un service qui verse les salaires chaque mois"
+   ],
+   "a": 0,
+   "e": "Seul face à son patron, un salarié pèse peu ; à plusieurs, il peut négocier. Les syndicats sont autorisés en France depuis 1884. Ils discutent des salaires et des conditions de travail, et peuvent appeler à la grève."
+  },
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "Que veut dire l'expression « exode rural » ?",
+   "o": [
+    "Des habitants quittent la campagne pour la ville",
+    "Des citadins achètent des fermes",
+    "Des touristes vont à la mer",
+    "Des animaux changent de forêt",
+    "Des villages fusionnent",
+    "Des agriculteurs changent de culture",
+    "Des élèves partent en internat",
+    "Des citadins reviennent s'installer dans les villages"
+   ],
+   "a": 0,
+   "e": "Les gens partent quand la campagne offre moins de travail et la ville davantage. En France, ce mouvement dure du XIXe siècle aux années 1970. Il se poursuit très fortement aujourd'hui en Afrique et en Asie."
+  },
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "Où vit aujourd'hui plus de la moitié de la population mondiale ?",
+   "o": [
+    "Dans des villes",
+    "Dans des déserts",
+    "Sur des îles",
+    "En haute montagne",
+    "En Europe",
+    "En Amérique",
+    "Dans des fermes isolées",
+    "Dans l'hémisphère Sud"
+   ],
+   "a": 0,
+   "e": "Ce seuil a été franchi vers 2007 selon l'ONU. Les villes attirent par l'emploi, les écoles et les hôpitaux. Mais quand elles grandissent trop vite, des quartiers entiers se construisent sans eau courante ni égouts."
+  },
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "Qu'est-ce qu'un stéréotype ?",
+   "o": [
+    "Une idée toute faite sur un groupe",
+    "Un son de haute qualité",
+    "Une loi ancienne",
+    "Un métier rare",
+    "Une maladie héréditaire",
+    "Une fête populaire",
+    "Un examen scolaire",
+    "Une opinion fondée sur une longue enquête"
+   ],
+   "a": 0,
+   "e": "Notre cerveau classe vite les gens pour aller plus vite. Le problème est qu'on juge alors une personne sur son groupe et non sur ce qu'elle fait. À force de l'entendre, certains finissent même par s'y conformer."
+  },
+  {
+   "t": "societe",
+   "d": 1,
+   "q": "Comment s'appelle l'opération qui compte les habitants d'un pays ?",
+   "o": [
+    "Le recensement",
+    "Le référendum",
+    "Le sondage",
+    "Le cadastre",
+    "L'audit",
+    "L'inventaire",
+    "Le dépouillement",
+    "L'arpentage"
+   ],
+   "a": 0,
+   "e": "Savoir combien de personnes vivent où permet de prévoir écoles, hôpitaux et transports. Les Romains le faisaient déjà pour l'impôt et l'armée. En France, l'Insee s'en occupe, et les réponses individuelles restent confidentielles."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Pourquoi la population de la France continue-t-elle de vieillir ?",
+   "o": [
+    "On vit plus longtemps et on a moins d'enfants",
+    "Les jeunes partent tous",
+    "Les écoles ferment",
+    "Les hôpitaux sont plus loin",
+    "Les retraités reviennent",
+    "Les mariages sont plus chers",
+    "Les villes sont plus grandes",
+    "Les jeunes adultes sont de plus en plus souvent à l'étranger"
+   ],
+   "a": 0,
+   "e": "La part des personnes âgées augmente donc des deux côtés à la fois. Cela pèse sur les retraites et la santé, mais crée aussi des métiers. Le Japon, l'Italie ou l'Allemagne connaissent ce phénomène de façon encore plus forte."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Qu'appelle-t-on l'« ascenseur social » ?",
+   "o": [
+    "La possibilité de vivre mieux que ses parents",
+    "Un logement pour étudiants",
+    "Une aide pour les handicapés",
+    "Un immeuble en centre-ville",
+    "Une prime d'ancienneté",
+    "Un impôt sur les riches",
+    "Un réseau d'anciens élèves",
+    "Le droit d'obtenir un logement dans sa ville natale"
+   ],
+   "a": 0,
+   "e": "L'école et la création d'emplois qualifiés aident des enfants d'ouvriers à devenir cadres. On dit qu'il est « en panne » quand le milieu d'origine pèse trop sur l'avenir. Il peut aussi descendre : c'est le déclassement."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Pourquoi dit-on que le salaire moyen peut être trompeur ?",
+   "o": [
+    "Quelques très hauts salaires le tirent vers le haut",
+    "Il oublie les impôts locaux",
+    "Il change chaque jour",
+    "Il est fixé par l'État",
+    "Il ne compte que les hommes",
+    "Il est toujours arrondi",
+    "Il mélange les monnaies",
+    "Il additionne les salaires de plusieurs années différentes"
+   ],
+   "a": 0,
+   "e": "Si neuf personnes gagnent 1 500 € et une dixième 20 000 €, la moyenne dépasse 3 000 €. Le salaire médian, lui, coupe la population en deux moitiés égales. Il décrit mieux la situation d'une personne ordinaire."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "À quoi sert une allocation comme les allocations familiales ?",
+   "o": [
+    "À aider à élever des enfants",
+    "À payer les amendes",
+    "À acheter une voiture",
+    "À financer les partis",
+    "À créer une entreprise",
+    "À remplacer l'école",
+    "À payer les juges",
+    "À payer les frais de mariage des couples"
+   ],
+   "a": 0,
+   "e": "Élever un enfant coûte cher, mais toute la société profite des générations suivantes. L'État partage donc une partie de la dépense. En France, elles sont versées à partir du deuxième enfant et dépendent des revenus depuis 2015."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Qu'est-ce que la « fracture numérique » ?",
+   "o": [
+    "L'inégal accès à internet et à son usage",
+    "Une panne de serveur",
+    "Un écran cassé",
+    "Un virus informatique",
+    "La fin des journaux papier",
+    "Un conflit entre géants du web",
+    "Un câble coupé en mer",
+    "Le passage du téléphone fixe au portable"
+   ],
+   "a": 0,
+   "e": "Certains n'ont pas de bonne connexion, d'autres ne savent pas s'en servir. Quand les impôts ou les rendez-vous médicaux passent en ligne, ces personnes perdent l'accès à leurs droits. L'âge compte, mais aussi le niveau d'études et les revenus."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Pourquoi les femmes gagnent-elles encore moins que les hommes en moyenne ?",
+   "o": [
+    "Temps partiel et métiers moins payés, entre autres",
+    "Une loi l'impose",
+    "Elles étudient moins longtemps",
+    "Elles paient plus d'impôts",
+    "Elles refusent toutes les primes",
+    "Elles partent plus tôt en retraite",
+    "Elles travaillent à l'étranger",
+    "Les entreprises doivent verser une prime aux pères de famille"
+   ],
+   "a": 0,
+   "e": "Les femmes sont plus diplômées que les hommes chez les jeunes, mais moins présentes dans les secteurs bien payés. L'arrivée d'un enfant ralentit surtout leur carrière. À poste et temps de travail égaux, il reste un petit écart que ces raisons n'expliquent pas."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Qu'est-ce qu'un logement social ?",
+   "o": [
+    "Un logement à loyer réduit sous conditions",
+    "Une maison partagée entre amis",
+    "Un hôtel pour touristes",
+    "Un logement sans voisins",
+    "Une résidence de luxe",
+    "Un appartement à vendre aux enchères",
+    "Un bureau transformé",
+    "Un appartement prêté gratuitement par la commune"
+   ],
+   "a": 0,
+   "e": "Il est construit avec l'aide de l'État et réservé à des ménages sous un certain revenu. En France, environ un ménage sur six y vit. La loi SRU de 2000 oblige beaucoup de communes à en avoir une part minimale, pour éviter les ghettos."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Pourquoi se serre-t-on la main ou se dit-on bonjour ?",
+   "o": [
+    "Pour montrer qu'on respecte l'autre",
+    "Pour obéir à une loi",
+    "Pour mesurer sa force",
+    "Pour se réchauffer",
+    "Pour éviter une amende",
+    "Pour choisir un chef",
+    "Pour gagner du temps",
+    "Pour vérifier que l'autre n'est pas malade"
+   ],
+   "a": 0,
+   "e": "Ces petits rites rassurent : ils disent « je te reconnais et je ne te veux pas de mal ». Ils changent selon les pays, comme s'incliner au Japon. Ne pas les respecter choque, ce qui prouve que la vie en société repose sur des règles invisibles."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Qu'est-ce que le bénévolat ?",
+   "o": [
+    "Travailler librement sans être payé",
+    "Être payé par l'État",
+    "Faire grève sans prévenir",
+    "Étudier à distance",
+    "Travailler la nuit",
+    "Vendre sur internet",
+    "Payer un apprenti",
+    "Faire un stage payé avant son premier emploi"
+   ],
+   "a": 0,
+   "e": "Des millions de Français donnent du temps à des clubs de sport, des associations ou des secours. Sans eux, beaucoup d'activités coûteraient trop cher pour exister. Ce travail utile n'apparaît presque pas dans les chiffres de l'économie."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Quel grand changement les moyens de contraception modernes ont-ils apporté aux femmes ?",
+   "o": [
+    "Choisir quand avoir des enfants",
+    "Obtenir le droit de vote",
+    "Vivre sans travailler",
+    "Payer moins d'impôts",
+    "Entrer à l'université",
+    "Ouvrir un compte en banque",
+    "Divorcer plus facilement",
+    "Conduire une voiture"
+   ],
+   "a": 0,
+   "e": "En France, la loi Neuwirth autorise la pilule en 1967. Pouvoir prévoir ses grossesses aide à faire de longues études et une carrière. C'est un exemple d'invention médicale qui a transformé toute la société."
+  },
+  {
+   "t": "societe",
+   "d": 2,
+   "q": "Qu'est-ce qu'une discrimination ?",
+   "o": [
+    "Traiter quelqu'un moins bien pour un motif interdit",
+    "Donner son avis en public",
+    "Récompenser un bon travail",
+    "Choisir ses amis",
+    "Noter une copie",
+    "Refuser un prix trop haut",
+    "Critiquer une idée",
+    "Refuser un emploi à quelqu'un qui n'a pas le diplôme exigé"
+   ],
+   "a": 0,
+   "e": "L'origine, le sexe, le handicap ou la religion font partie des motifs interdits par la loi. Pour la mesurer, des chercheurs envoient des CV identiques où seul le nom change. Les réponses différentes montrent alors un traitement inégal."
+  }
+ ]
+}

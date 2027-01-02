@@ -4,7 +4,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "L'accise se compte en centimes par litre, pas en pourcentage : autour de 70 centimes pour l'essence, que le baril monte ou descende. S'y ajoutent la TVA, le raffinage et la distribution. Cette taxe amortit donc les baisses, mais aussi les hausses. Aux États-Unis, où l'on taxe peu, le prix à la pompe suit bien plus le baril, et la politique avec lui. Une taxe fixe rend un prix stable, et rend l'État discret mais très présent.",
      "o": [
       "Une grosse part du prix est une taxe fixe",
@@ -20,7 +20,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Même si l'essence augmente, tu dois aller travailler demain, et ta chaudière ne change pas en une nuit. Les économistes parlent de demande peu élastique. Pour que quelqu'un renonce, il faut donc que le prix monte énormément. Le même calcul joue à l'envers : un petit surplus fait plonger les cours. Avec les années, on s'adapte, on isole, on change de voiture. Voilà pourquoi un petit groupe de producteurs peut peser si lourd, mais pas pour toujours.",
      "o": [
       "On ne peut pas s'en passer du jour au lendemain",
@@ -36,7 +36,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "C'est le problème de tout cartel. Si les autres se retiennent, le prix reste haut, et celui qui triche un peu gagne sur les deux tableaux. Mais si tout le monde raisonne ainsi, le prix s'effondre. Il n'existe pas de tribunal pour faire respecter l'accord, et vérifier la production d'un pays est difficile. Un pays pauvre et peuplé est plus tenté qu'un pays riche qui peut attendre. Un accord sans sanction dépend de celui qui accepte d'en payer le prix.",
      "o": [
       "Chacun profite du prix élevé en vendant plus",
@@ -52,7 +52,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Sa production était tombée d'environ 10 millions de barils par jour à 3,5 : elle se sacrifiait pendant que d'autres trichaient, et que la mer du Nord pompait à fond. En 1986, le baril perd plus de la moitié de sa valeur. L'URSS, qui vivait de ses exportations, en souffre beaucoup ; des historiens y voient une cause parmi d'autres de sa chute. Le Texas aussi plonge. Dans un cartel, le plus gros fait la police en acceptant d'avoir mal avec les autres.",
      "o": [
       "Regagner ses clients et punir les tricheurs",
@@ -68,7 +68,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Ce prix vient d'un tout petit marché : les cinq bruts du panier étaient tombés sous 700 000 barils par jour, soit moins de 1 % du pétrole mondial. Avec si peu de cargaisons, un seul gros trader peut fausser la mesure. On a donc ajouté le WTI Midland, livré en masse en Europe, et il fixe souvent le cours. Le nom reste anglais, mais le contenu devient américain. Derrière chaque prix « mondial », demande combien de ventes réelles le fabriquent.",
      "o": [
       "Les champs d'origine ne livraient plus assez",
@@ -90,7 +90,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Grégoire VII n'a presque pas de soldats, mais il délie les sujets du roi de leur serment. Or tout le système féodal repose sur des serments prêtés devant Dieu. Des princes allemands déjà hostiles saisissent l'occasion pour menacer de le remplacer. Henri s'humilie, obtient le pardon, puis reprend la lutte et chasse plus tard le pape de Rome. L'arme spirituelle ne marche donc que si des puissants ont intérêt à la suivre. Le pouvoir d'une autorité dépend de ceux qui y croient.",
      "o": [
       "Ses vassaux n'étaient plus tenus de lui obéir",
@@ -106,7 +106,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Un duc transmet son fief à son fils et devient vite indépendant. Un évêque, lui, n'a pas d'héritier légitime : à sa mort, le poste revient en jeu, et le roi peut placer un fidèle. En Allemagne, les évêques étaient donc de vrais administrateurs, avec terres, soldats et impôts. Pour le pape, cela revenait à vendre des fonctions sacrées. Chacun défendait une logique cohérente. Beaucoup de grandes querelles d'idées cachent une question simple : qui nomme qui ?",
      "o": [
       "Ils gouvernent des terres sans pouvoir les léguer",
@@ -122,7 +122,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "On coupe la fonction en deux. L'Église remet l'anneau et la crosse, signes du pouvoir religieux ; l'empereur remet un sceptre, signe des biens. En Allemagne, il assiste même à l'élection, donc il garde de l'influence. Chacun peut dire qu'il a gagné. Des historiens y voient un moment clé en Europe : l'idée que le religieux et le politique sont deux domaines séparables. Pour débloquer un conflit, on peut parfois découper l'objet au lieu de choisir un vainqueur.",
      "o": [
       "L'Église donne la charge, l'empereur les terres",
@@ -138,7 +138,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "L'Italie a pris Rome, mais pas le statut du pape. Ce que les États reconnaissent, c'est le Saint-Siège, le gouvernement de l'Église, et non un pays. Aujourd'hui encore, c'est lui qui siège comme observateur à l'ONU. Le Vatican, créé en 1929 par les accords du Latran, sert surtout à garantir son indépendance. Des juristes trouvent ce statut discutable. On croit qu'il faut un territoire pour exister en droit international ; en pratique, il faut surtout être reconnu.",
      "o": [
       "Le Saint-Siège est reconnu sans avoir de pays",
@@ -154,7 +154,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Des souverains catholiques, d'Autriche, de France et d'Espagne, prétendaient pouvoir écarter un candidat : on parle de « droit d'exclusive ». François-Joseph l'utilise par la voix du cardinal Puzyna, archevêque de Cracovie. Les historiens discutent de son poids réel, car Rampolla n'avait peut-être pas la majorité. L'élu, Pie X, interdit cette pratique dès 1904. Huit siècles après Canossa, la question était toujours la même. Une institution devient indépendante quand elle peut choisir seule son chef.",
      "o": [
       "Un cardinal annonce son veto en plein conclave",

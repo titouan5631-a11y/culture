@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Qu'est-ce qu'une « fake news » ?",
+   "o": [
+    "Une fausse information présentée comme vraie",
+    "Une vieille information",
+    "Une information payante",
+    "Un journal gratuit",
+    "Une nouvelle de sport",
+    "Une blague entre amis",
+    "Un article trop long",
+    "Une information que les journalistes ont oubliée"
+   ],
+   "a": 0,
+   "e": "Elle joue souvent sur la peur ou la colère pour être partagée vite. Certains la fabriquent pour manipuler, d'autres pour gagner de l'argent grâce aux clics. Avant de partager, cherche qui parle et si d'autres sources sérieuses confirment."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Qu'est-ce qu'un algorithme de recommandation ?",
+   "o": [
+    "Un programme qui choisit ce qu'on te montre",
+    "Un journaliste caché",
+    "Un virus",
+    "Une loi sur les médias",
+    "Un mot de passe",
+    "Un câble internet",
+    "Un type d'écran",
+    "Une équipe de modérateurs qui lit chaque message"
+   ],
+   "a": 0,
+   "e": "Il observe ce que tu regardes, aimes ou passes, et devine ce qui te retiendra. Deux personnes ouvrant la même application voient donc deux mondes différents. Son but premier est que tu restes, pas que tu sois bien informé."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Que doit faire un bon journaliste avant de publier une information ?",
+   "o": [
+    "La vérifier auprès de plusieurs sources",
+    "La rendre plus drôle",
+    "La publier le plus vite possible",
+    "Demander l'accord du gouvernement",
+    "La cacher à son journal",
+    "La traduire",
+    "Enlever les dates",
+    "L'envoyer d'abord aux personnes dont il parle"
+   ],
+   "a": 0,
+   "e": "Une seule source peut se tromper ou mentir. Recouper prend du temps, alors que la concurrence pousse à aller vite. Beaucoup d'erreurs viennent de ce conflit entre vitesse et sérieux."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Qu'est-ce qu'un « deepfake » ?",
+   "o": [
+    "Une vidéo ou un son truqué par une IA",
+    "Un film sous-marin",
+    "Une photo de vacances",
+    "Une vidéo très longue",
+    "Un jeu en ligne",
+    "Un faux billet",
+    "Une caméra cachée",
+    "Une vidéo filmée avec un très gros zoom"
+   ],
+   "a": 0,
+   "e": "On peut faire dire n'importe quoi à quelqu'un, avec son visage et sa voix. Il y a un second danger : un coupable peut prétendre qu'une vraie vidéo est truquée. La source et le contexte comptent donc plus que l'image elle-même."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Dans quel ordre ces médias sont-ils apparus ?",
+   "o": [
+    "Journal, radio, télévision, internet",
+    "Radio, journal, internet, télévision",
+    "Télévision, radio, journal, internet",
+    "Internet, télévision, radio, journal",
+    "Journal, télévision, radio, internet",
+    "Radio, télévision, journal, internet",
+    "Télévision, journal, radio, internet",
+    "Journal, internet, radio, télévision"
+   ],
+   "a": 0,
+   "e": "Les journaux réguliers datent du XVIIe siècle, la radio pour le public des années 1920. La télévision s'impose après 1945, le web dans les années 1990. Aucun n'a totalement tué le précédent : chacun a dû se trouver une nouvelle place."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Pourquoi une application envoie-t-elle beaucoup de notifications ?",
+   "o": [
+    "Pour te faire revenir",
+    "Pour économiser la batterie",
+    "Pour obéir à la loi",
+    "Pour vider la mémoire",
+    "Pour mesurer le réseau",
+    "Pour te faire dormir",
+    "Pour éteindre le téléphone",
+    "Pour protéger tes données"
+   ],
+   "a": 0,
+   "e": "Chaque retour permet de montrer plus de publicité. Une interruption coûte aussi en concentration : il faut plusieurs minutes pour se remettre vraiment à un travail. Couper celles qui ne viennent pas de vraies personnes est un bon réglage."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Que signifie « www » au début de certaines adresses de sites ?",
+   "o": [
+    "World Wide Web",
+    "World Web Wire",
+    "Wide World War",
+    "Web With Words",
+    "World Without Wires",
+    "We Want Web",
+    "Western Web World",
+    "Wireless World Web"
+   ],
+   "a": 0,
+   "e": "Le Web est inventé vers 1989 au CERN, près de Genève, par Tim Berners-Lee. Il est mis gratuitement à la disposition de tous, ce qui explique son succès. Ce n'est pas tout internet : les mails, par exemple, utilisent le réseau sans être le Web."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Qu'est-ce qu'une source, pour une information ?",
+   "o": [
+    "L'origine de ce qu'on affirme",
+    "Le titre de l'article",
+    "Le prix du journal",
+    "La photo de couverture",
+    "Le nombre de vues",
+    "La couleur du site",
+    "La date de demain",
+    "Le nombre de personnes qui l'ont partagée"
+   ],
+   "a": 0,
+   "e": "Sans elle, impossible de vérifier. Une bonne habitude est de remonter au premier document : l'étude, la loi, la vidéo entière. On découvre souvent que l'article ou le message a simplifié, voire déformé."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Pourquoi certaines personnes sont-elles payées pour montrer un produit sur les réseaux ?",
+   "o": [
+    "Leurs abonnés leur font confiance",
+    "Elles l'ont inventé",
+    "L'État les choisit",
+    "Elles sont vendeuses diplômées",
+    "Le produit est toujours gratuit",
+    "Elles n'ont pas le choix",
+    "Les magasins sont fermés",
+    "La télé est interdite"
+   ],
+   "a": 0,
+   "e": "Une recommandation paraît plus sincère qu'une affiche. L'influenceur a pourtant un intérêt à en dire du bien. Repère les mentions « publicité » ou « collaboration commerciale », obligatoires en France."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Lequel de ces médias est financé en partie par de l'argent public en France ?",
+   "o": [
+    "France Télévisions",
+    "TF1",
+    "M6",
+    "Netflix",
+    "YouTube",
+    "Canal+",
+    "Spotify",
+    "TikTok"
+   ],
+   "a": 0,
+   "e": "Le service public doit informer, cultiver et s'adresser à tous, pas seulement plaire aux annonceurs. Le risque inverse est une pression du pouvoir qui fixe le budget. Son indépendance doit donc être protégée par des règles."
+  },
+  {
+   "t": "medias",
+   "d": 1,
+   "q": "Que désigne le mot « buzz » ?",
+   "o": [
+    "Un sujet dont tout le monde parle très vite",
+    "Une panne d'écran",
+    "Un mot de passe",
+    "Un type de micro",
+    "Un film muet",
+    "Un abonnement",
+    "Un câble",
+    "Un article écrit longtemps après les événements"
+   ],
+   "a": 0,
+   "e": "Il monte vite et retombe souvent en quelques jours. Les marques essaient de le provoquer, parfois avec un faux scandale. Ce qui fait parler n'est pas forcément ce qui est important."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Qu'est-ce qu'une « bulle de filtres » ?",
+   "o": [
+    "Voir surtout des contenus proches de ses idées",
+    "Une protection contre les virus",
+    "Un filtre photo",
+    "Un contrôle parental",
+    "Un blocage de publicité",
+    "Une panne de réseau",
+    "Un groupe de modérateurs",
+    "Être bloqué par un site à cause de son jeune âge"
+   ],
+   "a": 0,
+   "e": "À force de nous montrer ce qui nous plaît, les plateformes peuvent nous faire croire que tout le monde pense comme nous. Les chercheurs débattent de l'ampleur du phénomène. Suivre volontairement des gens en désaccord aide à en sortir."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Pourquoi un média choisit-il souvent un titre effrayant ?",
+   "o": [
+    "La peur attire l'attention",
+    "La loi l'exige",
+    "Les titres calmes sont interdits",
+    "Cela prend moins de place",
+    "Les lecteurs paient moins",
+    "L'article est plus court",
+    "Les journalistes sont tristes",
+    "C'est plus facile à imprimer"
+   ],
+   "a": 0,
+   "e": "Notre cerveau surveille d'abord les dangers. À force, on croit le monde plus violent qu'il ne l'est. Lire l'article, et pas seulement le titre, montre souvent une réalité plus nuancée."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Dans un graphique, comment peut-on exagérer une petite hausse sans changer les chiffres ?",
+   "o": [
+    "En ne faisant pas partir l'axe de zéro",
+    "En changeant la police",
+    "En ajoutant une légende",
+    "En utilisant du papier fin",
+    "En citant la source",
+    "En mettant un titre neutre",
+    "En arrondissant les dates",
+    "En demandant l'avis d'un expert en statistiques"
+   ],
+   "a": 0,
+   "e": "Passer de 50 à 52 paraît énorme si l'axe va de 49 à 53. Les chiffres sont vrais, mais l'impression est fausse. Regarde toujours l'échelle avant de regarder la courbe."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Quelle émission de radio de 1938, signée Orson Welles, racontait une fausse invasion de Martiens ?",
+   "o": [
+    "La Guerre des mondes",
+    "Star Wars",
+    "Les Envahisseurs",
+    "Alien",
+    "Le Cinquième Élément",
+    "E.T.",
+    "Mars Attacks",
+    "Voyage vers Jupiter"
+   ],
+   "a": 0,
+   "e": "Elle imitait un vrai bulletin d'information, et des auditeurs y ont cru. Mais la « panique nationale » a été très exagérée, surtout par des journaux jaloux de la radio. C'est donc une double leçon de méfiance envers les médias."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Pourquoi fait-on attention à qui possède un journal ou une chaîne ?",
+   "o": [
+    "Le propriétaire peut influencer le contenu",
+    "Il présente le journal",
+    "Il choisit les lecteurs",
+    "Il corrige l'orthographe",
+    "Il fabrique les écrans",
+    "Il paie les amendes des lecteurs",
+    "Il écrit tous les articles",
+    "Il doit relire chaque article avant sa parution"
+   ],
+   "a": 0,
+   "e": "Il peut nommer les chefs ou décourager une enquête sur ses affaires. Souvent, les journalistes évitent d'eux-mêmes les sujets gênants : c'est l'autocensure. En France, plusieurs grands médias appartiennent à des milliardaires ou à des groupes industriels."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Que sont les « cookies » d'un site internet ?",
+   "o": [
+    "De petits fichiers qui gardent des infos",
+    "Des virus dangereux",
+    "Des mots de passe publics",
+    "Des images cachées",
+    "Des publicités sonores",
+    "Des cadeaux en ligne",
+    "Des mises à jour",
+    "Des programmes qui accélèrent la connexion"
+   ],
+   "a": 0,
+   "e": "Certains sont utiles, comme garder ton panier ou ta connexion. D'autres te suivent de site en site pour cibler la publicité. La loi européenne oblige à demander ton accord, et refuser doit être aussi facile qu'accepter."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Comment reconnaît-on en général un mail de hameçonnage (phishing) ?",
+   "o": [
+    "Il presse de cliquer et de donner ses infos",
+    "Il est très court et poli",
+    "Il vient d'un ami proche",
+    "Il n'a aucun lien",
+    "Il est écrit en latin",
+    "Il arrive seulement la nuit",
+    "Il contient ton bulletin",
+    "Il rappelle qu'il ne faut jamais donner son mot de passe"
+   ],
+   "a": 0,
+   "e": "L'urgence empêche de réfléchir : « compte bloqué », « colis en attente ». Une banque ne demande jamais un code ou un mot de passe par message. Au lieu de cliquer, va toi-même sur le site officiel."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Pourquoi une étude « financée par un fabricant » doit-elle être lue avec prudence ?",
+   "o": [
+    "Il a intérêt à un certain résultat",
+    "Elle est toujours fausse",
+    "Elle est écrite trop petit",
+    "Elle est interdite",
+    "Elle est gratuite",
+    "Elle n'a pas de chiffres",
+    "Elle est trop récente",
+    "Les chercheurs n'ont pas le droit d'être payés"
+   ],
+   "a": 0,
+   "e": "Cela ne prouve pas qu'elle ment, mais le choix des questions ou des résultats publiés peut être orienté. L'industrie du tabac a ainsi semé le doute pendant des décennies. Cherche si des équipes indépendantes trouvent la même chose."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Que signifie qu'un journal a une « ligne éditoriale » ?",
+   "o": [
+    "Il a des choix et des priorités assumés",
+    "Il n'a qu'une page",
+    "Il ne publie que des photos",
+    "Il est écrit par l'État",
+    "Il refuse la publicité",
+    "Il paraît chaque mois",
+    "Il est toujours neutre",
+    "Il doit faire valider ses articles par un juge"
+   ],
+   "a": 0,
+   "e": "Deux journaux sérieux peuvent traiter le même fait sous des angles opposés. Le Figaro est plutôt à droite, Libération plutôt à gauche. Ce n'est pas mentir : c'est pourquoi en lire plusieurs aide à se faire une idée."
+  },
+  {
+   "t": "medias",
+   "d": 2,
+   "q": "Pourquoi un résultat placé tout en haut d'une recherche n'est-il pas forcément le meilleur ?",
+   "o": [
+    "Il peut être payé ou optimisé",
+    "Il est choisi au hasard",
+    "Il est toujours ancien",
+    "Il est réservé aux adultes",
+    "Il est le plus court",
+    "Il vient de l'État",
+    "Il est écrit par un robot",
+    "Il est interdit en Europe"
+   ],
+   "a": 0,
+   "e": "Les premières lignes sont souvent des annonces, signalées par un petit mot. D'autres sites travaillent beaucoup pour plaire au moteur de recherche. Comme presque personne ne va en deuxième page, la place vaut de l'or."
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "qs": [
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "L'argent cotisé aujourd'hui est reversé presque aussitôt aux retraités : il n'attend pas dans un coffre à ton nom. Tout dépend donc du nombre de cotisants par retraité. Quand on vit plus longtemps et qu'on fait moins d'enfants, ce rapport baisse. Il ne reste que quelques leviers : cotiser plus, travailler plus longtemps, baisser les pensions, ou augmenter l'emploi et les salaires. Chacun fait payer un groupe différent, d'où des conflits très durs. Un système par épargne n'y échappe pas entièrement, car ses placements dépendent aussi du travail des futurs actifs.",
    "o": [
     "Il y a moins d'actifs pour chaque retraité",
@@ -19,7 +19,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "À Little Village, commerces et trottoirs pleins font sortir les personnes âgées : elles trouvent du frais et quelqu'un remarque leur absence. À North Lawndale, vidé de ses magasins, beaucoup restent enfermées chez elles. Le taux de décès y est environ dix fois plus élevé. Pour Klinenberg, une catastrophe « naturelle » révèle donc des choix de société. Le sociologue Mitchell Duneier conteste une partie de l'analyse, car plusieurs victimes n'étaient ni âgées ni seules. L'idée à garder : un café ou une boulangerie est aussi un équipement de sécurité.",
    "o": [
     "L'un avait des rues animées, l'autre des rues vides",
@@ -36,7 +36,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Le psychologue B. F. Skinner l'a observé chez des pigeons : une récompense distribuée au hasard entretient un geste bien plus longtemps qu'une récompense régulière. Quand elle est aléatoire, un échec ne prouve rien : la prochaine sera peut-être la bonne, et le casino y gagne, car la moyenne reste toujours en sa faveur. Actualiser un fil de réseau social ressemble à ce mécanisme : souvent rien, parfois une bonne surprise. Méfie-toi de tout ce qui récompense « de temps en temps ».",
    "o": [
     "Le gain imprévisible pousse à retenter sa chance",
@@ -53,7 +53,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Seuls 13 % environ des échanges sont repérés tout de suite. Les autres expliquent tranquillement pourquoi ils ont « préféré » ce visage, parfois avec un détail absent de la photo choisie au départ. Petter Johansson et Lars Hall parlent de cécité au choix. Leur idée : nos raisons sont parfois fabriquées après coup, avec sincérité. Cela ne veut pas dire que tous nos choix sont faux, car celui-ci était rapide et peu important. Mais une explication convaincante ne prouve pas qu'on connaît la vraie cause de ses actes.",
    "o": [
     "Ils justifient un choix qu'ils n'ont pas fait",
@@ -70,7 +70,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Il faut 51 voix : avec lui, chacun des deux grands gagne ; sans lui, aucun ne passe seul. Il peut donc vendre son soutien très cher : un ministère, une loi, un budget. Le pouvoir réel ne dépend pas de la taille, mais du nombre de fois où l'on est indispensable. Des mathématiciens comme Lloyd Shapley en ont fait un indice de pouvoir. La limite : si les deux grands s'entendent, le petit ne vaut plus rien. Dans un groupe divisé, cherche toujours qui fait basculer la décision.",
    "o": [
     "Aucun des deux grands n'a la majorité sans lui",
@@ -87,7 +87,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "Ils opposent deux méthodes. La patrouille de police consiste à inspecter soi-même, au hasard : c'est long et peu payant pour un élu. L'alarme incendie consiste à donner aux citoyens, associations et entreprises le droit de se plaindre, puis à intervenir quand ça sonne. L'élu dépense moins et se montre utile à ceux qui réclament. Le défaut : les groupes organisés ont une sirène plus bruyante que les autres. Quand un contrôle repose sur les plaintes, demande-toi qui n'a pas les moyens de se plaindre.",
    "o": [
     "Il compte sur les plaintes pour être alerté",
@@ -104,7 +104,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "À chaque paiement, le commerçant verse une commission, dont une part revient à la banque du client. Aux États-Unis, elle est assez élevée pour payer des récompenses. Le magasin l'intègre dans ses prix, payés par tout le monde, y compris par ceux qui règlent en espèces et ne reçoivent rien. Des économistes y voient un transfert vers les clients aux meilleures cartes, souvent plus aisés. L'Union européenne plafonne cette part depuis 2015, d'où des cadeaux plus maigres. Un avantage « gratuit » est souvent payé par ceux qui n'y ont pas accès.",
    "o": [
     "Les commerçants, qui le répercutent sur les prix",
@@ -121,7 +121,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Ce pari s'appelle le « carry trade ». Le fonds gagne l'écart des taux, mais il devra rendre des yens. Si le yen monte de 15 %, sa dette grossit bien plus que ses intérêts. Pire : pour se protéger, tout le monde rachète des yens en même temps, ce qui le fait monter encore. C'est arrivé en 1998 et en 2008 : le gain est donc petit et régulier, la perte rare et brutale. Quand un placement rapporte « sans risque », cherche le jour où tout le monde voudra sortir ensemble.",
    "o": [
     "Le yen monte brusquement",
@@ -138,7 +138,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "L'idée se généralise après le choc de 1973, quand des pays arabes réduisent leurs livraisons. L'Agence internationale de l'énergie, créée en 1974, demande à ses membres l'équivalent de 90 jours d'importations nettes. Ce stock sert à gagner du temps, mais aussi à dissuader : une coupure fait moins peur, donc elle rapporte moins à celui qui menace. En 1991, 2011 ou 2022, une partie a été relâchée pour calmer le marché. Une réserve est utile même quand on ne s'en sert pas, comme un extincteur.",
    "o": [
     "Pour tenir si les livraisons s'arrêtent soudain",
@@ -155,7 +155,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Au début, on remplace simplement la machine à vapeur par un gros moteur, en gardant les mêmes courroies et les mêmes étages : le gain est faible. Le vrai saut vient quand chaque machine reçoit son moteur : on peut alors bâtir de plain-pied et placer les postes dans l'ordre du travail. Il a fallu une génération d'ingénieurs et des usines neuves. Paul David écrit cela en 1990 pour expliquer pourquoi les ordinateurs semblaient ne rien changer, et la question se repose pour l'IA. Une technologie paie quand on réorganise, pas quand on la branche.",
    "o": [
     "Il fallait repenser toute l'usine autour d'elle",
@@ -172,7 +172,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Une digue protège tout le monde ou personne : si un seul voisin néglige son morceau, l'eau passe et noie aussi les autres. Il faut donc surveiller, obliger et financer ensemble. Dès les XIIe et XIIIe siècles naissent des conseils de l'eau, avec des responsables choisis localement, souvent par les propriétaires. Ils existent toujours et sont encore élus. On y voit parfois l'origine du goût néerlandais pour le compromis, mais des historiens jugent ce récit trop beau. Un danger partagé peut créer des institutions plus vite qu'une grande idée.",
    "o": [
     "Entretenir ensemble les digues et les canaux",
@@ -189,7 +189,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "L'Afrique était peu peuplée : un paysan mécontent pouvait partir s'installer plus loin. Le pouvoir consistait donc à attirer et retenir des gens, par la protection, les alliances ou la contrainte, et s'affaiblissait loin de la capitale. En Europe, la terre rare poussait à tracer et défendre des frontières. Selon Herbst, la colonisation a ensuite figé des lignes que les États peinaient à contrôler. Des critiques lui reprochent de minimiser le colonialisme et de trop généraliser. L'idée à garder : on contrôle ce qui est rare, la terre ici, les bras là-bas.",
    "o": [
     "La terre abondait, c'étaient les hommes qui manquaient",
@@ -206,7 +206,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Plus on avance, plus la route entre les dépôts et le front s'allonge, et plus les camions consomment eux-mêmes du carburant pour arriver. Le défenseur, lui, se rapproche de ses réserves. À l'été 1944, les Alliés foncent à travers la France puis ralentissent, faute d'essence, alors que l'armée allemande semblait battue. Clausewitz parlait du point culminant de l'attaque : au-delà, chaque pas affaiblit. Le conquérant doit savoir s'arrêter avant. La même erreur existe dans les affaires : une entreprise peut mourir d'avoir grandi plus vite que ses moyens.",
    "o": [
     "Le carburant et les vivres ne suivent plus",
@@ -223,7 +223,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Chacun croit l'autre capable de répliquer, y compris sur ses villes. L'Allemagne possède même des gaz inédits, mais ses chefs pensent à tort que les Alliés les ont aussi. D'autres freins s'ajoutent : le traité de 1925, l'impréparation, la gêne pour les troupes en mouvement. Là où la victime ne pouvait pas répondre, des gaz ont été employés, par l'Italie en Éthiopie et le Japon en Chine, et les nazis ont assassiné des millions de civils. La retenue venait donc surtout du rapport de force, pas de la morale.",
    "o": [
     "La peur que l'adversaire réponde pareil",
@@ -240,7 +240,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "La Constitution fixe les règles du jeu : élections, libertés, partage des pouvoirs. Si le gagnant du moment pouvait les changer à 51 %, il pourrait s'assurer de ne plus jamais perdre. On exige donc un accord plus large : trois cinquièmes du Parlement réuni en Congrès ou un référendum en France, trois quarts des États aux États-Unis. Le revers est réel : un texte trop rigide vieillit mal et laisse les juges le réinterpréter. Dans tout jeu, il vaut mieux que les règles soient plus stables que les vainqueurs.",
    "o": [
     "Pour qu'une majorité passagère ne change pas les règles",
@@ -257,7 +257,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "Un organisme pouvait vendre le local, un autre le louer, un troisième encaisser le loyer, un quatrième décider de son usage. Chacun avait un droit de veto, donc personne ne pouvait ouvrir. Heller parle en 1998 de « tragédie des anticommuns » : c'est l'inverse du champ commun que tous épuisent. Ici, le bien est gâché parce qu'il est trop peu utilisé. On retrouve le problème avec un terrain en indivision ou un médicament qui dépend de dizaines de brevets. Trop peu de propriété abîme, trop de propriétaires paralyse.",
    "o": [
     "Trop de gens pouvaient chacun bloquer la boutique",
@@ -274,7 +274,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "C'est la guerre avec le Mexique. Il faut des cavaliers, des bateaux et le télégraphe, tout juste né et très cher. Payer cinq fois pour la même dépêche n'a aucun sens : ils mettent la dépense en commun et se battent sur le reste. L'agence vend ensuite à des journaux d'opinions opposées, ce qui encourage un style neutre, même si des historiens discutent le poids exact de cette cause. Conséquence encore actuelle : beaucoup de médias différents reprennent la même dépêche. Dix articles ne font pas toujours dix sources.",
    "o": [
     "Partager le coût des nouvelles venues de loin",
@@ -291,7 +291,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Vallone, Ross et Lepper appellent cela l'effet de média hostile. Chacun compare le reportage à ce qu'il tient pour la vérité entière, donc un récit équilibré lui semble déjà injuste. Il craint aussi que les indécis se laissent convaincre par l'adversaire. Surprise : les mieux informés voient encore plus de parti pris. Certains médias penchent vraiment, mais « il est contre nous » est un mauvais test. Demande-toi plutôt si l'autre camp se plaint du même article.",
    "o": [
     "Chaque camp le juge hostile à sa cause",
@@ -308,7 +308,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Pour toucher les gens, il fallait prêcher et lire dans leur langue. Les missionnaires ont donc créé des alphabets, des dictionnaires et des écoles. L'effet a débordé le but : ces langues écrites ont servi à des journaux, puis à des mouvements qui contestaient la colonisation. Il y a une face plus sombre : choisir un dialecte comme norme en a écarté d'autres, et parfois durci des divisions entre groupes. Des peuples avaient aussi déjà leur écriture, comme en Éthiopie. Un outil créé pour convaincre finit souvent entre les mains de ceux qu'on voulait convaincre.",
    "o": [
     "Traduire la Bible pour convertir les habitants",
@@ -325,7 +325,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Constantin vient de réunifier l'Empire par les armes, en 324. Or les chrétiens se déchirent sur l'enseignement du prêtre Arius, pour qui le Fils n'est pas l'égal du Père. Pour l'empereur, qui compte sur cette foi pour souder ses territoires, la dispute est un danger public. Le concile condamne Arius et rédige un texte commun, mais la querelle dure des décennies. Un précédent est né : le pouvoir politique convoque les évêques et appuie leurs décisions. Quand un État s'appuie sur une croyance, ses disputes internes deviennent des affaires d'État.",
    "o": [
     "Une Église divisée menaçait l'unité de l'Empire",
@@ -342,7 +342,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Metternich et Castlereagh veulent un équilibre : aucune puissance dominante, mais aucune trop affaiblie non plus. Ils rendent le trône aux Bourbons et évitent de les discréditer par une paix trop dure. Après les Cent-Jours, la note s'alourdit, avec une indemnité et une occupation, terminée dès 1818. L'Europe évite ensuite une guerre générale entre grandes puissances pendant des décennies. Le prix est lourd : les peuples n'ont pas été consultés, d'où des révoltes. Une paix dure mieux si le vaincu a intérêt à la respecter.",
    "o": [
     "Une France humiliée relancerait la guerre",
@@ -359,7 +359,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "L'Autriche était coupée en quatre zones, comme l'Allemagne. En avril 1955, ses dirigeants acceptent à Moscou une neutralité à la suisse, et des livraisons en échange des biens réclamés par l'URSS. Le traité est signé en mai. L'Union soviétique perd une zone, mais évite un membre de plus pour l'OTAN et montre un exemple tentant à l'Allemagne de l'Ouest, qui vient justement de rejoindre l'alliance. Vienne en profite pour accueillir des organisations internationales. Être neutre n'est pas forcément un choix moral : cela peut être le prix d'une liberté.",
    "o": [
     "La promesse que l'Autriche restera neutre",
@@ -376,7 +376,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Un touriste réserve tôt et renonce si c'est cher, un voyageur d'affaires réserve tard et paiera presque n'importe quoi. Un prix unique ferait perdre l'un ou offrirait un cadeau à l'autre. La compagnie utilise donc des indices, comme la date d'achat ou la nuit du samedi sur place, pour les séparer. Le siège vide ne vaut plus rien au décollage, ce qui pousse aussi à le remplir. Les économistes parlent de discrimination par les prix : tarifs étudiants et soldes suivent la même logique. Ton comportement révèle ce que tu es prêt à payer.",
    "o": [
     "Faire payer à chacun le plus qu'il accepte",
@@ -393,7 +393,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "Le scanner découvre que certains « peu avancés » avaient déjà des métastases, et les reclasse. Ils étaient les plus fragiles du premier groupe, qui s'améliore donc sans eux. Mais ils vont mieux que la plupart du second groupe, qui s'améliore aussi en les recevant. Personne n'a vécu un jour de plus. Alvan Feinstein décrit ce piège en 1985 pour le cancer du poumon, et le nomme d'après une blague de l'humoriste Will Rogers. Quand toutes les moyennes montent d'un coup, vérifie d'abord si les groupes contiennent les mêmes gens.",
    "o": [
     "Des malades ont changé de catégorie",
@@ -410,7 +410,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Nochlin refuse deux réponses faciles : dire qu'elles manquaient de talent, ou seulement ressortir des noms oubliés. Elle regarde les conditions : pour peindre l'histoire, le genre le plus prestigieux, il fallait étudier le corps nu. Or cet enseignement a longtemps été interdit aux femmes, et l'École des beaux-arts de Paris ne les admet qu'en 1897. Beaucoup de celles qui ont percé avaient un père peintre, comme Artemisia Gentileschi. Le « génie » a donc besoin d'une école, d'un réseau et de temps. Avant de juger un résultat, regarde qui avait le droit d'essayer.",
    "o": [
     "On leur fermait la formation et les institutions",

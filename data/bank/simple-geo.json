@@ -1,0 +1,378 @@
+{
+ "qs": [
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Dans quelle ville se trouve le siège principal de l'ONU ?",
+   "o": [
+    "New York",
+    "Paris",
+    "Londres",
+    "Washington",
+    "Rome",
+    "Berlin",
+    "Tokyo",
+    "Madrid"
+   ],
+   "a": 0,
+   "e": "L'organisation est créée en 1945 pour éviter une nouvelle guerre mondiale. Elle a aussi de grands bureaux à Genève, Vienne et Nairobi. Son siège montre le poids des États-Unis à la sortie de la guerre."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Quelle est la capitale des États-Unis ?",
+   "o": [
+    "Washington",
+    "New York",
+    "Los Angeles",
+    "Chicago",
+    "Boston",
+    "Miami",
+    "Houston",
+    "Philadelphie"
+   ],
+   "a": 0,
+   "e": "La ville a été créée exprès pour être la capitale, sur un terrain qui n'appartient à aucun des États. L'idée était de ne favoriser personne. Le Brésil ou l'Australie ont fait un choix proche avec Brasilia et Canberra."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Quel pays a le plus grand territoire du monde ?",
+   "o": [
+    "La Russie",
+    "Le Canada",
+    "La Chine",
+    "Les États-Unis",
+    "Le Brésil",
+    "L'Australie",
+    "L'Inde",
+    "L'Argentine"
+   ],
+   "a": 0,
+   "e": "Elle couvre environ 17 millions de km², sur onze fuseaux horaires. Mais l'essentiel de sa population vit à l'ouest, du côté européen. Un immense territoire donne des ressources, mais il coûte cher à relier et à défendre."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Quelle alliance militaire réunit les États-Unis, le Canada et beaucoup de pays européens ?",
+   "o": [
+    "L'OTAN",
+    "L'OPEP",
+    "L'OMS",
+    "L'UNESCO",
+    "Le FMI",
+    "Le G20",
+    "L'OMC",
+    "La Ligue arabe"
+   ],
+   "a": 0,
+   "e": "Elle est fondée en 1949 face à l'Union soviétique. Son principe central est l'article 5 : une attaque contre un membre est considérée comme une attaque contre tous. Il n'a été déclenché qu'une fois, après le 11 septembre 2001."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Quel pays a quitté l'Union européenne en 2020 ?",
+   "o": [
+    "Le Royaume-Uni",
+    "La Suisse",
+    "La Norvège",
+    "La Grèce",
+    "La Pologne",
+    "La Turquie",
+    "La Hongrie",
+    "L'Islande"
+   ],
+   "a": 0,
+   "e": "C'est le Brexit, décidé par référendum en 2016 avec environ 52 % des voix. Ses partisans voulaient reprendre le contrôle des lois et des frontières. En échange, le commerce avec l'Europe est devenu plus compliqué. La Suisse, la Norvège et l'Islande n'en ont jamais fait partie."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Quelle ville abrite le siège de la Commission européenne ?",
+   "o": [
+    "Bruxelles",
+    "Paris",
+    "Berlin",
+    "Genève",
+    "Madrid",
+    "Vienne",
+    "Rome",
+    "Amsterdam"
+   ],
+   "a": 0,
+   "e": "La Commission propose les lois européennes et veille à leur application. Le Parlement européen, lui, siège officiellement à Strasbourg. Partager les institutions entre plusieurs villes évite qu'un pays paraisse dominer les autres."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Sur quel continent se trouve le Nigeria ?",
+   "o": [
+    "L'Afrique",
+    "L'Asie",
+    "L'Europe",
+    "L'Océanie",
+    "L'Amérique du Sud",
+    "L'Amérique du Nord",
+    "L'Antarctique",
+    "L'Amérique centrale"
+   ],
+   "a": 0,
+   "e": "C'est le pays le plus peuplé du continent, avec plus de 200 millions d'habitants. Sa population est très jeune. Il produit beaucoup de pétrole, mais cette richesse profite peu à la majorité des habitants."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Quel pays la Russie envahit-elle à grande échelle en février 2022 ?",
+   "o": [
+    "L'Ukraine",
+    "La Pologne",
+    "La Finlande",
+    "La Lituanie",
+    "La Roumanie",
+    "Le Kazakhstan",
+    "La Turquie",
+    "La Hongrie"
+   ],
+   "a": 0,
+   "e": "La Russie avait déjà annexé la Crimée en 2014. L'invasion de 2022 a provoqué la plus grande guerre en Europe depuis 1945. Elle a aussi poussé la Finlande et la Suède, longtemps neutres, à rejoindre l'OTAN."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Quelle langue parle-t-on surtout au Brésil ?",
+   "o": [
+    "Le portugais",
+    "L'espagnol",
+    "Le français",
+    "L'anglais",
+    "L'italien",
+    "Le brésilien",
+    "Le guarani",
+    "Le néerlandais"
+   ],
+   "a": 0,
+   "e": "En 1494, l'Espagne et le Portugal se partagent les terres à découvrir avec le traité de Tordesillas. L'est de l'Amérique du Sud revient au Portugal. Voilà pourquoi le Brésil ne parle pas la même langue que presque tous ses voisins."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Quel sigle désigne l'organisation des Nations unies chargée de la santé dans le monde ?",
+   "o": [
+    "L'OMS",
+    "L'OMC",
+    "L'OTAN",
+    "L'OPEP",
+    "Le FMI",
+    "L'UNICEF",
+    "L'AIEA",
+    "L'OIT"
+   ],
+   "a": 0,
+   "e": "L'Organisation mondiale de la santé coordonne la lutte contre les épidémies et donne des recommandations. Elle a mené la campagne qui a fait disparaître la variole en 1980. Mais elle ne peut forcer aucun pays à obéir."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Quels sont les deux pays séparés par une frontière très militarisée depuis 1953 ?",
+   "o": [
+    "Les deux Corées",
+    "La France et l'Italie",
+    "La Chine et le Japon",
+    "L'Espagne et le Portugal",
+    "La Suède et la Norvège",
+    "Le Chili et l'Argentine",
+    "L'Égypte et la Libye",
+    "Le Canada et les États-Unis"
+   ],
+   "a": 0,
+   "e": "La guerre de Corée s'est arrêtée par un simple armistice, pas par un traité de paix. Au Nord, une dictature fermée dotée de l'arme nucléaire ; au Sud, une démocratie riche. Le même peuple vit donc dans deux mondes opposés."
+  },
+  {
+   "t": "geo",
+   "d": 1,
+   "q": "Comment s'appelle la monnaie commune de nombreux pays de l'Union européenne ?",
+   "o": [
+    "L'euro",
+    "Le franc",
+    "Le mark",
+    "La livre",
+    "La couronne",
+    "Le dollar",
+    "Le florin",
+    "Le zloty"
+   ],
+   "a": 0,
+   "e": "Les pièces et billets circulent depuis 2002. Tous les membres de l'Union ne l'utilisent pas : le Danemark et la Suède, par exemple, ont gardé leur couronne. Une monnaie commune facilite le commerce, mais retire aux pays un outil pour réagir aux crises."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Pourquoi la mer de Chine méridionale est-elle si disputée ?",
+   "o": [
+    "Beaucoup de navires y passent",
+    "On y trouve des pyramides",
+    "Elle est gelée l'hiver",
+    "Elle touche la Russie",
+    "Elle appartient à l'ONU",
+    "Elle est interdite à la pêche",
+    "Elle sépare deux océans vides",
+    "Elle est trop salée pour pêcher"
+   ],
+   "a": 0,
+   "e": "Une grande partie du commerce mondial la traverse, et elle contient du poisson, du gaz et du pétrole. La Chine en revendique la plus grande partie et y a construit des îles artificielles. Le Vietnam, les Philippines et d'autres voisins contestent ces revendications."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Qu'appelle-t-on un réfugié ?",
+   "o": [
+    "Quelqu'un qui fuit un danger dans son pays",
+    "Quelqu'un qui voyage pour ses études",
+    "Un touriste sans hôtel",
+    "Un salarié envoyé à l'étranger",
+    "Un retraité qui change de pays",
+    "Un citoyen qui a deux passeports",
+    "Un soldat en mission",
+    "Quelqu'un qui part vivre au soleil pour sa retraite"
+   ],
+   "a": 0,
+   "e": "La convention de Genève de 1951 protège les personnes menacées de persécution dans leur pays. Un État ne doit pas les renvoyer là où elles sont en danger. La plupart des réfugiés vivent dans un pays voisin du leur, souvent pauvre, et non en Europe."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Quel canal permet d'aller d'Europe en Asie sans faire le tour de l'Afrique ?",
+   "o": [
+    "Le canal de Suez",
+    "Le canal de Panama",
+    "Le canal du Midi",
+    "Le canal de Corinthe",
+    "Le canal de Kiel",
+    "Le canal du Mozambique",
+    "Le canal Saint-Martin",
+    "Le canal de Beagle"
+   ],
+   "a": 0,
+   "e": "Ouvert en 1869 en Égypte, il relie la Méditerranée à la mer Rouge. Il évite des milliers de kilomètres aux navires. En 2021, un seul porte-conteneurs coincé, l'Ever Given, a bloqué ce passage pendant six jours."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Qu'est-ce qu'une ambassade ?",
+   "o": [
+    "La représentation d'un pays dans un autre",
+    "Une base militaire secrète",
+    "Un tribunal international",
+    "Une école pour étrangers",
+    "Un bureau de l'ONU",
+    "Une douane de port",
+    "Une banque d'État",
+    "Le bureau où l'on paie les taxes d'un autre pays"
+   ],
+   "a": 0,
+   "e": "L'ambassadeur défend les intérêts de son pays et garde le contact, même en cas de désaccord. La police locale ne peut pas y entrer sans autorisation. En revanche, l'idée que le terrain appartient au pays étranger est fausse : c'est une protection, pas un bout de territoire."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Quel pays a dominé l'Algérie jusqu'en 1962 ?",
+   "o": [
+    "La France",
+    "L'Italie",
+    "L'Espagne",
+    "Le Royaume-Uni",
+    "L'Allemagne",
+    "La Belgique",
+    "Le Portugal",
+    "La Turquie"
+   ],
+   "a": 0,
+   "e": "La conquête commence en 1830. Après une guerre de près de huit ans, l'indépendance suit les accords d'Évian de 1962. Ce passé pèse encore sur les relations entre les deux pays et sur la mémoire de nombreuses familles."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Que signifie l'expression « guerre froide » ?",
+   "o": [
+    "Une rivalité sans combat direct entre deux géants",
+    "Une guerre menée en hiver",
+    "Un conflit en Arctique",
+    "Une guerre oubliée",
+    "Une bataille sans blessés",
+    "Un conflit entre pays nordiques",
+    "Une grève générale",
+    "Une guerre où les soldats refusent tous de se battre"
+   ],
+   "a": 0,
+   "e": "Les États-Unis et l'Union soviétique s'opposent d'environ 1947 à 1991. Ils évitent de se battre directement, car ils ont tous deux l'arme nucléaire. Mais ils soutiennent des camps opposés ailleurs, par exemple en Corée, au Vietnam ou en Afghanistan."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Quel pays est l'État le plus peuplé du monde depuis 2023, selon l'ONU ?",
+   "o": [
+    "L'Inde",
+    "La Chine",
+    "Les États-Unis",
+    "L'Indonésie",
+    "Le Pakistan",
+    "Le Brésil",
+    "La Russie",
+    "Le Nigeria"
+   ],
+   "a": 0,
+   "e": "Elle a dépassé la Chine, dont la population baisse après des décennies de naissances peu nombreuses. Une population jeune peut être un atout si elle trouve du travail. Sinon, elle devient une source de tensions."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Pourquoi l'Arctique intéresse-t-il de plus en plus les grandes puissances ?",
+   "o": [
+    "La glace recule et ouvre des routes",
+    "On y cultive du blé",
+    "La population y explose",
+    "L'ONU y vend des terrains",
+    "Le climat s'y refroidit",
+    "On y découvre des villes",
+    "Les manchots y vivent",
+    "Les pays voisins y paient moins de taxes"
+   ],
+   "a": 0,
+   "e": "Le réchauffement y est bien plus rapide qu'ailleurs. Des passages deviennent navigables une partie de l'année et des ressources plus accessibles. La Russie, les États-Unis, le Canada et d'autres pays y renforcent donc leur présence."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Quel territoire est au cœur du conflit entre Israéliens et Palestiniens, avec la bande de Gaza ?",
+   "o": [
+    "La Cisjordanie",
+    "Le Kurdistan",
+    "Le Sahara occidental",
+    "Le Cachemire",
+    "La Crimée",
+    "Le Darfour",
+    "Le Tibet",
+    "La Catalogne"
+   ],
+   "a": 0,
+   "e": "Israël occupe ce territoire depuis la guerre de 1967. Des colonies israéliennes s'y sont développées : l'ONU les juge illégales, ce qu'Israël conteste. Les Palestiniens y voient le cœur de leur futur État."
+  },
+  {
+   "t": "geo",
+   "d": 2,
+   "q": "Qu'est-ce que le « soft power » d'un pays ?",
+   "o": [
+    "Influencer par la culture et l'image",
+    "Attaquer par surprise",
+    "Payer moins d'impôts",
+    "Avoir une petite armée",
+    "Fermer ses frontières",
+    "Espionner ses alliés",
+    "Baisser sa monnaie",
+    "Obliger ses voisins à parler sa langue"
+   ],
+   "a": 0,
+   "e": "L'idée vient de l'Américain Joseph Nye. Films, musique, universités ou sport donnent envie d'imiter un pays ou de l'écouter. La Corée du Sud en est un bon exemple avec la K-pop et ses séries."
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Qui élit le président de la République en France ?",
+   "o": [
+    "Les citoyens",
+    "Les députés",
+    "Les sénateurs",
+    "Les juges",
+    "Les maires",
+    "Les ministres",
+    "Les préfets",
+    "Les militaires"
+   ],
+   "a": 0,
+   "e": "Ce vote direct existe depuis un référendum de 1962, voulu par de Gaulle. Avant, le président était choisi par des élus. Être élu par tout le pays lui donne un poids énorme face au Parlement."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Combien de temps dure le mandat du président français depuis 2002 ?",
+   "o": [
+    "5 ans",
+    "2 ans",
+    "3 ans",
+    "4 ans",
+    "6 ans",
+    "7 ans",
+    "8 ans",
+    "10 ans"
+   ],
+   "a": 0,
+   "e": "On est passé du septennat au quinquennat par un référendum en 2000. Le but était d'aligner l'élection du président et celle des députés. Un président ne peut pas faire plus de deux mandats de suite."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Que fait surtout un parlement ?",
+   "o": [
+    "Il vote les lois",
+    "Il juge les criminels",
+    "Il dirige l'armée",
+    "Il imprime les billets",
+    "Il nomme les maires",
+    "Il enseigne le droit",
+    "Il gère les hôpitaux",
+    "Il arrête les voleurs"
+   ],
+   "a": 0,
+   "e": "En France, il a deux chambres : l'Assemblée nationale et le Sénat. Il contrôle aussi le gouvernement et vote le budget. Historiquement, c'est en contrôlant l'argent du roi que les parlements ont gagné leur pouvoir."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Où travaille le président de la République française ?",
+   "o": [
+    "Au palais de l'Élysée",
+    "Au palais Bourbon",
+    "Au château de Versailles",
+    "À l'hôtel Matignon",
+    "Au palais du Luxembourg",
+    "Au Louvre",
+    "Aux Invalides",
+    "Au Panthéon"
+   ],
+   "a": 0,
+   "e": "Matignon est la maison du Premier ministre, le palais Bourbon celle des députés et le Luxembourg celle des sénateurs. Dans les médias, dire « l'Élysée » revient souvent à dire « le président ». Un lieu finit ainsi par représenter un pouvoir."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "À partir de quel âge peut-on voter en France ?",
+   "o": [
+    "18 ans",
+    "14 ans",
+    "15 ans",
+    "16 ans",
+    "17 ans",
+    "20 ans",
+    "21 ans",
+    "25 ans"
+   ],
+   "a": 0,
+   "e": "L'âge est passé de 21 à 18 ans en 1974. Certains pays, comme l'Autriche, permettent de voter dès 16 ans. Comme les jeunes votent moins que les plus âgés, les candidats parlent souvent davantage des retraités."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Qui dirige une commune ?",
+   "o": [
+    "Le maire",
+    "Le préfet",
+    "Le député",
+    "Le sénateur",
+    "Le juge",
+    "Le recteur",
+    "Le ministre",
+    "Le gouverneur"
+   ],
+   "a": 0,
+   "e": "Il est élu par le conseil municipal, lui-même élu par les habitants. Il s'occupe des écoles primaires, des permis de construire ou des mariages. C'est souvent l'élu que les Français connaissent et apprécient le plus."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Quels sont les trois mots de la devise de la République française ?",
+   "o": [
+    "Liberté, Égalité, Fraternité",
+    "Travail, Famille, Patrie",
+    "Ordre, Paix, Progrès",
+    "Justice, Honneur, Patrie",
+    "Unité, Force, Liberté",
+    "Égalité, Droit, Travail",
+    "Foi, Roi, Loi",
+    "Paix, Union, Liberté"
+   ],
+   "a": 0,
+   "e": "Elle naît pendant la Révolution et s'impose vraiment sous la IIIe République. Le régime de Vichy l'avait remplacée par « Travail, Famille, Patrie ». Changer les mots d'un pays est une façon de changer ses valeurs."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Dans une dictature, que se passe-t-il en général avec les opposants ?",
+   "o": [
+    "Ils sont surveillés ou réprimés",
+    "Ils sont élus ministres",
+    "Ils dirigent les journaux",
+    "Ils sont payés par l'État",
+    "Ils contrôlent l'armée",
+    "Ils choisissent les juges",
+    "Ils écrivent les lois",
+    "Ils organisent les élections"
+   ],
+   "a": 0,
+   "e": "Un dictateur craint surtout que ses adversaires s'organisent. Il contrôle donc la presse, la police et la justice. Beaucoup de dictatures font quand même des élections, mais truquées, pour paraître légitimes."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Que veut dire le mot « démocratie », qui vient du grec ?",
+   "o": [
+    "Le pouvoir du peuple",
+    "Le pouvoir des riches",
+    "Le pouvoir d'un seul",
+    "Le pouvoir des sages",
+    "Le pouvoir de l'armée",
+    "Le pouvoir des dieux",
+    "Le pouvoir des anciens",
+    "Le pouvoir des juges"
+   ],
+   "a": 0,
+   "e": "Demos signifie peuple et kratos pouvoir. À Athènes, seuls les citoyens hommes et libres participaient : ni les femmes, ni les esclaves, ni les étrangers. Le mot est resté, mais ce qu'on appelle « le peuple » s'est beaucoup élargi."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Comment appelle-t-on un vote où les citoyens répondent par oui ou non à une question ?",
+   "o": [
+    "Un référendum",
+    "Un sondage",
+    "Une pétition",
+    "Une motion",
+    "Un décret",
+    "Un recensement",
+    "Une primaire",
+    "Une audience"
+   ],
+   "a": 0,
+   "e": "La Suisse en organise plusieurs fois par an. Il donne la parole directement au peuple, mais réduit parfois un sujet complexe à deux mots. Beaucoup d'électeurs en profitent aussi pour dire ce qu'ils pensent du dirigeant."
+  },
+  {
+   "t": "pouvoir",
+   "d": 1,
+   "q": "Quel est le chef de l'État au Royaume-Uni ?",
+   "o": [
+    "Le roi ou la reine",
+    "Le Premier ministre",
+    "Le président",
+    "Le chancelier",
+    "Le maire de Londres",
+    "Le chef de l'armée",
+    "L'archevêque",
+    "Le président du Parlement"
+   ],
+   "a": 0,
+   "e": "Il règne mais ne gouverne pas : le vrai pouvoir appartient au Premier ministre et au Parlement. C'est une monarchie parlementaire, comme en Espagne ou en Suède. Le souverain sert surtout de symbole d'unité au-dessus des partis."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Quel est le rôle d'un préfet en France ?",
+   "o": [
+    "Représenter l'État dans un département",
+    "Juger les affaires graves",
+    "Voter les lois",
+    "Diriger un hôpital",
+    "Commander une caserne",
+    "Élire le président",
+    "Gérer un lycée",
+    "Présider les débats entre les maires d'une région"
+   ],
+   "a": 0,
+   "e": "La fonction est créée par Bonaparte en 1800 pour que Paris soit obéi partout. Il est nommé, pas élu. Il coordonne par exemple la police et les secours en cas de crise, et vérifie que les décisions des communes respectent la loi."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Pourquoi un État a-t-il besoin d'impôts ?",
+   "o": [
+    "Pour payer les services communs",
+    "Pour punir les riches",
+    "Pour limiter les naissances",
+    "Pour fabriquer des pièces",
+    "Pour choisir les élus",
+    "Pour remplacer les lois",
+    "Pour fermer les frontières",
+    "Pour empêcher les prix de monter trop vite"
+   ],
+   "a": 0,
+   "e": "Écoles, routes, police ou hôpitaux coûtent cher et servent à tout le monde. Si payer était facultatif, beaucoup profiteraient sans participer. La TVA, payée sur presque chaque achat, est l'impôt qui rapporte le plus à l'État français."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Dans un pays fédéral comme l'Allemagne ou les États-Unis, que peuvent faire les régions ou les États ?",
+   "o": [
+    "Décider de nombreuses lois eux-mêmes",
+    "Déclarer la guerre seuls",
+    "Imprimer leur monnaie",
+    "Élire un roi",
+    "Quitter librement le pays",
+    "Refuser tout impôt national",
+    "Avoir leurs propres passeports",
+    "Annuler une élection présidentielle perdue"
+   ],
+   "a": 0,
+   "e": "Aux États-Unis, la peine de mort ou l'âge du permis changent d'un État à l'autre. En France, pays centralisé, la loi est presque la même partout. Le fédéralisme respecte les différences locales, mais crée des inégalités entre habitants."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Que se passe-t-il quand l'Assemblée nationale vote une motion de censure ?",
+   "o": [
+    "Le gouvernement doit démissionner",
+    "Le président est arrêté",
+    "Le Sénat est supprimé",
+    "La loi est annulée",
+    "Les députés perdent leur salaire",
+    "Les juges prennent le pouvoir",
+    "Une guerre est déclarée",
+    "Les maires sont remplacés"
+   ],
+   "a": 0,
+   "e": "Il faut la majorité absolue de tous les députés. Cette arme est rare : elle a fait tomber Georges Pompidou en 1962, puis Michel Barnier en 2024. Elle rappelle que le gouvernement a besoin de ne pas avoir une majorité contre lui."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Qu'est-ce qu'un lobby ?",
+   "o": [
+    "Un groupe qui cherche à influencer les lois",
+    "Un parti interdit",
+    "Une salle du Parlement",
+    "Un tribunal secret",
+    "Un service de police",
+    "Une loi en préparation",
+    "Un syndicat étudiant",
+    "Un groupe de députés chargé de contrôler le budget"
+   ],
+   "a": 0,
+   "e": "Il peut défendre des entreprises, mais aussi l'environnement ou des malades. Il apporte souvent des informations utiles aux élus, mais pas neutres. C'est pour cela que la France et l'Union européenne tiennent des registres publics."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Pourquoi y a-t-il souvent deux tours dans les élections françaises ?",
+   "o": [
+    "Pour que l'élu rassemble une majorité",
+    "Pour vendre plus d'affiches",
+    "Pour recompter les voix",
+    "Pour laisser voter les absents",
+    "Pour former les électeurs",
+    "Pour éviter les sondages",
+    "Pour choisir deux gagnants",
+    "Pour laisser aux perdants le temps de se retirer"
+   ],
+   "a": 0,
+   "e": "Au premier tour, on choisit son préféré ; au second, souvent celui qui déplaît le moins. Ce système pousse les partis à s'allier. Aux élections législatives britanniques, un seul tour suffit, même avec 35 % des voix."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Que risque une démocratie quand un dirigeant contrôle aussi les juges ?",
+   "o": [
+    "Il peut ne plus respecter la loi",
+    "Les impôts disparaissent",
+    "Les procès vont trop vite",
+    "Les avocats gagnent trop",
+    "Le pays perd ses frontières",
+    "Les députés votent deux fois",
+    "Les prisons se vident",
+    "Les citoyens ne peuvent plus quitter leur ville"
+   ],
+   "a": 0,
+   "e": "Un juge indépendant peut dire non au pouvoir, même quand celui-ci est populaire. Sans lui, les opposants peuvent être condamnés et les amis protégés. C'est souvent l'une des premières institutions attaquées par un dirigeant autoritaire."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Que veut dire « s'abstenir » à une élection ?",
+   "o": [
+    "Ne pas aller voter",
+    "Voter pour deux candidats",
+    "Mettre une enveloppe vide",
+    "Voter à la place d'un autre",
+    "Se présenter seul",
+    "Changer de commune",
+    "Compter les bulletins",
+    "Voter avant les autres"
+   ],
+   "a": 0,
+   "e": "Ce n'est pas la même chose que le vote blanc, où l'on se déplace sans choisir. Les jeunes et les plus pauvres s'abstiennent davantage. Leurs intérêts risquent alors d'être moins écoutés, ce qui peut les décourager encore plus."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Qui nomme le Premier ministre en France ?",
+   "o": [
+    "Le président de la République",
+    "Le Sénat",
+    "Les citoyens",
+    "Le Conseil constitutionnel",
+    "Les préfets",
+    "Le maire de Paris",
+    "L'armée",
+    "La Cour des comptes"
+   ],
+   "a": 0,
+   "e": "Il est libre de son choix, mais l'Assemblée peut renverser le gouvernement. Quand elle lui est hostile, il doit souvent nommer un adversaire : c'est la cohabitation. La France en a connu trois entre 1986 et 2002."
+  },
+  {
+   "t": "pouvoir",
+   "d": 2,
+   "q": "Pourquoi dit-on que la presse est le « quatrième pouvoir » ?",
+   "o": [
+    "Elle surveille les autres pouvoirs",
+    "Elle vote les lois",
+    "Elle a quatre journaux",
+    "Elle est élue tous les quatre ans",
+    "Elle commande la police",
+    "Elle est payée par les juges",
+    "Elle nomme les ministres",
+    "Elle rédige la Constitution"
+   ],
+   "a": 0,
+   "e": "Les trois autres sont le législatif, l'exécutif et le judiciaire. Aux États-Unis, l'enquête de deux journalistes sur le Watergate a contribué à la démission du président Nixon en 1974. Mais la presse aussi a des propriétaires et des intérêts."
+  }
+ ]
+}

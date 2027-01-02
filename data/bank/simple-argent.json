@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "Que signifie « inflation » ?",
+   "o": [
+    "Une hausse générale des prix",
+    "Une baisse des salaires",
+    "Une hausse des impôts",
+    "Un manque de travail",
+    "Une faillite de banque",
+    "Une vente à l'étranger",
+    "Une épargne qui grossit",
+    "Une baisse de la valeur des actions"
+   ],
+   "a": 0,
+   "e": "Avec le même billet, on achète moins de choses. Une légère hausse, autour de 2 % par an, est jugée normale. Ceux dont le salaire ne suit pas perdent, tandis que ceux qui remboursent un emprunt à taux fixe y gagnent souvent."
+  },
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "Qu'est-ce qu'un budget ?",
+   "o": [
+    "Une prévision des revenus et des dépenses",
+    "Une dette à la banque",
+    "Un cadeau de l'État",
+    "Une carte de paiement",
+    "Une amende",
+    "Un billet de loterie",
+    "Un salaire annuel",
+    "Une somme que l'État verse à chaque famille"
+   ],
+   "a": 0,
+   "e": "Il permet de voir à l'avance si l'argent suffira. Une méthode simple : noter d'abord les dépenses obligatoires, puis mettre de côté, puis dépenser le reste. Les familles, les entreprises et les États font le même exercice."
+  },
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "Quand on emprunte 1 000 € à une banque, pourquoi rembourse-t-on plus de 1 000 € ?",
+   "o": [
+    "À cause des intérêts",
+    "À cause de la TVA",
+    "À cause des pourboires",
+    "À cause du change",
+    "À cause d'une amende",
+    "À cause des timbres",
+    "À cause du salaire",
+    "À cause du chèque"
+   ],
+   "a": 0,
+   "e": "Les intérêts sont le prix de l'argent prêté. Ils paient l'attente, le risque de ne pas être remboursé et le travail de la banque. Plus on rembourse longtemps, plus le total payé augmente."
+  },
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "À quoi sert surtout l'épargne ?",
+   "o": [
+    "À faire face aux imprévus ou à un projet",
+    "À payer moins cher ses courses",
+    "À éviter de travailler",
+    "À remplacer les impôts",
+    "À créer des billets",
+    "À aider les banques seulement",
+    "À acheter à crédit",
+    "À obtenir automatiquement un meilleur salaire"
+   ],
+   "a": 0,
+   "e": "Une panne ou une perte d'emploi devient moins grave avec une réserve. On conseille souvent de garder quelques mois de dépenses disponibles. Sans réserve, le moindre problème peut pousser vers un crédit cher."
+  },
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "Qu'est-ce qu'un « découvert » bancaire ?",
+   "o": [
+    "Un compte en dessous de zéro",
+    "Un compte tout neuf",
+    "Un coffre ouvert",
+    "Un compte pour enfant",
+    "Un virement perdu",
+    "Une carte volée",
+    "Un prêt gratuit",
+    "Un compte que personne n'a utilisé"
+   ],
+   "a": 0,
+   "e": "La banque avance l'argent, mais elle fait payer cette avance, parfois avec des frais en plus. Les clients les plus pauvres paient donc souvent le plus de frais. En fin de mois, mieux vaut prévenir sa banque que laisser s'accumuler."
+  },
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "Quel livret d'épargne français est sans impôt et disponible à tout moment ?",
+   "o": [
+    "Le Livret A",
+    "Le plan retraite",
+    "Le compte courant",
+    "Le crédit renouvelable",
+    "L'assurance auto",
+    "Le chèque emploi",
+    "Le prêt étudiant",
+    "Le compte-titres"
+   ],
+   "a": 0,
+   "e": "Créé en 1818, il est plafonné et son taux est fixé par l'État. L'argent déposé sert en partie à financer des logements sociaux. Il est sûr, mais si l'inflation dépasse son taux, il fait perdre du pouvoir d'achat."
+  },
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "Quelle est la différence entre le salaire brut et le salaire net ?",
+   "o": [
+    "Les cotisations sont retirées du net",
+    "Le brut est en liquide",
+    "Le net est payé deux fois",
+    "Le brut inclut les loyers",
+    "Le net est pour les cadres",
+    "Le brut est annuel",
+    "Le net compte les primes seulement",
+    "Il n'y en a aucune"
+   ],
+   "a": 0,
+   "e": "Ces cotisations paient la santé, les retraites ou le chômage. Ce n'est donc pas de l'argent perdu, mais une protection partagée. Lis bien une offre d'emploi : elle indique souvent le brut, et le net est en général plus bas d'un peu plus de 20 %."
+  },
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "Quel est le premier signe d'une arnaque à l'argent facile ?",
+   "o": [
+    "On promet de gros gains sans risque",
+    "On donne un contrat clair",
+    "On conseille d'attendre",
+    "On explique les risques",
+    "On montre l'adresse du siège",
+    "On propose un petit taux",
+    "On laisse réfléchir",
+    "On demande une pièce d'identité à la banque"
+   ],
+   "a": 0,
+   "e": "En finance, un rendement élevé va toujours avec un risque élevé. Promettre l'un sans l'autre, c'est mentir. L'urgence et la demande de garder le secret sont deux autres signaux classiques."
+  },
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "Avant la monnaie, comment pouvait-on obtenir un objet sans le voler ?",
+   "o": [
+    "En l'échangeant contre autre chose",
+    "En payant par carte",
+    "En signant un chèque",
+    "En empruntant à la banque",
+    "En l'achetant en or seulement",
+    "En payant la TVA",
+    "En le louant en ligne",
+    "En gagnant à la loterie"
+   ],
+   "a": 0,
+   "e": "Le troc pose un problème : il faut que chacun veuille justement ce que l'autre possède. La monnaie règle cela, car tout le monde l'accepte. Des historiens pensent toutefois que les dettes notées entre voisins comptaient plus que le troc."
+  },
+  {
+   "t": "argent",
+   "d": 1,
+   "q": "Que se passe-t-il si l'on paie une carte de crédit ou un crédit en retard ?",
+   "o": [
+    "La somme à rembourser augmente",
+    "La dette s'efface",
+    "La banque offre un cadeau",
+    "Le taux devient nul",
+    "L'État paie à notre place",
+    "Le salaire double",
+    "Rien du tout",
+    "L'achat est annulé"
+   ],
+   "a": 0,
+   "e": "Des pénalités et des intérêts s'ajoutent, puis des intérêts sur ces sommes. Une petite dette peut ainsi grossir vite. En cas de difficulté, prévenir tôt permet souvent de négocier un délai."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Que sont les « intérêts composés » ?",
+   "o": [
+    "Des intérêts qui rapportent aussi des intérêts",
+    "Des intérêts payés en or",
+    "Des intérêts partagés entre amis",
+    "Des intérêts interdits",
+    "Des intérêts fixés par un juge",
+    "Des intérêts payés d'avance",
+    "Des intérêts sans capital",
+    "Des intérêts que l'on paie seulement à la fin du prêt"
+   ],
+   "a": 0,
+   "e": "À 5 % par an, 100 € deviennent environ 163 € en dix ans, et pas 150 €. Le temps compte donc autant que la somme. Cet effet enrichit celui qui épargne tôt et écrase celui qui laisse traîner une dette."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Qu'achète-t-on quand on achète une action ?",
+   "o": [
+    "Une petite part d'une entreprise",
+    "Un prêt à l'État",
+    "Une assurance vie",
+    "Un terrain",
+    "Un produit de l'entreprise",
+    "Un billet de banque",
+    "Un emploi dans l'entreprise",
+    "Une place au conseil de direction"
+   ],
+   "a": 0,
+   "e": "Si l'entreprise gagne de l'argent, l'action peut monter et verser un dividende. Si elle fait faillite, on peut tout perdre. Une obligation est différente : c'est un prêt, qui doit être remboursé à une date prévue."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Pourquoi dit-on de « ne pas mettre tous ses œufs dans le même panier » quand on investit ?",
+   "o": [
+    "Pour limiter les pertes si un placement chute",
+    "Pour payer moins de TVA",
+    "Pour gagner à coup sûr",
+    "Pour aller plus vite",
+    "Pour cacher son argent",
+    "Pour éviter les banques",
+    "Pour plaire au conseiller",
+    "Pour obtenir un meilleur taux auprès de sa banque"
+   ],
+   "a": 0,
+   "e": "Si une entreprise coule, les autres peuvent compenser. C'est la diversification. Elle ne supprime pas le risque : en 2008, presque toutes les Bourses sont tombées en même temps."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Que fait une banque avec une partie de l'argent déposé par ses clients ?",
+   "o": [
+    "Elle s'en sert pour prêter",
+    "Elle le garde en pièces",
+    "Elle l'envoie à l'ONU",
+    "Elle le donne à l'État",
+    "Elle le brûle",
+    "Elle le change en or",
+    "Elle le rend chaque soir",
+    "Elle le cache à l'étranger"
+   ],
+   "a": 0,
+   "e": "Elle gagne de l'argent sur la différence de taux. Elle n'a donc jamais assez de billets si tout le monde retire le même jour. En France, les dépôts sont garantis jusqu'à 100 000 € par banque et par client, justement pour éviter la panique."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Un vêtement passe de 50 € à 40 €. De combien de pour cent baisse-t-il ?",
+   "o": [
+    "20 %",
+    "10 %",
+    "15 %",
+    "25 %",
+    "30 %",
+    "40 %",
+    "50 %",
+    "80 %"
+   ],
+   "a": 0,
+   "e": "On compare la baisse, 10 €, au prix de départ, 50 € : cela fait un cinquième. Attention, pour revenir de 40 à 50 €, il faut une hausse de 25 %. Le pourcentage dépend toujours du prix dont on part."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Pour un revendeur, comment calcule-t-on le vrai bénéfice d'une vente ?",
+   "o": [
+    "Prix de vente moins tous les coûts",
+    "Prix de vente plus le port",
+    "Prix d'achat fois deux",
+    "Prix affiché sur l'annonce",
+    "Nombre d'articles vendus",
+    "Prix d'achat plus la TVA",
+    "Argent sur le compte",
+    "Prix de vente multiplié par le stock restant"
+   ],
+   "a": 0,
+   "e": "Il faut enlever l'achat, l'emballage, les frais et même compter le temps passé. Beaucoup confondent chiffre d'affaires et bénéfice. On peut vendre énormément et perdre de l'argent sur chaque vente."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Pourquoi un euro aujourd'hui vaut-il plus qu'un euro dans dix ans ?",
+   "o": [
+    "Les prix montent et on peut le placer",
+    "Les pièces s'usent",
+    "L'euro change de couleur",
+    "Les banques ferment",
+    "Les impôts disparaissent",
+    "On oublie où il est",
+    "Les billets sont datés",
+    "L'État reprend les vieux billets chaque année"
+   ],
+   "a": 0,
+   "e": "L'inflation grignote l'argent qui dort. Et un euro placé maintenant aura rapporté quelque chose dans dix ans. C'est pour cela qu'on préfère être payé vite, et qu'attendre a un prix : l'intérêt."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "À quoi sert une banque centrale comme la BCE ?",
+   "o": [
+    "À veiller sur la monnaie et les prix",
+    "À ouvrir des comptes aux enfants",
+    "À vendre des assurances",
+    "À collecter les impôts",
+    "À payer les retraites",
+    "À juger les voleurs",
+    "À fixer les salaires",
+    "À vendre des actions aux petits épargnants"
+   ],
+   "a": 0,
+   "e": "Son principal outil est le taux auquel elle prête aux banques. Quand elle le monte, les crédits deviennent plus chers, on dépense moins et les prix ralentissent. Le risque est de freiner aussi l'emploi."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Pourquoi le petit magasin de quartier est-il souvent plus cher que l'hypermarché ?",
+   "o": [
+    "Il achète en plus petites quantités",
+    "Ses produits sont plus frais",
+    "Il paie plus de TVA",
+    "La loi fixe ses prix",
+    "Il est ouvert moins longtemps",
+    "Ses clients sont plus riches",
+    "Ses sacs sont plus grands",
+    "Ses fournisseurs lui interdisent les promotions"
+   ],
+   "a": 0,
+   "e": "Une grande chaîne négocie de gros rabais avec ses fournisseurs. Le petit magasin a aussi un loyer élevé pour peu de ventes. On y paie donc la proximité et les horaires, ce qui peut valoir le coup."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Qu'est-ce que le « pouvoir d'achat » ?",
+   "o": [
+    "Ce que les revenus permettent d'acheter",
+    "Le droit d'entrer en magasin",
+    "Le montant d'un crédit",
+    "La force d'une entreprise",
+    "Le nombre de soldes",
+    "Le prix d'un panier",
+    "La valeur d'une maison",
+    "Le droit de rendre un article sous quatorze jours"
+   ],
+   "a": 0,
+   "e": "Si ton salaire monte de 2 % et les prix de 4 %, tu es plus pauvre même avec plus d'argent. Il faut donc toujours comparer les deux. C'est l'une des premières préoccupations des électeurs dans beaucoup de pays."
+  },
+  {
+   "t": "argent",
+   "d": 2,
+   "q": "Pourquoi les très petits crédits à la consommation peuvent-ils être dangereux ?",
+   "o": [
+    "Leur taux est souvent très élevé",
+    "Ils sont interdits",
+    "Ils durent toute la vie",
+    "Ils sont payés en or",
+    "Ils baissent le salaire",
+    "Ils exigent une maison",
+    "Ils sont réservés aux riches",
+    "Ils obligent à changer de banque chaque année"
+   ],
+   "a": 0,
+   "e": "Payer en plusieurs fois donne l'impression de ne rien dépenser. En accumuler plusieurs peut mener au surendettement. En France, la loi fixe un taux maximum, le taux d'usure, et la Banque de France aide les personnes surendettées."
+  }
+ ]
+}

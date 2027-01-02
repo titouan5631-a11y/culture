@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Laquelle de ces sources d'énergie est renouvelable ?",
+   "o": [
+    "Le vent",
+    "Le charbon",
+    "Le pétrole",
+    "Le gaz naturel",
+    "L'uranium",
+    "Le diesel",
+    "Le fioul",
+    "L'essence"
+   ],
+   "a": 0,
+   "e": "Renouvelable veut dire qu'elle se reconstitue au moins aussi vite qu'on l'utilise. Le charbon ou le pétrole ont mis des millions d'années à se former. Le vent a un défaut : il ne souffle pas toujours quand on en a besoin."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Avec quoi produit-on la plus grande part de l'électricité en France ?",
+   "o": [
+    "Le nucléaire",
+    "Le charbon",
+    "Le pétrole",
+    "Le gaz",
+    "Le bois",
+    "Le solaire",
+    "Le vent",
+    "Les déchets"
+   ],
+   "a": 0,
+   "e": "Il fournit environ les deux tiers du courant, une part très rare dans le monde. Il émet peu de CO2, mais pose la question des déchets et du coût des centrales. L'eau des barrages arrive en général en deuxième position."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Quel gaz, rejeté en brûlant du pétrole ou du charbon, réchauffe surtout le climat ?",
+   "o": [
+    "Le dioxyde de carbone",
+    "L'oxygène",
+    "L'hélium",
+    "L'azote",
+    "L'hydrogène",
+    "L'argon",
+    "Le néon",
+    "Le protoxyde de sodium"
+   ],
+   "a": 0,
+   "e": "Il retient une partie de la chaleur de la Terre, comme une couverture. Un peu est indispensable : sans effet de serre, la planète serait gelée. C'est l'ajout rapide, depuis la révolution industrielle, qui pose problème."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "À partir de quoi fabrique-t-on l'essence ?",
+   "o": [
+    "Le pétrole",
+    "Le charbon de bois",
+    "L'eau de mer",
+    "L'uranium",
+    "Le sable",
+    "Le fer",
+    "Le sel",
+    "Le caoutchouc"
+   ],
+   "a": 0,
+   "e": "Une raffinerie chauffe le pétrole et sépare ses composants : essence, gazole, kérosène, bitume. Il sert aussi à faire des plastiques, des vêtements et des médicaments. S'en passer demande donc bien plus que changer de voiture."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Que transforme un panneau solaire photovoltaïque ?",
+   "o": [
+    "La lumière en électricité",
+    "La chaleur en eau",
+    "Le vent en lumière",
+    "L'eau en gaz",
+    "Le bruit en courant",
+    "Le sable en verre",
+    "L'air en chaleur",
+    "L'électricité en lumière"
+   ],
+   "a": 0,
+   "e": "Il fonctionne même par temps nuageux, mais moins bien. Son prix s'est effondré depuis 2010, surtout grâce à la production de masse en Chine. Reste à stocker le courant pour la nuit, avec des batteries ou des barrages."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Quel est le geste le plus efficace pour réduire le chauffage d'une maison mal protégée ?",
+   "o": [
+    "Mieux l'isoler",
+    "Repeindre les murs",
+    "Éteindre la télévision",
+    "Changer les rideaux",
+    "Ouvrir les fenêtres",
+    "Acheter un tapis",
+    "Laver moins souvent",
+    "Déplacer le canapé"
+   ],
+   "a": 0,
+   "e": "Sinon, la chaleur s'échappe par le toit, les murs et les fenêtres. Le toit est souvent la première fuite, car l'air chaud monte. L'énergie la moins chère et la moins polluante est celle qu'on n'a pas besoin de produire."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Quel combustible a fait tourner les premières machines de la révolution industrielle ?",
+   "o": [
+    "Le charbon",
+    "L'uranium",
+    "Le gaz de schiste",
+    "L'essence",
+    "L'hydrogène",
+    "Le kérosène",
+    "L'éthanol",
+    "Le propane"
+   ],
+   "a": 0,
+   "e": "En brûlant, il chauffait l'eau dont la vapeur poussait les pistons. La Grande-Bretagne en avait beaucoup, près de la surface et près des ports. Il reste aujourd'hui l'une des premières sources d'électricité au monde."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Que fait un barrage hydroélectrique pour produire du courant ?",
+   "o": [
+    "L'eau qui tombe fait tourner une turbine",
+    "L'eau est chauffée au gaz",
+    "L'eau est changée en pétrole",
+    "Le lac attire la foudre",
+    "Le béton produit de la chaleur",
+    "Les poissons activent une roue",
+    "L'eau gelée se dilate",
+    "Le poids du lac écrase des ressorts géants"
+   ],
+   "a": 0,
+   "e": "Il peut démarrer en quelques minutes, ce qui aide lors des pics de consommation. L'énergie est propre, mais la construction peut noyer des vallées et déplacer des villages. Celui des Trois-Gorges, en Chine, a déplacé plus d'un million de personnes."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Quel métal, présent dans la plupart des batteries de téléphone, leur donne son nom ?",
+   "o": [
+    "Le lithium",
+    "L'or",
+    "Le fer",
+    "Le plomb",
+    "L'argent",
+    "Le zinc",
+    "L'étain",
+    "Le mercure"
+   ],
+   "a": 0,
+   "e": "C'est le plus léger des métaux, donc idéal pour stocker beaucoup d'énergie sans alourdir l'appareil. Il vient surtout d'Australie, du Chili et de Chine. Son extraction peut consommer ou polluer de l'eau dans des régions très sèches."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Que signifie l'unité « kWh » sur une facture d'électricité ?",
+   "o": [
+    "Une quantité d'énergie utilisée",
+    "La vitesse du courant",
+    "Le prix d'un appareil",
+    "La taille du compteur",
+    "La température du logement",
+    "La puissance du fournisseur",
+    "Le nombre de prises",
+    "La durée du contrat"
+   ],
+   "a": 0,
+   "e": "Un appareil de 1 000 watts allumé une heure consomme 1 kWh. Un radiateur ou un four pèse donc bien plus qu'une ampoule LED. Savoir cela évite de se focaliser sur les petits gestes en oubliant les gros."
+  },
+  {
+   "t": "energie",
+   "d": 1,
+   "q": "Quel grand pays est le premier producteur mondial de pétrole ces dernières années ?",
+   "o": [
+    "Les États-Unis",
+    "La France",
+    "Le Japon",
+    "L'Inde",
+    "L'Allemagne",
+    "L'Espagne",
+    "L'Australie",
+    "Le Maroc"
+   ],
+   "a": 0,
+   "e": "On pense souvent à l'Arabie saoudite, mais le pétrole de schiste a tout changé depuis 2010. Les Américains importaient massivement, ils sont devenus de gros vendeurs. Cela a modifié leur intérêt pour le Moyen-Orient."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Pourquoi ne peut-on pas compter uniquement sur l'éolien et le solaire sans stockage ?",
+   "o": [
+    "Leur production varie avec la météo",
+    "Ils produisent trop de CO2",
+    "Ils sont interdits la nuit",
+    "Ils usent le réseau",
+    "Ils consomment du gaz",
+    "Ils ne marchent qu'en été",
+    "Ils exigent de l'uranium",
+    "Leur courant est différent de celui des maisons"
+   ],
+   "a": 0,
+   "e": "Or le réseau doit produire à chaque instant ce qui est consommé. Il faut donc du stockage, des liens avec les voisins ou d'autres centrales en soutien. Le défi n'est pas seulement de produire, mais de produire au bon moment."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Quelle organisation de pays producteurs cherche à influencer le prix du pétrole ?",
+   "o": [
+    "L'OPEP",
+    "L'OTAN",
+    "L'UNESCO",
+    "L'OMS",
+    "La FIFA",
+    "L'OCDE",
+    "La BCE",
+    "La NASA"
+   ],
+   "a": 0,
+   "e": "Ses membres s'accordent pour produire plus ou moins : moins de barils, et le prix monte. Le groupe est fondé en 1960, à une époque où des compagnies occidentales dominaient le marché. Mais chacun est tenté de tricher en vendant plus que promis."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Pourquoi l'eau potable est-elle une ressource limitée alors que la Terre est couverte d'eau ?",
+   "o": [
+    "Presque toute l'eau est salée",
+    "L'eau s'échappe dans l'espace",
+    "L'eau est trop profonde",
+    "Les nuages la gardent",
+    "L'eau change de goût",
+    "Les poissons la boivent",
+    "L'eau douce est interdite",
+    "L'eau de pluie est toxique"
+   ],
+   "a": 0,
+   "e": "Environ 97 % de l'eau est dans les mers, et l'essentiel de l'eau douce est gelé ou sous terre. On peut dessaler, mais cela coûte de l'énergie et rejette du sel. L'agriculture utilise à elle seule environ 70 % de l'eau prélevée."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Qu'est-ce que le recyclage de l'aluminium permet surtout d'économiser ?",
+   "o": [
+    "Énormément d'énergie",
+    "Du papier",
+    "Du pétrole brut seulement",
+    "Du sel",
+    "De la peinture",
+    "Du verre",
+    "Du bois",
+    "De l'oxygène"
+   ],
+   "a": 0,
+   "e": "Refondre une canette demande environ 95 % d'énergie en moins que fabriquer du métal neuf. Et on peut recommencer presque sans fin. Le plastique, lui, se recycle beaucoup moins bien et perd souvent en qualité."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Pourquoi une voiture électrique n'est-elle pas totalement propre ?",
+   "o": [
+    "Sa batterie et son courant ont un impact",
+    "Elle brûle de l'huile",
+    "Elle rejette du CO2 en roulant",
+    "Elle fait plus de bruit",
+    "Elle consomme de l'essence la nuit",
+    "Ses pneus sont radioactifs",
+    "Elle fond au soleil",
+    "Elle use les routes et rejette de la vapeur toxique"
+   ],
+   "a": 0,
+   "e": "Fabriquer la batterie pollue, et le courant peut venir du charbon. Sur toute sa vie, en Europe, elle émet pourtant nettement moins qu'une voiture à essence. Une petite voiture, ou un vélo, reste encore mieux."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Quel pays d'Europe du Nord s'est enrichi grâce au pétrole et place l'argent pour l'avenir ?",
+   "o": [
+    "La Norvège",
+    "La Finlande",
+    "Le Danemark",
+    "L'Estonie",
+    "L'Irlande",
+    "La Lettonie",
+    "La Belgique",
+    "L'Autriche"
+   ],
+   "a": 0,
+   "e": "Son fonds souverain est l'un des plus gros du monde. Le pays ne dépense chaque année qu'une petite part de cette fortune. Il évite ainsi que l'argent facile fausse l'économie et pense aux générations suivantes."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Que fait-on, dans une centrale nucléaire, avec la chaleur produite ?",
+   "o": [
+    "On fait de la vapeur qui entraîne une turbine",
+    "On chauffe directement les fils",
+    "On la transforme en pétrole",
+    "On la stocke en bouteilles",
+    "On éclaire la centrale",
+    "On la jette en mer pour rien",
+    "On fabrique du gaz",
+    "On la transforme directement en courant avec des miroirs"
+   ],
+   "a": 0,
+   "e": "L'atome sert donc à faire bouillir de l'eau, comme le charbon ou le gaz. Le nuage blanc au-dessus des tours est de la vapeur, pas de la fumée polluante. La grande différence est l'absence de CO2 pendant la production."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Quel accident nucléaire a lieu en Ukraine soviétique en 1986 ?",
+   "o": [
+    "Tchernobyl",
+    "Fukushima",
+    "Three Mile Island",
+    "Hiroshima",
+    "Seveso",
+    "Bhopal",
+    "Flamanville",
+    "Nagasaki"
+   ],
+   "a": 0,
+   "e": "Un test mal préparé et des défauts de conception font exploser un réacteur. Les autorités soviétiques cachent d'abord l'ampleur du drame. Cet accident a nourri la méfiance envers le nucléaire dans toute l'Europe."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Pourquoi les terres rares sont-elles au cœur de tensions entre grandes puissances ?",
+   "o": [
+    "Elles servent à l'électronique et aux moteurs",
+    "Elles se mangent",
+    "Elles remplacent l'eau",
+    "Elles rendent les sols fertiles",
+    "Elles servent de monnaie",
+    "Elles font pousser le blé",
+    "Elles guérissent des maladies",
+    "Elles permettent de cultiver dans des régions désertiques"
+   ],
+   "a": 0,
+   "e": "Ces métaux ne sont pas si rares, mais difficiles et polluants à séparer. La Chine domine leur raffinage et peut limiter les ventes. C'est un moyen de pression, un peu comme le pétrole dans les années 1970."
+  },
+  {
+   "t": "energie",
+   "d": 2,
+   "q": "Dans un logement français, qu'est-ce qui consomme en général le plus d'énergie ?",
+   "o": [
+    "Le chauffage",
+    "La télévision",
+    "Les ampoules",
+    "Le réfrigérateur",
+    "Le chargeur de téléphone",
+    "L'ordinateur",
+    "Le lave-vaisselle",
+    "La box internet"
+   ],
+   "a": 0,
+   "e": "Il représente environ les deux tiers de l'énergie d'un logement. L'eau chaude vient souvent ensuite. Baisser d'un degré fait économiser autour de 7 %, bien plus que de débrancher un chargeur."
+  }
+ ]
+}

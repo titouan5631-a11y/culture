@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Dans quelle ville du Japon tombe la première bombe atomique, le 6 août 1945 ?",
+   "o": [
+    "Hiroshima",
+    "Tokyo",
+    "Nagasaki",
+    "Osaka",
+    "Kyoto",
+    "Yokohama",
+    "Kobe",
+    "Sapporo"
+   ],
+   "a": 0,
+   "e": "Nagasaki est frappée trois jours plus tard, et le Japon capitule le 15 août. Les historiens débattent encore : la bombe a-t-elle évité une invasion sanglante, ou le Japon allait-il céder ? L'arme nucléaire n'a plus jamais servi en guerre depuis."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Quel abri creusé dans le sol symbolise la guerre de 1914-1918 ?",
+   "o": [
+    "La tranchée",
+    "Le château fort",
+    "Le bunker atomique",
+    "La caverne",
+    "Le rempart",
+    "La tour de guet",
+    "Le donjon",
+    "Le sous-marin"
+   ],
+   "a": 0,
+   "e": "Les soldats s'y protégeaient des mitrailleuses et des obus. Ils y vivaient dans la boue, le froid et les rats, parfois pendant des années. Le front bougeait à peine malgré des centaines de milliers de morts."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Comment appelle-t-on la fin des combats décidée par deux armées, comme le 11 novembre 1918 ?",
+   "o": [
+    "Un armistice",
+    "Une mobilisation",
+    "Un embargo",
+    "Une conquête",
+    "Une alliance",
+    "Une retraite",
+    "Un siège",
+    "Une embuscade"
+   ],
+   "a": 0,
+   "e": "Il arrête les combats, mais ce n'est pas encore la paix. Celle-ci vient avec un traité, signé en 1919 à Versailles pour l'Allemagne. Entre les deux, tout se négocie, et le vaincu a peu de poids."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "À quoi servent les casques bleus ?",
+   "o": [
+    "À aider à maintenir la paix",
+    "À éteindre des incendies",
+    "À conquérir des pays",
+    "À surveiller les prisons",
+    "À garder l'Élysée",
+    "À protéger des banques",
+    "À former des pilotes",
+    "À défendre les frontières de l'Europe"
+   ],
+   "a": 0,
+   "e": "Ce sont des soldats prêtés à l'ONU par des pays membres. Ils ne peuvent en général tirer que pour se défendre ou protéger des civils. Leur échec à Srebrenica et au Rwanda a montré les limites d'une mission sans vrais moyens."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Quel véhicule blindé apparaît sur les champs de bataille en 1916 ?",
+   "o": [
+    "Le char d'assaut",
+    "L'hélicoptère",
+    "La moto",
+    "Le porte-avions",
+    "Le drone",
+    "La jeep",
+    "Le planeur",
+    "La locomotive"
+   ],
+   "a": 0,
+   "e": "Les Britanniques l'utilisent pour franchir les barbelés et les tranchées. Lents et souvent en panne, les premiers modèles déçoivent. Vingt ans plus tard, bien combinés avec l'aviation, ils rendent la guerre beaucoup plus rapide."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Quel empereur français est battu à Waterloo en 1815 ?",
+   "o": [
+    "Napoléon Ier",
+    "Napoléon III",
+    "Charlemagne",
+    "Louis XIV",
+    "Louis XVIII",
+    "François Ier",
+    "Charles X",
+    "Henri IV"
+   ],
+   "a": 0,
+   "e": "Il affrontait les Britanniques de Wellington, rejoints en fin de journée par les Prussiens. Il est ensuite exilé sur l'île de Sainte-Hélène. En anglais comme en français, le mot « Waterloo » désigne depuis une défaite totale."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Qui étaient les résistants en France entre 1940 et 1944 ?",
+   "o": [
+    "Des gens qui luttaient contre l'occupant",
+    "Des soldats allemands",
+    "Des marchands d'armes",
+    "Des policiers de Vichy",
+    "Des espions japonais",
+    "Des prisonniers de droit commun",
+    "Des touristes bloqués",
+    "Des soldats français envoyés travailler en Allemagne"
+   ],
+   "a": 0,
+   "e": "Ils imprimaient des journaux, cachaient des personnes, sabotaient des trains ou renseignaient Londres. Ils étaient une minorité et risquaient la torture ou la mort. Jean Moulin a réussi à unir leurs groupes en 1943."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Comment s'appelle une arme lancée sous l'eau contre un navire ?",
+   "o": [
+    "Une torpille",
+    "Une grenade",
+    "Une flèche",
+    "Un obus",
+    "Un missile de croisière",
+    "Une catapulte",
+    "Une baïonnette",
+    "Un mortier"
+   ],
+   "a": 0,
+   "e": "Les sous-marins allemands l'ont utilisée pour couper le ravitaillement du Royaume-Uni. En 1915, le naufrage du paquebot Lusitania, avec des Américains à bord, a choqué les États-Unis. Priver l'ennemi de nourriture peut compter autant qu'une bataille."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Dans le jeu d'échecs comme à la guerre, qu'est-ce qu'une stratégie ?",
+   "o": [
+    "Un plan pour atteindre son but",
+    "Un coup de chance",
+    "Une règle du jeu",
+    "Une pause",
+    "Une arme secrète",
+    "Une erreur",
+    "Un uniforme",
+    "Un combat rapide entre deux ennemis"
+   ],
+   "a": 0,
+   "e": "La stratégie fixe le but et les moyens ; la tactique est la façon de gagner un combat précis. On peut gagner toutes les batailles et perdre la guerre. C'est souvent ce qu'on dit des Américains au Vietnam."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Quelle guerre oppose le Nord et le Sud des États-Unis de 1861 à 1865 ?",
+   "o": [
+    "La guerre de Sécession",
+    "La guerre d'Indépendance",
+    "La guerre de Corée",
+    "La guerre du Vietnam",
+    "La guerre du Golfe",
+    "La guerre de Sept Ans",
+    "La guerre froide",
+    "La guerre des Boers"
+   ],
+   "a": 0,
+   "e": "Le Sud veut quitter le pays pour garder l'esclavage, dont vivent ses plantations. Le Nord, plus peuplé et plus industriel, l'emporte. Ce conflit a tué plus d'Américains que n'importe quelle autre guerre."
+  },
+  {
+   "t": "guerre",
+   "d": 1,
+   "q": "Qu'appelle-t-on un « cessez-le-feu » ?",
+   "o": [
+    "Un arrêt des tirs, souvent temporaire",
+    "Une interdiction de fumer",
+    "Un traité définitif",
+    "Une victoire totale",
+    "Un ordre d'attaque",
+    "Un échange de territoires",
+    "Une parade militaire",
+    "Un accord qui fixe les nouvelles frontières"
+   ],
+   "a": 0,
+   "e": "Il permet de soigner, de nourrir les civils ou de négocier. Mais chaque camp peut aussi en profiter pour se réarmer. Sans accord politique ensuite, les combats reprennent souvent."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Qu'est-ce que le ravitaillement, ou « logistique », d'une armée ?",
+   "o": [
+    "Lui apporter vivres, carburant et munitions",
+    "Lui donner des médailles",
+    "Écrire son histoire",
+    "Choisir ses généraux",
+    "Peindre ses véhicules",
+    "Lui trouver un hymne",
+    "Organiser ses défilés",
+    "Préparer les discours des généraux avant l'attaque"
+   ],
+   "a": 0,
+   "e": "Une armée consomme chaque jour des tonnes de matériel. Sans ponts, routes et camions, même les meilleurs soldats s'arrêtent. C'est pourquoi on attaque si souvent les voies ferrées et les dépôts."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Dans la légende, comment les Grecs réussissent-ils à entrer dans Troie ?",
+   "o": [
+    "Cachés dans un cheval de bois",
+    "En creusant un tunnel",
+    "En payant le roi",
+    "Avec des éléphants",
+    "En détournant un fleuve",
+    "Déguisés en prêtres",
+    "En affamant la ville",
+    "Par une porte ouverte par un espion troyen"
+   ],
+   "a": 0,
+   "e": "Les Troyens font entrer eux-mêmes ce qu'ils prennent pour un cadeau. L'histoire montre la force de la ruse contre des murs solides. En informatique, un « cheval de Troie » est un programme piégé que l'on installe soi-même."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Pourquoi les Alliés utilisent-ils de faux chars gonflables en Angleterre en 1944 ?",
+   "o": [
+    "Pour tromper les Allemands",
+    "Pour amuser les enfants",
+    "Pour économiser l'essence",
+    "Pour former les pilotes",
+    "Pour traverser la Manche",
+    "Pour tourner un film",
+    "Pour loger les soldats",
+    "Pour cacher des blessés"
+   ],
+   "a": 0,
+   "e": "Le but était de faire croire à un débarquement dans le Pas-de-Calais. De faux messages radio et des agents doubles complétaient le tableau. L'armée allemande a gardé des troupes au mauvais endroit, même après le 6 juin."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Que protègent les conventions de Genève ?",
+   "o": [
+    "Les blessés, prisonniers et civils",
+    "Les secrets militaires",
+    "Les frontières maritimes",
+    "Les usines d'armes",
+    "Les généraux vaincus",
+    "Les animaux de guerre",
+    "Les brevets d'armes",
+    "Les pays qui refusent de prendre parti"
+   ],
+   "a": 0,
+   "e": "Même la guerre a des règles : on ne tue pas un prisonnier et on ne vise pas un hôpital. La première date de 1864, inspirée par Henry Dunant, fondateur de la Croix-Rouge. Les violer est un crime de guerre, même si les coupables sont rarement jugés."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Qu'est-ce que la « conscription » ?",
+   "o": [
+    "Le service militaire obligatoire",
+    "Une décoration",
+    "Un impôt de guerre",
+    "Un camp de prisonniers",
+    "Un code secret",
+    "Une désertion",
+    "Une alliance navale",
+    "L'achat d'armes à un pays étranger allié"
+   ],
+   "a": 0,
+   "e": "Elle fournit beaucoup de soldats pour peu d'argent. En France, l'appel obligatoire a été suspendu, avec une décision annoncée en 1996 : l'armée est devenue professionnelle. Depuis la guerre en Ukraine, plusieurs pays européens en rediscutent."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Pourquoi un porte-avions est-il si utile à une grande puissance ?",
+   "o": [
+    "Il sert de base aérienne mobile",
+    "Il est invisible",
+    "Il ne consomme rien",
+    "Il coule les sous-marins seul",
+    "Il transporte des touristes",
+    "Il coûte peu cher",
+    "Il n'a pas d'équipage",
+    "Il peut voler"
+   ],
+   "a": 0,
+   "e": "Il permet d'agir loin de chez soi sans demander une piste à un pays voisin. L'envoyer près d'une zone de crise est déjà un message. Mais il coûte très cher, doit être protégé par d'autres navires et devient vulnérable aux missiles."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Quelle tactique les Russes utilisent-ils contre Napoléon en 1812 ?",
+   "o": [
+    "Reculer en détruisant les ressources",
+    "Attaquer Paris",
+    "Se rendre aussitôt",
+    "Construire un mur",
+    "Acheter ses généraux",
+    "Attendre les Chinois",
+    "Combattre en mer",
+    "Livrer une grande bataille dès la frontière"
+   ],
+   "a": 0,
+   "e": "C'est la terre brûlée : l'armée qui avance ne trouve plus rien à manger. Napoléon prend Moscou, mais la ville brûle et le tsar ne négocie pas. La faim, le froid et les attaques détruisent presque toute son armée au retour."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Qu'est-ce qu'une guerre civile ?",
+   "o": [
+    "Une guerre entre habitants d'un même pays",
+    "Une guerre sans armes",
+    "Une guerre entre deux rois",
+    "Une guerre menée en mer",
+    "Une guerre très courte",
+    "Une guerre sans soldats blessés",
+    "Une guerre contre l'ONU",
+    "Une guerre où l'on n'utilise que des armes anciennes"
+   ],
+   "a": 0,
+   "e": "Elle est souvent plus longue et cruelle, car chacun doit vivre ensuite avec l'ancien ennemi. Des pays étrangers soutiennent fréquemment un camp, comme en Espagne en 1936 ou en Syrie après 2011. L'aide extérieure fait alors durer le conflit."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Quel avantage donnaient les radars aux Britanniques en 1940 ?",
+   "o": [
+    "Repérer les avions ennemis à l'avance",
+    "Voler plus vite",
+    "Brouiller la météo",
+    "Lire les pensées",
+    "Éclairer les villes",
+    "Guider les bateaux de pêche",
+    "Parler aux sous-marins",
+    "Écouter les conversations des chefs allemands"
+   ],
+   "a": 0,
+   "e": "Ils pouvaient envoyer leurs chasseurs au bon moment au lieu de patrouiller sans cesse. Moins nombreux, ils économisaient ainsi pilotes et carburant. Savoir avant l'autre vaut souvent plus qu'être le plus fort."
+  },
+  {
+   "t": "guerre",
+   "d": 2,
+   "q": "Pourquoi les cyberattaques intéressent-elles les États ?",
+   "o": [
+    "Elles nuisent sans qu'on soit sûr du coupable",
+    "Elles sont légales partout",
+    "Elles ne coûtent jamais rien",
+    "Elles réparent les réseaux",
+    "Elles remplacent les diplomates",
+    "Elles sont annoncées à l'avance",
+    "Elles ne touchent que les jeux",
+    "Elles permettent d'occuper un territoire sans y envoyer de soldats"
+   ],
+   "a": 0,
+   "e": "On peut bloquer un hôpital, une banque ou un réseau électrique à distance. Comme l'auteur nie, il est difficile de répondre. Ces actions restent souvent juste en dessous de ce qui déclencherait une vraie guerre."
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Quel est le livre sacré de l'islam ?",
+   "o": [
+    "Le Coran",
+    "La Bible",
+    "La Torah",
+    "Les Védas",
+    "Le Talmud",
+    "Les Évangiles",
+    "Le Livre des morts",
+    "L'Iliade"
+   ],
+   "a": 0,
+   "e": "Pour les musulmans, il transmet la parole de Dieu révélée à Mahomet au VIIe siècle. Il est en arabe, ce qui a donné à cette langue une place mondiale. Une grande majorité des musulmans ne sont pourtant pas arabes."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Comment s'appelle le lieu de culte des juifs ?",
+   "o": [
+    "La synagogue",
+    "L'église",
+    "La mosquée",
+    "La pagode",
+    "Le temple hindou",
+    "La cathédrale",
+    "Le monastère",
+    "La chapelle"
+   ],
+   "a": 0,
+   "e": "On y prie, on y étudie et on s'y retrouve. Elle a pris de l'importance après la destruction du Temple de Jérusalem en 70. Une religion qui peut vivre partout sans un lieu unique résiste mieux à l'exil."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Dans quelle ville se trouve la Kaaba, vers laquelle prient les musulmans ?",
+   "o": [
+    "La Mecque",
+    "Jérusalem",
+    "Médine",
+    "Le Caire",
+    "Istanbul",
+    "Bagdad",
+    "Damas",
+    "Téhéran"
+   ],
+   "a": 0,
+   "e": "Tout musulman qui le peut doit y aller une fois dans sa vie : c'est le hajj. Plus d'un million de pèlerins s'y rassemblent chaque année. Garder ce lieu donne à l'Arabie saoudite un grand prestige dans le monde musulman."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Que fête-t-on à Pâques chez les chrétiens ?",
+   "o": [
+    "La résurrection de Jésus",
+    "La naissance de Jésus",
+    "La fin du monde",
+    "Le baptême de Clovis",
+    "L'arrivée du printemps seulement",
+    "La mort de Moïse",
+    "La création du pape",
+    "Le départ des apôtres"
+   ],
+   "a": 0,
+   "e": "C'est la fête chrétienne la plus importante, plus encore que Noël. Sa date change chaque année, car elle dépend de la Lune. Les œufs et les lapins viennent de traditions populaires liées au printemps."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Qui est le chef de l'Église catholique ?",
+   "o": [
+    "Le pape",
+    "L'imam",
+    "Le rabbin",
+    "Le dalaï-lama",
+    "Le patriarche de Moscou",
+    "Le roi d'Angleterre",
+    "Le pasteur",
+    "Le cardinal de Paris"
+   ],
+   "a": 0,
+   "e": "Il vit au Vatican, le plus petit État du monde, à l'intérieur de Rome. Il est élu par les cardinaux lors d'un conclave. Plus d'un milliard de personnes sont catholiques, ce qui lui donne une influence bien au-delà de son territoire."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Quel objet est le principal symbole du christianisme ?",
+   "o": [
+    "La croix",
+    "Le croissant",
+    "L'étoile à six branches",
+    "La roue",
+    "Le chandelier",
+    "Le lotus",
+    "Le tambour",
+    "Le triangle"
+   ],
+   "a": 0,
+   "e": "C'était un instrument d'exécution chez les Romains, et Jésus y est mort selon les Évangiles. Les chrétiens en ont fait un signe d'espoir, lié à la résurrection. Transformer un symbole de honte en fierté est un mécanisme que l'on retrouve dans beaucoup de mouvements."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Comment appelle-t-on quelqu'un qui ne croit en aucun dieu ?",
+   "o": [
+    "Un athée",
+    "Un moine",
+    "Un laïc",
+    "Un prophète",
+    "Un pèlerin",
+    "Un converti",
+    "Un orthodoxe",
+    "Un polythéiste"
+   ],
+   "a": 0,
+   "e": "L'agnostique, lui, pense qu'on ne peut pas savoir. Laïc est autre chose : la laïcité est une règle de l'État, neutre envers toutes les croyances. On peut donc être très croyant et défendre la laïcité."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Quel dieu grec est le roi des dieux et lance la foudre ?",
+   "o": [
+    "Zeus",
+    "Poséidon",
+    "Hadès",
+    "Apollon",
+    "Arès",
+    "Hermès",
+    "Dionysos",
+    "Héphaïstos"
+   ],
+   "a": 0,
+   "e": "Les Romains l'appellent Jupiter, ce qui a donné le mot « jeudi ». Les Grecs se servaient de ces histoires pour expliquer la nature et les passions humaines. Leurs dieux sont jaloux et colériques, comme nous."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Quelle religion compte le plus de fidèles dans le monde ?",
+   "o": [
+    "Le christianisme",
+    "L'islam",
+    "L'hindouisme",
+    "Le bouddhisme",
+    "Le judaïsme",
+    "Le sikhisme",
+    "Le taoïsme",
+    "Le shintoïsme"
+   ],
+   "a": 0,
+   "e": "Il rassemble plus de deux milliards de personnes, entre catholiques, protestants et orthodoxes. L'islam suit, avec une croissance plus rapide, surtout car ses fidèles sont plus jeunes. Le centre du christianisme s'est déplacé vers l'Afrique et l'Amérique latine."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Pendant le ramadan, que font les musulmans pratiquants du lever au coucher du soleil ?",
+   "o": [
+    "Ils ne mangent pas et ne boivent pas",
+    "Ils ne parlent pas",
+    "Ils voyagent à pied",
+    "Ils ne travaillent pas",
+    "Ils dorment toute la journée",
+    "Ils restent dans le noir",
+    "Ils lisent sans pause",
+    "Ils mangent seulement des fruits et du lait"
+   ],
+   "a": 0,
+   "e": "Ce jeûne apprend la maîtrise de soi et rappelle la situation des plus pauvres. Les malades, les enfants ou les femmes enceintes en sont dispensés. Le soir, le repas partagé en fait aussi un moment très familial."
+  },
+  {
+   "t": "religions",
+   "d": 1,
+   "q": "Que fête-t-on à Noël dans la tradition chrétienne ?",
+   "o": [
+    "La naissance de Jésus",
+    "La mort de Jésus",
+    "Le jour de l'An",
+    "La fin du jeûne",
+    "La moisson",
+    "La victoire de Constantin",
+    "La création du monde",
+    "L'arrivée de Moïse"
+   ],
+   "a": 0,
+   "e": "La Bible ne donne pas de date. Le 25 décembre est choisi au IVe siècle, proche de fêtes romaines liées au retour de la lumière. Beaucoup de non-croyants le fêtent aujourd'hui comme un moment familial."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "Quelle ville est sainte à la fois pour les juifs, les chrétiens et les musulmans ?",
+   "o": [
+    "Jérusalem",
+    "Rome",
+    "La Mecque",
+    "Constantinople",
+    "Athènes",
+    "Bethléem",
+    "Alexandrie",
+    "Babylone"
+   ],
+   "a": 0,
+   "e": "On y trouve le mur des Lamentations, le Saint-Sépulcre et l'esplanade des Mosquées, à quelques centaines de mètres. Chacun y voit le cœur de son histoire. C'est une des raisons pour lesquelles le conflit israélo-palestinien est si difficile à régler."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "Quelle grande religion croit à la réincarnation et au karma ?",
+   "o": [
+    "L'hindouisme",
+    "L'islam",
+    "Le judaïsme",
+    "Le protestantisme",
+    "Le catholicisme",
+    "L'orthodoxie",
+    "L'anglicanisme",
+    "Le calvinisme"
+   ],
+   "a": 0,
+   "e": "Les actes d'une vie influencent la suivante. Cette religion, surtout présente en Inde, a de très nombreux dieux et aucun fondateur unique. Le bouddhisme a repris et transformé certaines de ces idées."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "Dans une église protestante, qui dirige en général le culte ?",
+   "o": [
+    "Un pasteur",
+    "Un évêque",
+    "Un cardinal",
+    "Un moine",
+    "Un imam",
+    "Un rabbin",
+    "Un abbé",
+    "Un nonce"
+   ],
+   "a": 0,
+   "e": "Contrairement au prêtre catholique, il peut se marier, et dans beaucoup d'Églises ce peut être une femme. Les protestants insistent sur la lecture directe de la Bible. L'intérieur de leurs temples est souvent plus simple, avec peu d'images."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "Quel moine allemand lance la Réforme protestante en 1517 ?",
+   "o": [
+    "Martin Luther",
+    "Jean Calvin",
+    "François d'Assise",
+    "Ignace de Loyola",
+    "Érasme",
+    "Thomas d'Aquin",
+    "Henri VIII",
+    "Benoît de Nursie"
+   ],
+   "a": 0,
+   "e": "Il critique la vente des indulgences, qui promettaient de réduire les peines après la mort contre de l'argent. L'imprimerie répand ses idées en quelques semaines. Des princes le soutiennent aussi parce qu'ils veulent échapper à Rome."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "Quelles sont les deux grandes branches de l'islam ?",
+   "o": [
+    "Sunnites et chiites",
+    "Arabes et Perses",
+    "Catholiques et orthodoxes",
+    "Soufis et kurdes",
+    "Mecquois et Médinois",
+    "Turcs et Berbères",
+    "Imams et califes",
+    "Druzes et coptes"
+   ],
+   "a": 0,
+   "e": "Elles se séparent au VIIe siècle sur une question : qui doit succéder à Mahomet ? Les sunnites sont très majoritaires ; les chiites dominent en Iran. Aujourd'hui, la rivalité est souvent autant politique que religieuse."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "À quoi servaient les cathédrales au Moyen Âge, en plus de la prière ?",
+   "o": [
+    "À montrer la puissance de la ville et de l'évêque",
+    "À loger l'armée",
+    "À stocker le charbon",
+    "À rendre la monnaie",
+    "À remplacer les écoles de guerre",
+    "À cacher le roi",
+    "À observer la mer",
+    "À surveiller les impôts versés au roi par les marchands"
+   ],
+   "a": 0,
+   "e": "Les villes rivalisaient pour avoir la plus haute. Les vitraux et les sculptures racontaient la Bible à des gens qui ne savaient pas lire. Un chantier durait souvent plus d'un siècle et faisait vivre des centaines d'artisans."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "Pourquoi les juifs et les musulmans pratiquants ne mangent-ils pas de porc ?",
+   "o": [
+    "Leurs textes sacrés l'interdisent",
+    "Il est trop cher",
+    "Il n'existe pas en Asie",
+    "Il est sacré pour eux",
+    "La loi française l'interdit",
+    "Il se conserve mal partout",
+    "Les médecins l'ont décidé",
+    "C'est une règle adoptée par l'Union européenne"
+   ],
+   "a": 0,
+   "e": "Des chercheurs ont proposé des raisons d'hygiène ou de climat, sans accord définitif. Une autre explication est sociale : partager les mêmes règles à table renforce le groupe. Manger est l'un des moyens les plus forts de dire qui l'on est."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "Comment appelle-t-on une religion qui croit en un seul dieu ?",
+   "o": [
+    "Un monothéisme",
+    "Un polythéisme",
+    "Un athéisme",
+    "Un animisme",
+    "Un schisme",
+    "Un monarchisme",
+    "Un humanisme",
+    "Un rite"
+   ],
+   "a": 0,
+   "e": "Le judaïsme, le christianisme et l'islam en font partie. Dans l'Antiquité, la plupart des peuples avaient au contraire plusieurs dieux et en acceptaient volontiers de nouveaux. Croire en un dieu unique rend cette cohabitation plus difficile."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "Que faisaient les Égyptiens avec le corps de leurs pharaons morts ?",
+   "o": [
+    "Ils le momifiaient",
+    "Ils le brûlaient",
+    "Ils le jetaient dans le Nil",
+    "Ils l'exposaient sur la place",
+    "Ils l'envoyaient en mer",
+    "Ils le laissaient au désert",
+    "Ils le cachaient sous le palais",
+    "Ils le donnaient aux médecins"
+   ],
+   "a": 0,
+   "e": "Ils pensaient que l'âme avait besoin du corps pour vivre après la mort. On le séchait avec du sel, le natron, puis on l'enveloppait de bandes. Cette croyance explique aussi les trésors et la nourriture placés dans les tombes."
+  },
+  {
+   "t": "religions",
+   "d": 2,
+   "q": "Quel fleuve est sacré pour les hindous, qui viennent s'y baigner ?",
+   "o": [
+    "Le Gange",
+    "Le Nil",
+    "L'Indus",
+    "Le Mékong",
+    "Le Jourdain",
+    "Le Tigre",
+    "L'Amazone",
+    "Le Yangtsé"
+   ],
+   "a": 0,
+   "e": "Ils pensent que son eau purifie des fautes. À Varanasi, des familles y dispersent aussi les cendres de leurs morts. Il est pourtant très pollué, et l'État indien a du mal à le nettoyer malgré de gros budgets."
+  }
+ ]
+}

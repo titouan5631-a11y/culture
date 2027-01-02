@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Quel document français garantit depuis 1789 que « les hommes naissent libres et égaux en droits » ?",
+   "o": [
+    "La Déclaration des droits de l'homme",
+    "Le Code civil",
+    "Le traité de Versailles",
+    "L'édit de Nantes",
+    "La Magna Carta",
+    "Le Code du travail",
+    "La Charte de l'environnement",
+    "Le serment d'Hippocrate"
+   ],
+   "a": 0,
+   "e": "Elle affirme que la loi est la même pour tous et fait disparaître les privilèges de naissance. Mais l'égalité était loin d'être totale : les femmes et les esclaves restaient à l'écart. Le texte a toujours une valeur juridique en France."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Qui défend une personne accusée devant un tribunal ?",
+   "o": [
+    "L'avocat",
+    "Le procureur",
+    "Le greffier",
+    "Le juge",
+    "Le témoin",
+    "Le policier",
+    "L'huissier",
+    "Le notaire"
+   ],
+   "a": 0,
+   "e": "Le procureur, lui, parle au nom de la société et demande souvent une peine. Le juge écoute les deux et décide. Une personne sans argent peut avoir un avocat payé par l'État, grâce à l'aide juridictionnelle."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Comment appelle-t-on le texte qui fixe les règles les plus importantes d'un État ?",
+   "o": [
+    "La Constitution",
+    "Le Code de la route",
+    "Le règlement intérieur",
+    "Le Journal officiel",
+    "Le budget",
+    "Le traité",
+    "Le contrat",
+    "Le décret"
+   ],
+   "a": 0,
+   "e": "Toutes les autres lois doivent la respecter. Celle de la Ve République date de 1958. En France, le Conseil constitutionnel peut bloquer une loi qui lui est contraire."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Que signifie être « présumé innocent » ?",
+   "o": [
+    "Innocent tant qu'on n'est pas jugé coupable",
+    "Coupable mais libre",
+    "Innocent pour toujours",
+    "Jugé sans avocat",
+    "Témoin d'un crime",
+    "Puni avec sursis",
+    "Libéré pour bonne conduite",
+    "Condamné, mais dispensé d'aller en prison tout de suite"
+   ],
+   "a": 0,
+   "e": "Une arrestation ou un article de presse ne prouvent rien. Ce principe protège chacun de nous contre une erreur ou une vengeance. Sur les réseaux sociaux, il est souvent oublié : une accusation suffit à détruire une réputation."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "A-t-on le droit de publier la photo de quelqu'un sans son accord ?",
+   "o": [
+    "En général non, à cause du droit à l'image",
+    "Oui, toujours",
+    "Oui, si elle est belle",
+    "Oui, si c'est un ami",
+    "Oui, si elle est floue d'un côté",
+    "Oui, après 24 heures",
+    "Oui, en noir et blanc",
+    "Oui, dès que la photo a été prise dans la rue"
+   ],
+   "a": 0,
+   "e": "Chacun contrôle l'usage de son image, et pour un mineur il faut l'accord des parents. Il y a des exceptions, par exemple pour l'actualité ou une foule. Partager une photo intime sans accord est un délit puni de prison."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Que risque-t-on si l'on vend une contrefaçon, même sur internet ?",
+   "o": [
+    "Une amende et même la prison",
+    "Rien du tout",
+    "Un simple avertissement",
+    "Une baisse de note",
+    "Un retard de livraison",
+    "Une prime",
+    "Un impôt réduit",
+    "Une lettre de la marque seulement"
+   ],
+   "a": 0,
+   "e": "En France, la loi prévoit jusqu'à trois ans de prison et 300 000 € d'amende, et davantage dans les cas aggravés. Acheter ou transporter un faux est aussi risqué : la douane peut le saisir. Un prix beaucoup trop bas doit alerter."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Quel est le rôle d'un juge ?",
+   "o": [
+    "Appliquer la loi pour trancher un litige",
+    "Écrire les lois",
+    "Arrêter les suspects",
+    "Défendre un accusé",
+    "Diriger la prison",
+    "Payer les victimes",
+    "Élire les jurés",
+    "Conseiller le gouvernement sur les lois à écrire"
+   ],
+   "a": 0,
+   "e": "Il ne décide pas selon son humeur : il doit justifier sa décision par des textes. Il doit être indépendant du gouvernement et neutre entre les deux camps. Celui qui n'est pas d'accord peut en général faire appel."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Que peut faire une personne qui conteste un jugement ?",
+   "o": [
+    "Faire appel",
+    "Changer de pays",
+    "Payer le juge",
+    "Ignorer la décision",
+    "Voter une nouvelle loi",
+    "Écrire au pape",
+    "Demander un référendum",
+    "Recommencer le crime"
+   ],
+   "a": 0,
+   "e": "D'autres juges réexaminent alors toute l'affaire. Le but est de corriger les erreurs, car aucun tribunal n'est parfait. Ensuite, la Cour de cassation vérifie seulement si le droit a été bien appliqué."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Quelle peine a été abolie en France en 1981 ?",
+   "o": [
+    "La peine de mort",
+    "La prison à vie",
+    "L'amende",
+    "Le bagne",
+    "Le sursis",
+    "L'exil",
+    "Le bracelet électronique",
+    "Les travaux d'intérêt général"
+   ],
+   "a": 0,
+   "e": "Le ministre Robert Badinter a porté cette loi, alors que la majorité des Français y étaient opposés. Il insistait sur le risque d'erreur, impossible à réparer. Depuis 2007, l'abolition est inscrite dans la Constitution."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Qu'est-ce qu'un contrat ?",
+   "o": [
+    "Un accord qui engage des personnes",
+    "Une loi du Parlement",
+    "Une amende",
+    "Un avis de police",
+    "Une note de professeur",
+    "Une plainte",
+    "Un simple souhait",
+    "Une promesse qu'on peut oublier sans risque"
+   ],
+   "a": 0,
+   "e": "Acheter du pain est déjà un contrat, même sans papier. L'écrit sert surtout de preuve en cas de désaccord. C'est pourquoi il faut lire avant de signer, y compris quand on clique sur « j'accepte »."
+  },
+  {
+   "t": "droit",
+   "d": 1,
+   "q": "Quelle autorité vérifie en France l'usage des données personnelles ?",
+   "o": [
+    "La CNIL",
+    "La SNCF",
+    "La CAF",
+    "L'Insee",
+    "La BCE",
+    "L'Arcom",
+    "La FIFA",
+    "L'Urssaf"
+   ],
+   "a": 0,
+   "e": "Elle est née en 1978, après un projet de fichier géant des citoyens qui avait inquiété. Elle peut infliger de lourdes amendes, même à des géants du web. Tu peux demander à un site quelles données il a sur toi et les faire effacer."
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "Quelle est la différence entre une contravention, un délit et un crime ?",
+   "o": [
+    "Leur gravité",
+    "Le jour où ils arrivent",
+    "L'âge de la victime",
+    "La ville concernée",
+    "Le nombre de témoins",
+    "Le métier du coupable",
+    "L'arme utilisée",
+    "La taille du dossier"
+   ],
+   "a": 0,
+   "e": "Un excès de vitesse est souvent une contravention, un vol un délit, un meurtre un crime. À chaque niveau correspondent un tribunal et des peines. Dans le langage courant on mélange les mots, mais pour un juriste un voleur n'est pas un criminel."
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "Dans quel délai peut-on en général annuler un achat fait en ligne à un professionnel en Europe ?",
+   "o": [
+    "14 jours",
+    "1 jour",
+    "2 jours",
+    "3 jours",
+    "5 jours",
+    "60 jours",
+    "6 mois",
+    "1 an"
+   ],
+   "a": 0,
+   "e": "Ce droit existe parce qu'on ne peut ni toucher ni essayer le produit. Il n'y a pas à donner de raison. Il ne s'applique pas à un achat entre particuliers, ni à certains produits comme les denrées périssables."
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "Pourquoi les mineurs sont-ils jugés différemment des adultes ?",
+   "o": [
+    "Ils sont encore en construction",
+    "Ils ne mentent jamais",
+    "Ils n'ont pas de papiers",
+    "Ils connaissent mieux la loi",
+    "Ils sont toujours innocents",
+    "Ils coûtent moins cher",
+    "Ils n'ont pas de victimes",
+    "Leurs parents vont en prison à leur place"
+   ],
+   "a": 0,
+   "e": "L'idée, posée par une ordonnance de 1945, est que l'éducation passe avant la punition. Ils peuvent quand même être condamnés, avec des peines en général réduites. L'équilibre entre aide et fermeté revient souvent dans les débats."
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "Qu'est-ce que la jurisprudence ?",
+   "o": [
+    "L'ensemble des décisions déjà rendues par les juges",
+    "Le serment des avocats",
+    "La prudence au volant",
+    "La liste des prisons",
+    "Le salaire des juges",
+    "Le vote des jurés",
+    "Une loi non écrite du roi",
+    "L'ensemble des lois votées au cours de la même année"
+   ],
+   "a": 0,
+   "e": "La loi ne peut pas tout prévoir. Les juges regardent donc comment des cas proches ont été tranchés. Dans des pays comme l'Angleterre, ces décisions passées pèsent encore plus lourd qu'en France."
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "À quoi sert la « légitime défense » ?",
+   "o": [
+    "À ne pas punir qui se protège d'une attaque",
+    "À autoriser la vengeance",
+    "À porter une arme",
+    "À remplacer la police",
+    "À punir un voleur le lendemain",
+    "À insulter un agresseur",
+    "À éviter un procès",
+    "À poursuivre soi-même celui qui nous a attaqué"
+   ],
+   "a": 0,
+   "e": "La riposte doit être immédiate, nécessaire et proportionnée. Frapper quelqu'un qui s'enfuit n'entre en général plus dans ce cadre. Sans cette limite, chacun se ferait justice soi-même."
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "Qui hérite en priorité d'une personne qui a des enfants, en France ?",
+   "o": [
+    "Ses enfants",
+    "Ses voisins",
+    "Son employeur",
+    "L'État",
+    "Ses cousins",
+    "Ses amis",
+    "Sa commune",
+    "Ses frères"
+   ],
+   "a": 0,
+   "e": "La loi leur réserve une part que les parents ne peuvent pas leur retirer. Aux États-Unis, on peut au contraire déshériter bien plus librement. Derrière cette règle se cache une question : l'argent appartient-il à une personne ou à une famille ?"
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "À quoi sert un brevet ou un droit d'auteur, au fond ?",
+   "o": [
+    "À encourager la création en la protégeant",
+    "À interdire toute copie pour toujours",
+    "À fixer le prix des livres",
+    "À payer les impôts",
+    "À choisir les meilleurs artistes",
+    "À censurer des idées",
+    "À vendre à l'étranger",
+    "À garantir que l'œuvre aura beaucoup de succès"
+   ],
+   "a": 0,
+   "e": "Si tout le monde pouvait copier aussitôt, créer rapporterait peu. Mais la protection a une fin, 70 ans après la mort de l'auteur en Europe, pour que l'œuvre profite ensuite à tous. C'est un équilibre entre créateur et public."
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "Que veut dire « la loi n'est pas rétroactive » ?",
+   "o": [
+    "On n'est pas puni pour un acte alors permis",
+    "Une loi ne peut pas changer",
+    "Une loi dure un an",
+    "Les vieilles lois sont annulées",
+    "La loi ne vise que les jeunes",
+    "On est jugé deux fois",
+    "La loi s'applique la nuit",
+    "Un jugement ne peut jamais être revu par d'autres juges"
+   ],
+   "a": 0,
+   "e": "Sinon, un pouvoir pourrait décider après coup que ses ennemis sont des criminels. Ce principe figure dans la Déclaration de 1789. Une loi pénale plus douce, en revanche, peut profiter à ceux qui attendent leur jugement."
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "Que risque-t-on si l'on insulte ou menace quelqu'un anonymement en ligne ?",
+   "o": [
+    "On peut être retrouvé et condamné",
+    "Rien, l'anonymat protège toujours",
+    "Seulement une perte d'abonnés",
+    "Une simple panne de compte",
+    "Rien, si le message est effacé ensuite",
+    "Rien, si le site est étranger",
+    "Un cours d'informatique obligatoire",
+    "Une amende payée par le site uniquement"
+   ],
+   "a": 0,
+   "e": "Internet n'est pas une zone sans loi : la justice peut demander aux plateformes des données pour identifier l'auteur. Le cyberharcèlement est puni même quand chacun n'a envoyé qu'un seul message au sein d'un groupe. Garde des captures d'écran comme preuves et parles-en à un adulte ou au 3018."
+  },
+  {
+   "t": "droit",
+   "d": 2,
+   "q": "Pourquoi un salarié ne peut-il pas, en principe, être renvoyé sans raison en France ?",
+   "o": [
+    "La loi le protège, car il dépend de son salaire",
+    "Son patron est élu",
+    "Il possède l'entreprise",
+    "L'État paie son salaire",
+    "Le juge l'a embauché",
+    "Les clients décident",
+    "Son contrat est secret",
+    "Son syndicat doit d'abord voter à l'unanimité son départ"
+   ],
+   "a": 0,
+   "e": "L'employeur est en position de force : le droit du travail rééquilibre la relation. Il faut une cause réelle et sérieuse, et le salarié peut saisir les prud'hommes. Certains jugent ces règles protectrices, d'autres pensent qu'elles freinent l'embauche."
+  }
+ ]
+}

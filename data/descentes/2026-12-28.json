@@ -4,7 +4,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "Un incendie isolé est imprévisible, mais dans un très grand groupe la proportion varie peu d'une année à l'autre : c'est la loi des grands nombres. Chacun échange donc un petit coût certain contre la fin d'un risque ruineux. L'assureur garde une marge et place l'argent en attendant. Cela a changé l'économie : on ose construire, emprunter ou expédier un bateau. Mais ce calcul ne marche pas aussi bien pour tous les dangers : reste à voir lesquels.",
      "o": [
       "Sur des milliers de maisons, le total est prévisible",
@@ -20,7 +20,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Mille vélos volés, c'est mille petits hasards séparés. Une tempête, c'est un seul hasard qui touche mille clients : la moyenne ne protège plus. En 1992, l'ouragan Andrew met en faillite une dizaine d'assureurs en Floride. D'où trois solutions : s'assurer soi-même auprès d'un réassureur mondial, exclure le risque, ou faire intervenir l'État. En France, la loi de 1982 finance les catastrophes naturelles par une surprime payée par tous. Le danger vient moins de la taille d'un risque que de sa capacité à frapper partout à la fois.",
      "o": [
       "Ils frappent tous les clients d'un coup",
@@ -36,7 +36,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Un ouragan n'arrive pas parce que la Bourse chute, et la Bourse ne chute guère à cause d'un ouragan. Pour un gros fonds, ajouter un risque sans lien avec les autres rend l'ensemble plus stable, même si ce titre seul est dangereux. L'assureur, lui, trouve des poches bien plus profondes que les siennes : les marchés du monde entier. Le risque n'a pas disparu, il a été découpé et déplacé. Un pari risqué peut donc être prudent dans un ensemble : on juge un risque par ses liens avec les autres.",
      "o": [
       "Leur risque ne dépend pas de la Bourse",
@@ -52,7 +52,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Pour quelqu'un en bonne santé, le prix moyen est trop cher : il s'en va. Restent les plus malades, donc la moyenne monte, le prix aussi, et d'autres partent. C'est l'antisélection, qui peut vider un marché entier. Voilà pourquoi tant de pays rendent l'assurance maladie obligatoire : on ne peut plus fuir la moyenne. Pour les uns c'est la seule façon de couvrir les plus fragiles, pour d'autres c'est une atteinte à la liberté de choix. Ce mécanisme existe dès qu'un côté du marché sait ce que l'autre ignore.",
      "o": [
       "Les bien portants partent et le prix s'envole",
@@ -68,7 +68,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "L'un couvre tout, mais coûte cher ; l'autre est bon marché, mais laisse une grosse franchise à ta charge. Celui qui se sait risqué veut être couvert à fond ; le prudent accepte la franchise. En choisissant, chacun révèle ce qu'il cachait. Le revers est injuste : les prudents doivent se contenter d'une couverture incomplète, juste pour prouver qu'ils sont prudents. Les auteurs montrent aussi que l'équilibre peut ne pas exister. Un menu d'options n'est donc jamais neutre : c'est souvent une question posée sans le dire.",
      "o": [
       "Proposer deux contrats et regarder lequel on choisit",
@@ -90,7 +90,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "La douleur n'est pas un simple câble allant de la blessure au cerveau : le cerveau la module selon ce qu'il attend. La blouse, la piqûre, la confiance dans le soignant changent donc ce que l'on ressent. L'effet est net surtout sur la douleur, l'anxiété ou la nausée. Il ne détruit pas une tumeur et ne tue pas une bactérie. Avoir moins mal grâce à un placebo ne veut pas dire que la douleur était inventée. Et tout ce qui suit la pilule ne vient pas forcément d'elle.",
      "o": [
       "Son attente d'être soulagé",
@@ -106,7 +106,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Un rhume passe tout seul, une crise finit par se calmer. Pour isoler l'effet du placebo, il faut donc un troisième groupe, qui ne reçoit rien du tout. En 2001, deux chercheurs danois comparent ces groupes dans plus de cent essais : l'écart est faible en général, plus visible pour la douleur. Leur conclusion a été discutée, car mélanger toutes les maladies peut cacher de vrais effets. Le réflexe à garder : ne compare pas avant et après, compare avec et sans.",
      "o": [
       "Beaucoup seraient allés mieux sans rien prendre",
@@ -122,7 +122,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Si ta douleur varie entre 3 et 8 et que tu agis à 8, la suite sera sans doute plus basse, quoi que tu fasses. On l'appelle la régression vers la moyenne, repérée par Francis Galton au XIXe siècle. Elle donne du crédit à n'importe quel remède pris au pire moment. Elle trompe aussi ailleurs : une équipe change d'entraîneur au fond du trou, un élève est puni après sa pire note, et l'on croit que la mesure a marché. Méfie-toi des solutions lancées en pleine crise.",
      "o": [
       "Après un pic, on revient souvent vers sa moyenne",
@@ -138,7 +138,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Levine, Gordon et Fields utilisent la naloxone, qui empêche les opioïdes d'agir. Si elle efface le soulagement, c'est que l'attente avait déclenché des endorphines, la morphine naturelle du corps. Une croyance avait donc une trace chimique : le placebo cessait d'être « dans la tête » au sens d'imaginaire. L'étude a été critiquée, et d'autres travaux montrent que certains effets passent par d'autres voies. Mais elle a ouvert tout un domaine de recherche. Opposer le psychologique et le physique est souvent une fausse question.",
      "o": [
       "Le cerveau libérait ses propres antidouleurs",
@@ -154,7 +154,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Une partie de l'effet d'un vrai médicament vient donc de savoir qu'on le reçoit. Le produit agit quand même en secret, mais moins bien. La méthode est maligne : on mesure la part de l'attente sans jamais donner de faux médicament, donc sans mentir sur un placebo. Elle rappelle aussi qu'un soignant qui explique son geste fait déjà partie du soin, alors qu'une machine silencieuse en perd une part. L'inverse existe : attendre le pire peut faire souffrir, c'est l'effet nocebo. Informer n'est jamais un acte neutre.",
      "o": [
       "La dose cachée soulage nettement moins",

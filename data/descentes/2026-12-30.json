@@ -4,7 +4,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "Pour un paquet de pâtes, les ventes passées donnent le bon prix. Pour une pièce unique, le vendeur risque de demander trop, et de ne rien vendre, ou trop peu, et de s'en vouloir. L'enchère fait parler les acheteurs à sa place. Elle marche surtout s'ils sont nombreux : avec un seul intéressé, elle ne révèle rien. On s'en sert pour les tableaux, le poisson, la dette des États et les publicités en ligne. Un marché est aussi une machine à faire sortir l'information.",
      "o": [
       "Le vendeur ignore combien les acheteurs sont prêts à payer",
@@ -20,7 +20,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "S'il écrit sa vraie valeur, gagner ne lui rapporte rien : il paie exactement ce que l'objet lui apporte. Il baisse donc son offre, mais pas trop, sinon un autre l'emporte. Tout dépend de ce qu'il croit que les autres croient. Avec beaucoup de rivaux, il se rapproche de sa vraie valeur. Le vendeur, lui, reçoit des offres déformées, et l'objet peut aller à celui qui a le mieux deviné, pas à celui qui le veut le plus. Les règles d'un jeu décident si la franchise paie.",
      "o": [
       "Il écrit moins que ce que l'objet vaut pour lui",
@@ -36,7 +36,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Ton offre décide si tu gagnes, mais plus combien tu paies. Tricher vers le bas risque juste de te faire perdre une bonne affaire, tricher vers le haut de payer trop cher. Dire vrai devient la meilleure stratégie, quoi que fassent les autres. Sur le papier, c'est superbe. En 1990, la Nouvelle-Zélande l'essaie pour des fréquences : une entreprise qui offrait 100 000 dollars n'en paie que 6, faute de concurrents et de prix minimum. Une règle élégante échoue si l'on oublie de compter les joueurs.",
      "o": [
       "Le gagnant paie la deuxième meilleure offre",
@@ -52,7 +52,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Personne ne sait combien de pétrole dort sous la mer, chacun estime. Même si les estimations sont justes en moyenne, la plus haute est probablement une erreur vers le haut, et c'est elle qui gagne : c'est la « malédiction du vainqueur ». Le remède est contre-intuitif : plus il y a de rivaux, plus il faut baisser son offre. Des économistes discutent l'ampleur réelle des pertes, mais l'idée sert aussi pour les rachats d'entreprises. Gagner est aussi une information : les autres voyaient moins de valeur.",
      "o": [
       "Le gagnant est souvent celui qui surestime le plus",
@@ -68,7 +68,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "18,18 plus 10 % donne 20 : T-Mobil a donc compris qu'à 20 millions partout, chacun gardait sa moitié. La vente s'est arrêtée presque aussitôt, à bas prix, sans accord écrit. Un responsable de T-Mobil a dit avoir lu ce premier chiffre comme une proposition. L'économiste Paul Klemperer en tire une leçon : une enchère publique en plusieurs tours donne aux rivaux un langage. Peu de concurrents et des offres visibles, voilà le terrain idéal de l'entente. Celui qui écrit les règles doit penser comme un tricheur.",
      "o": [
       "Prends ces cinq lots et laisse-moi les autres",
@@ -90,7 +90,7 @@
    "qs": [
     {
      "a": 0,
-     "d": 1,
+     "d": 3,
      "e": "Dans la steppe, on apprend à monter et à tirer dès l'enfance : la vie quotidienne entraîne à la guerre. Avec plusieurs chevaux par homme, l'armée va loin sans attendre de chariots. Elle feint de fuir, étire l'ennemi, puis se retourne. Pour les villes, elle recrute des ingénieurs chinois et persans. L'image d'une horde désordonnée est donc fausse : c'est une armée disciplinée, qui apprend vite des vaincus. Un mode de vie peut devenir un avantage militaire que les voisins ne peuvent pas copier.",
      "o": [
       "Des archers à cheval très mobiles, avec des montures de rechange",
@@ -106,7 +106,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Avant lui, la steppe est un monde de clans qui s'allient puis se trahissent. Un guerrier placé avec des inconnus, sous un chef choisi pour sa valeur, dépend désormais du khan et non de son oncle. Compter par dix n'est pas une invention mongole, d'autres peuples de la steppe le faisaient ; le mélange, lui, change la politique. La Révolution française fera un geste proche en découpant les provinces en départements. Pour créer une loyauté nouvelle, un pouvoir redessine d'abord les groupes.",
      "o": [
       "Les fidélités aux anciens chefs de clan",
@@ -122,7 +122,7 @@
     },
     {
      "a": 0,
-     "d": 2,
+     "d": 4,
      "e": "Des conquêtes très brutales aboutissent à une route plus sûre : moins de frontières, moins de péages, des relais avec chevaux frais. Même divisés en plusieurs royaumes rivaux, les Mongols gardent intérêt à ce commerce, qu'ils taxent. Avec la soie circulent des savoirs, des cartes, des cultures, et sans doute la peste du XIVe siècle. Quand ces royaumes s'effondrent, le trajet redevient difficile et cher. Une grande puissance peut fournir la sécurité dont le commerce a besoin, mais ceux qu'elle a écrasés en ont payé le prix.",
      "o": [
       "Des pouvoirs mongols protègent presque toute la route",
@@ -138,7 +138,7 @@
     },
     {
      "a": 0,
-     "d": 3,
+     "d": 5,
      "e": "Ulf Büntgen et Nicola Di Cosmo lisent dans les arbres un début d'année 1242 froid et pluvieux. La plaine devient un marécage : moins d'herbe pour les chevaux, moins de vitesse pour les cavaliers. D'autres historiens leur ont répondu que la pluie donne aussi de l'herbe. L'explication classique est politique : le grand khan Ögedei est mort fin 1241, et il fallait choisir un successeur. Les forteresses résistaient aussi. Un arbre peut témoigner en histoire, mais il ne raconte pas les intentions des hommes.",
      "o": [
       "Un printemps humide aurait noyé les pâturages",
@@ -154,7 +154,7 @@
     },
     {
      "a": 0,
-     "d": 4,
+     "d": 6,
      "e": "Le mot, d'origine turque, veut dire « partenaire ». Un prince confiait de l'argent à un marchand, souvent musulman d'Asie centrale, qui commerçait ou prêtait, puis partageait le profit. Des guerriers sans expérience des affaires faisaient ainsi travailler leur butin. Le contrat ressemble à la commenda italienne et au qirad arabe : l'un apporte le capital, l'autre le travail. En Chine, certains prêtaient à des taux très lourds et furent détestés. Un empire nomade avait donc besoin de financiers, avec la même répartition des rôles que dans un fonds d'investissement.",
      "o": [
       "Des marchands qui faisaient fructifier l'argent des princes",

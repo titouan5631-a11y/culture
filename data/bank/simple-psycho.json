@@ -1,0 +1,361 @@
+{
+ "qs": [
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Pourquoi un prix de 9,99 € attire-t-il plus que 10 € ?",
+   "o": [
+    "On retient surtout le premier chiffre",
+    "C'est une obligation légale",
+    "La TVA est plus basse",
+    "La caisse calcule plus vite",
+    "Le produit est meilleur",
+    "Les pièces sont plus légères",
+    "Le vendeur gagne plus",
+    "Les prix en centimes sont mieux remboursés"
+   ],
+   "a": 0,
+   "e": "Notre cerveau lit de gauche à droite et s'accroche au 9 plutôt qu'au 10. L'écart réel est d'un centime, mais l'impression est bien plus grande. La parade est simple : arrondis toujours au-dessus dans ta tête."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Que fait-on quand on « procrastine » ?",
+   "o": [
+    "On remet à plus tard",
+    "On dort trop",
+    "On mange trop vite",
+    "On parle tout seul",
+    "On ment souvent",
+    "On oublie les noms",
+    "On travaille la nuit",
+    "On change d'avis"
+   ],
+   "a": 0,
+   "e": "Ce n'est pas surtout de la paresse : on fuit une tâche qui ennuie ou angoisse. Le soulagement est immédiat, mais le stress revient plus fort. Commencer par cinq minutes seulement aide souvent, car le plus dur est de démarrer."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Qu'est-ce que l'empathie ?",
+   "o": [
+    "Comprendre ce que ressent l'autre",
+    "Parler très bien",
+    "Aimer être seul",
+    "Avoir une bonne mémoire",
+    "Refuser de perdre",
+    "Être toujours joyeux",
+    "Savoir mentir",
+    "Donner toujours raison aux autres"
+   ],
+   "a": 0,
+   "e": "Elle aide à consoler, mais aussi à négocier ou à éviter un conflit. On la ressent plus facilement pour ceux qui nous ressemblent. C'est pourquoi les romans et les films, qui nous mettent dans la peau d'un autre, peuvent l'élargir."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Pourquoi les bonbons sont-ils souvent placés près des caisses ?",
+   "o": [
+    "On les achète sur un coup de tête",
+    "Ils fondent ailleurs",
+    "La loi l'impose",
+    "Ils sont plus lourds",
+    "Ils y coûtent moins cher",
+    "Ils cachent les caméras",
+    "Le rayon est trop petit",
+    "Ils sont réservés aux clients les plus fidèles"
+   ],
+   "a": 0,
+   "e": "En attendant, on s'ennuie, et on est fatigué d'avoir déjà fait beaucoup de choix. Les enfants les voient aussi à leur hauteur. L'emplacement d'un produit est une technique de vente aussi importante que son prix."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Comment s'appelle la peur très forte et irraisonnée d'une chose précise ?",
+   "o": [
+    "Une phobie",
+    "Une allergie",
+    "Une manie",
+    "Une colère",
+    "Une illusion",
+    "Une intuition",
+    "Une fatigue",
+    "Une nostalgie"
+   ],
+   "a": 0,
+   "e": "La personne sait souvent que sa peur est exagérée, mais ne la contrôle pas. Éviter la chose soulage sur le moment et entretient la peur. Les thérapies efficaces y exposent donc petit à petit, en sécurité."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Quelle est la meilleure façon de retenir une leçon longtemps ?",
+   "o": [
+    "La réviser plusieurs fois, espacées",
+    "La lire une seule fois",
+    "La surligner entièrement",
+    "L'apprendre la veille",
+    "L'écouter en dormant",
+    "La recopier sans réfléchir",
+    "La photographier",
+    "La réviser sans pause toute une nuit"
+   ],
+   "a": 0,
+   "e": "On oublie vite, mais chaque rappel ralentit l'oubli. Se tester sans regarder marche mieux que relire, même si c'est plus désagréable. Réviser 20 minutes sur quatre jours bat donc souvent 80 minutes d'un coup."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Que se passe-t-il quand on dort trop peu avant un examen ?",
+   "o": [
+    "On retient et on réfléchit moins bien",
+    "On devient plus rapide",
+    "On mémorise davantage",
+    "On voit mieux",
+    "On écrit plus lisiblement",
+    "On a moins faim",
+    "On devient plus calme",
+    "On devient plus créatif et plus concentré"
+   ],
+   "a": 0,
+   "e": "Pendant le sommeil, le cerveau trie et renforce ce qu'on a appris. Une nuit blanche fait donc perdre une partie du travail. L'attention et l'humeur baissent aussi, ce qui multiplie les erreurs bêtes."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Pourquoi met-on de la musique calme dans certains magasins ?",
+   "o": [
+    "Pour que les clients restent plus longtemps",
+    "Pour couvrir les vols",
+    "Pour payer les artistes",
+    "Pour tester les enceintes",
+    "Pour réveiller les vendeurs",
+    "Pour respecter la loi",
+    "Pour faire partir les clients",
+    "Pour que les voisins ne se plaignent pas du bruit"
+   ],
+   "a": 0,
+   "e": "Un rythme lent fait souvent marcher plus lentement, et plus on reste, plus on voit de produits. Un restaurant pressé choisira au contraire une musique rapide. Nos décisions dépendent souvent d'un décor auquel on ne fait pas attention."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Qui est Sigmund Freud ?",
+   "o": [
+    "Le fondateur de la psychanalyse",
+    "L'inventeur du vaccin",
+    "Un peintre autrichien",
+    "Un empereur allemand",
+    "Un physicien suisse",
+    "Un explorateur",
+    "Un compositeur",
+    "Le premier psychiatre de l'armée allemande"
+   ],
+   "a": 0,
+   "e": "Ce médecin viennois pense qu'une partie de nos désirs et de nos peurs nous échappe : l'inconscient. Ses idées ont marqué l'art, la littérature et la thérapie. Beaucoup sont aujourd'hui critiquées, car difficiles à prouver scientifiquement."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Que provoque souvent une récompense surprise, comme dans les jeux à coffres ?",
+   "o": [
+    "L'envie de recommencer",
+    "L'envie d'arrêter",
+    "Un meilleur sommeil",
+    "Une perte de mémoire",
+    "Un calme profond",
+    "Une faim soudaine",
+    "Une peur des écrans",
+    "Une meilleure vue"
+   ],
+   "a": 0,
+   "e": "Ne pas savoir quand on va gagner accroche bien plus qu'un gain régulier. Les machines à sous reposent sur ce principe. Certains pays, comme la Belgique, ont traité des coffres payants de jeux vidéo comme des jeux d'argent."
+  },
+  {
+   "t": "psycho",
+   "d": 1,
+   "q": "Comment appelle-t-on la petite voix ou l'impression qui nous fait décider sans réfléchir ?",
+   "o": [
+    "L'intuition",
+    "La logique",
+    "La mémoire",
+    "L'analyse",
+    "La démonstration",
+    "La statistique",
+    "La grammaire",
+    "La preuve"
+   ],
+   "a": 0,
+   "e": "Elle est rapide et s'appuie sur ce qu'on a déjà vécu. Elle marche bien quand on a beaucoup d'expérience, comme un pompier ou un joueur d'échecs. Elle trompe souvent avec les probabilités ou les situations nouvelles."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Qu'est-ce qu'un bouc émissaire ?",
+   "o": [
+    "Une personne accusée à la place des autres",
+    "Un chef de groupe",
+    "Un messager secret",
+    "Un animal de ferme rare",
+    "Un témoin de procès",
+    "Un juge sévère",
+    "Un ami très fidèle",
+    "Une personne qui se sacrifie pour sauver ses amis"
+   ],
+   "a": 0,
+   "e": "L'expression vient d'un rite de la Bible où un bouc emportait symboliquement les fautes du peuple. En période de crise, accuser un plus faible soude le groupe et évite de chercher les vraies causes. Cela arrive dans une classe comme dans un pays."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Pourquoi suit-on plus facilement l'avis d'une personne en blouse blanche ?",
+   "o": [
+    "Elle semble avoir de l'autorité",
+    "Elle parle plus fort",
+    "Elle est toujours médecin",
+    "Elle est mieux payée",
+    "Le blanc repose les yeux",
+    "La loi oblige à obéir",
+    "Elle ne ment jamais",
+    "Elle a prêté serment de dire la vérité"
+   ],
+   "a": 0,
+   "e": "Un uniforme ou un titre nous fait baisser la garde. La publicité en joue avec ses faux experts, et les arnaqueurs aussi. Le bon réflexe : juger les preuves, pas le costume."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Pourquoi un essai gratuit d'un mois rapporte-t-il de l'argent aux entreprises ?",
+   "o": [
+    "Beaucoup oublient ou renoncent à résilier",
+    "L'État rembourse l'essai",
+    "Le mois compte double",
+    "La qualité baisse ensuite",
+    "Les clients paient en avance",
+    "Les concurrents sont interdits",
+    "L'essai est truqué",
+    "Les clients paient plus cher s'ils ne l'utilisent pas"
+   ],
+   "a": 0,
+   "e": "Une fois habitué, perdre le service paraît désagréable. Et ne rien faire est toujours plus facile que d'annuler. Astuce : mets un rappel sur ton téléphone le jour même où tu t'inscris."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Qu'est-ce que l'effet de mode ?",
+   "o": [
+    "Faire comme les autres parce qu'ils le font",
+    "Acheter seulement du neuf",
+    "Coudre ses vêtements",
+    "Détester la nouveauté",
+    "Copier ses parents",
+    "Payer toujours moins cher",
+    "Changer de taille",
+    "Changer de goût dès que quelqu'un nous ressemble trop"
+   ],
+   "a": 0,
+   "e": "Quand on hésite, le choix des autres sert d'indice, et il permet de se sentir accepté. Cela vaut pour les vêtements, mais aussi pour la Bourse. Quand tout le monde achète parce que ça monte, une bulle peut se former."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Dans une dispute, pourquoi dire « je me sens ignoré » marche mieux que « tu m'ignores » ?",
+   "o": [
+    "L'autre se sent moins accusé",
+    "La phrase est plus courte",
+    "C'est plus poli en anglais",
+    "Cela termine la discussion",
+    "On parle plus fort",
+    "L'autre doit s'excuser",
+    "C'est une règle de droit",
+    "On gagne toujours"
+   ],
+   "a": 0,
+   "e": "Une accusation pousse l'autre à se défendre plutôt qu'à écouter. Parler de ce qu'on ressent est difficile à contredire. Cela ne règle pas tout, mais laisse la porte ouverte à une solution."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Pourquoi se souvient-on souvent mieux d'une critique que de dix compliments ?",
+   "o": [
+    "Le cerveau donne plus de poids au négatif",
+    "Les critiques sont plus longues",
+    "Les compliments sont faux",
+    "On entend mieux les reproches",
+    "Les critiques sont écrites",
+    "On oublie toujours les amis",
+    "Les compliments sont rares",
+    "On les entend généralement plus tard dans la journée"
+   ],
+   "a": 0,
+   "e": "Pour nos ancêtres, rater un danger coûtait plus cher que rater une bonne nouvelle. Cette tendance explique aussi pourquoi les mauvaises nouvelles attirent autant dans les médias. Le savoir aide à relativiser une remarque."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Quel savant faisait saliver des chiens au son d'un signal ?",
+   "o": [
+    "Ivan Pavlov",
+    "Albert Einstein",
+    "Louis Pasteur",
+    "Charles Darwin",
+    "Sigmund Freud",
+    "Isaac Newton",
+    "Galilée",
+    "Gregor Mendel"
+   ],
+   "a": 0,
+   "e": "Il faisait entendre un signal juste avant de donner à manger. Au bout d'un moment, le signal suffisait à déclencher la salive. Ce conditionnement explique pourquoi une sonnerie de téléphone nous fait réagir avant même de réfléchir."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Pourquoi les gens paniquent-ils parfois et vident-ils les rayons de pâtes ou de papier toilette ?",
+   "o": [
+    "Ils craignent que les autres le fassent avant eux",
+    "Ils veulent les revendre à l'État",
+    "Les prix deviennent nuls",
+    "Ils ont soudain plus faim",
+    "La loi les y oblige",
+    "Les usines ferment chaque hiver",
+    "Ils préparent une fête",
+    "Ils pensent que les produits seront bientôt de meilleure qualité"
+   ],
+   "a": 0,
+   "e": "Le stock suffit souvent si chacun achète normalement. Mais la peur de manquer pousse à acheter plus, ce qui crée vraiment la pénurie. C'est une prophétie qui se réalise elle-même, comme lors d'une ruée sur une banque."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Qu'est-ce que l'« effet de halo » ?",
+   "o": [
+    "Une qualité visible fait croire aux autres",
+    "Une lumière gêne la vue",
+    "Un bruit empêche de dormir",
+    "Un souvenir s'efface",
+    "Un groupe se divise",
+    "Un mensonge se répète",
+    "Une peur disparaît",
+    "Un groupe donne toujours de meilleures réponses"
+   ],
+   "a": 0,
+   "e": "On suppose qu'une personne belle ou bien habillée est aussi intelligente et honnête. Une première bonne copie peut même influencer les notes suivantes. Corriger des copies anonymes est une façon de limiter ce biais."
+  },
+  {
+   "t": "psycho",
+   "d": 2,
+   "q": "Pourquoi les groupes de manipulation, comme les sectes, éloignent-ils leurs membres de leur famille ?",
+   "o": [
+    "Pour qu'ils n'entendent plus d'avis contraire",
+    "Pour économiser des trajets",
+    "Pour protéger la famille",
+    "Pour obéir à la loi",
+    "Pour trouver du travail",
+    "Pour mieux dormir",
+    "Pour apprendre une langue",
+    "Pour que la famille ne leur demande pas d'argent"
+   ],
+   "a": 0,
+   "e": "Sans regard extérieur, la parole du chef devient la seule réalité. Partir devient aussi plus dur, car on y perdrait tous ses liens. L'isolement est un signal d'alerte, dans un groupe comme dans un couple."
+  }
+ ]
+}

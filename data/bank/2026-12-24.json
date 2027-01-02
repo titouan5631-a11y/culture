@@ -2,7 +2,7 @@
  "qs": [
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Près d'un enfant sur deux mourait avant l'âge adulte. Une moyenne mélange donc des bébés et des gens de 60 ans, sans décrire presque personne. Celui qui passait ses 20 ans pouvait espérer vivre encore plusieurs décennies. L'eau propre, les vaccins et l'alimentation ont surtout sauvé des enfants, et c'est de là que vient le gros du progrès avant 1950. Réflexe à garder : devant une moyenne, demande toujours comment les cas sont répartis.",
    "o": [
     "Les morts d'enfants font chuter la moyenne",
@@ -19,7 +19,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Dans un village, « Ali fils de Mehmet » suffit : tout le monde se connaît. Pour un fonctionnaire venu de loin, c'est illisible. Le politologue James Scott appelle cela rendre la société « lisible » : noms fixes, cadastre, recensement, adresses. Cela sert à taxer et à recruter, mais aussi à vacciner ou à verser des aides. En Turquie, la loi servait en plus à unifier la nation, en écartant les noms étrangers. Tout fichier donne à la fois un pouvoir d'aider et un pouvoir de contrôler.",
    "o": [
     "Pour identifier chacun et mieux lever impôt et armée",
@@ -36,7 +36,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "C'est l'effet de l'option par défaut, étudié par Johnson et Goldstein en 2003 : la plupart des gens gardent le choix déjà coché. Changer demande un effort, et le défaut ressemble à un conseil. Attention, l'écart de greffes réelles est bien plus faible, car il faut aussi des équipes et l'accord des proches. Le même ressort sert à l'épargne retraite, aux cookies ou aux abonnements. Celui qui choisit la case déjà cochée décide donc souvent pour des millions de gens.",
    "o": [
     "En Autriche, il fallait s'inscrire pour refuser",
@@ -53,7 +53,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "McGuire copie l'idée du vaccin dans les années 1960 : une petite dose d'attaque pousse l'esprit à fabriquer ses défenses. Une croyance jamais contestée est fragile, car on n'a jamais appris à la défendre. Des chercheurs s'en servent contre la désinformation, avec des jeux où l'on apprend les ficelles des manipulateurs. Limite : l'effet s'use avec le temps et demande des rappels. Prévenir marche souvent mieux que corriger, car une idée installée laisse des traces.",
    "o": [
     "L'exposer avant à une version faible, puis la démonter",
@@ -70,7 +70,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Enfant, le roi a vécu la Fronde, une révolte où de grands nobles ont pris les armes. À la cour, ils se disputent pensions, postes et honneurs au lieu de lever des troupes chez eux. Pendant ce temps, des intendants nommés par le roi administrent les provinces. Des historiens nuancent : la plupart des nobles ne vivaient pas à Versailles, et beaucoup y gagnaient aussi. Occuper ses rivaux à se concurrencer coûte souvent moins cher que les combattre.",
    "o": [
     "Il la surveille et la rend dépendante de ses faveurs",
@@ -87,7 +87,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Face à ce qui va mal, on peut partir (« exit ») ou protester (« voice »). Si les plus en colère s'en vont, la contestation perd ses meneurs : c'est ainsi qu'on a souvent analysé les vagues d'émigration cubaines. Mais Hirschman a lui-même étudié un cas inverse : en Allemagne de l'Est, en 1989, les départs massifs ont encouragé les manifestations. L'idée marche ailleurs : quand les familles exigeantes quittent une école, il reste moins de monde pour demander qu'elle s'améliore.",
    "o": [
     "Ceux qui partent ne protestent plus sur place",
@@ -104,7 +104,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Si les prix et les salaires baissent, ta mensualité de crédit, elle, ne bouge pas : ta dette grossit en valeur réelle. On vend alors pour rembourser, ce qui fait encore baisser les prix. L'économiste Irving Fisher a décrit cette spirale en 1933, pendant la Grande Dépression. Attention, un ordinateur moins cher grâce au progrès n'a rien d'inquiétant. Le danger vient d'une baisse générale causée par un manque de demande. Voilà pourquoi les banques centrales visent un peu d'inflation plutôt que zéro.",
    "o": [
     "Les dettes pèsent plus lourd et on reporte ses achats",
@@ -121,7 +121,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "Les obligations relevaient du droit de New York. Le juge Griesa s'appuie sur une clause d'égalité entre créanciers : impossible de payer ceux qui ont accepté la perte sans payer aussi les fonds. En 2014, l'Argentine se retrouve en défaut alors qu'elle a l'argent. Elle signe un accord en 2016. Pour les uns, un contrat est un contrat ; pour les autres, cela rend tout sauvetage plus difficile. Depuis, les nouveaux emprunts contiennent des clauses où une majorité s'impose à tous.",
    "o": [
     "Un juge new-yorkais bloque le paiement des autres",
@@ -138,7 +138,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Le dimanche, la demande est faible, mais le vent et le soleil ne s'arrêtent pas. Couper puis rallumer une grosse centrale coûte cher et prend du temps, donc son exploitant accepte de perdre un peu pendant quelques heures. Certains producteurs aidés continuent aussi, car ils touchent une subvention. Ta facture ne devient pas négative : elle comprend le réseau, les taxes et un prix souvent fixé à l'avance. Un prix négatif est un signal : il manque du stockage et des consommateurs flexibles.",
    "o": [
     "Des centrales préfèrent payer plutôt que s'arrêter",
@@ -155,7 +155,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Le pétrole n'est pas un produit unique : il existe des bruts légers, lourds, plus ou moins soufrés. Le schiste américain donne surtout du léger. Or beaucoup de raffineries ont investi des milliards pour traiter du lourd, venu du Canada ou d'Amérique latine. Il est donc plus rentable d'échanger que de tout reconstruire. Conséquence : même un pays qui produit autant qu'il consomme reste lié au marché mondial. Une usine construite hier décide longtemps des fournisseurs de demain.",
    "o": [
     "Leurs raffineries sont faites pour un brut plus lourd",
@@ -172,7 +172,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "La mousson souffle dans un sens une partie de l'année, puis dans l'autre. On part avec un vent et on ne rentre qu'avec le suivant. Pendant cette attente, des marchands arabes, persans ou indiens s'installent, se marient et construisent des mosquées ou des temples. La culture swahilie, sur la côte est de l'Afrique, est née en partie de ces rencontres : langue bantoue, mots arabes, islam. Un simple rythme climatique a donc créé des sociétés mélangées, sans conquête.",
    "o": [
     "Ils attendaient que le vent de mousson s'inverse",
@@ -189,7 +189,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "Cette mouche transmet un parasite souvent mortel pour les bœufs et les chevaux. Sans eux, pas de charrue, pas de fumier, pas de transport lourd, donc peu de surplus à stocker et à taxer. L'étude de 2015 compare les zones plus ou moins favorables à l'insecte : là où il prospère, la population était moins dense et les États moins centralisés. Ce n'est pas un destin : de grands États ont existé en Afrique, et l'esclavage ou la colonisation comptent aussi. Un État a d'abord besoin d'un surplus à prélever.",
    "o": [
     "La mouche tsé-tsé, qui tue le bétail",
@@ -206,7 +206,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Le chemin le plus court est aussi le plus prévisible : l'ennemi y avait mis ses meilleures défenses. Les Alliés ont renforcé cette erreur avec l'opération Fortitude, faite de fausses armées, de chars gonflables et d'agents doubles. Même après le 6 juin, l'état-major allemand a gardé des troupes au nord, persuadé que le vrai assaut allait venir. La surprise ne consiste donc pas seulement à cacher son plan. Elle consiste à nourrir ce que l'adversaire croit déjà.",
    "o": [
     "Les Allemands attendaient l'attaque au Pas-de-Calais",
@@ -223,7 +223,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Deux fois plus de soldats tirent deux fois plus, et chacun reçoit deux fois moins de tirs : les deux effets se multiplient. Lanchester, un ingénieur anglais, publie ce calcul pendant la Première Guerre mondiale. Conséquence : une armée deux fois moins nombreuse devrait être quatre fois plus efficace pour compenser. D'où l'intérêt de concentrer ses forces et de battre l'ennemi morceau par morceau. C'est un modèle simplifié : le terrain, le moral et la surprise le démentent souvent. On utilise la même logique en marketing et en écologie.",
    "o": [
     "Elle est multipliée par quatre",
@@ -240,7 +240,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "C'est l'inamovibilité, inscrite dans la Constitution. Si un ministre pouvait éloigner un juge gênant avec un beau poste à l'autre bout du pays, la pression serait discrète mais bien réelle. La règle protège donc surtout les gens jugés, pas le confort du magistrat. Les procureurs, eux, n'ont pas cette garantie et dépendent du ministre de la Justice, ce qui nourrit un vieux débat français. Pour savoir si une institution est libre, regarde qui peut nommer, déplacer ou renvoyer ses membres.",
    "o": [
     "Pour que le pouvoir ne puisse pas se débarrasser de lui",
@@ -257,7 +257,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "On l'appelle terra nullius, « terre de personne ». Les Britanniques n'avaient signé aucun traité global avec les Aborigènes : leur présence était traitée comme si elle ne créait aucun droit. Eddie Mabo, des îles Murray, conteste cela pendant dix ans et meurt quelques mois avant la victoire. Dès 1993, une loi organise des demandes de reconnaissance de terres. Mais il faut prouver un lien continu, ce qui est dur pour ceux qu'on a chassés. Une fiction juridique peut donc justifier une conquête entière, sans une seule bataille officielle.",
    "o": [
     "La terre n'appartenait à personne avant les colons",
@@ -274,7 +274,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Un livre a des chapitres, un journal a une dernière page : ces fins te rendent la décision. Sans elles, continuer ne demande rien, alors qu'arrêter demande un effort. Aza Raskin, l'un des concepteurs de ce système en 2006, a dit publiquement le regretter. Le modèle s'explique : plus tu restes, plus on te montre de publicités. L'astuce marche aussi dans l'autre sens : remets une limite visible, comme une alarme ou un nombre de pages, et tu récupères le choix.",
    "o": [
     "Il supprime le moment où l'on se demanderait si l'on arrête",
@@ -291,7 +291,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Un journal coûtait environ 80 francs par an, bien trop pour un ouvrier. À 40 francs, il attire plus d'abonnés, donc plus d'annonceurs, qui paient la différence. Il ajoute des romans-feuilletons pour que les gens reviennent chaque jour. Mais le journal a désormais deux clients : le lecteur et l'annonceur. Pour plaire à beaucoup de monde, il devient aussi moins militant. Radio, télé et réseaux sociaux ont repris ce modèle : quand le prix baisse, cherche qui paie le reste.",
    "o": [
     "Il fait payer une partie du coût par la publicité",
@@ -308,7 +308,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Douze mois lunaires font environ 354 jours, soit 11 de moins que l'année solaire. Le ramadan recule donc et fait le tour des saisons en 33 ans environ. Le judaïsme utilise aussi la Lune, mais ajoute parfois un mois pour garder ses fêtes à la bonne saison. L'islam ne le fait pas. Résultat : le jeûne tombe tantôt en hiver, tantôt en été, et personne n'est favorisé à vie par son climat. Un calendrier n'est jamais neutre : il dit ce qu'une société veut suivre.",
    "o": [
     "Le calendrier musulman suit la Lune, son année est plus courte",
@@ -325,7 +325,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "L'idée religieuse : l'argent ne doit pas rapporter tout seul, le gain doit venir d'un commerce ou d'un risque réel. La banque fait donc une vente, avec une marge connue dès le départ. Critique fréquente, y compris chez des savants musulmans : cela ressemble beaucoup à un intérêt déguisé. Le christianisme médiéval condamnait aussi l'usure, et les marchands inventaient déjà des contrats pour contourner la règle. Quand une norme gêne un besoin économique fort, on change souvent la forme avant de changer la règle.",
    "o": [
     "Elle l'achète, puis la revend plus cher en plusieurs fois",
@@ -342,7 +342,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "L'argent traverse le pays sans y rester : il rembourse des banquiers de Gênes ou d'Augsbourg et paie des soldats en Flandre. En Espagne, les prix montent, donc les produits étrangers deviennent plus attirants que ceux des ateliers locaux. Malgré ses mines, Philippe II suspend plusieurs fois le paiement de ses dettes. Les historiens débattent du poids exact de chaque cause. La leçon ressemble à celle du pétrole : recevoir de l'argent et savoir produire sont deux choses différentes.",
    "o": [
     "Il paie guerres et importations, et fait monter les prix",
@@ -359,7 +359,7 @@
   },
   {
    "a": 0,
-   "d": 2,
+   "d": 4,
    "e": "Presque chaque pays aurait pu réclamer un bout de son voisin. L'Organisation de l'unité africaine choisit donc le moindre mal, au Caire. Le Maroc et la Somalie, qui avaient des revendications, contestent ce choix. Le résultat est mitigé : assez peu de guerres entre États pour conquérir un territoire, mais de nombreux conflits internes, là où des peuples ont été réunis ou coupés. L'Amérique latine avait fait un choix proche au XIXe siècle. Une règle imparfaite mais claire évite parfois pire que l'injustice qu'elle fige.",
    "o": [
     "Les rouvrir risquait de déclencher des conflits partout",
@@ -376,7 +376,7 @@
   },
   {
    "a": 0,
-   "d": 3,
+   "d": 5,
    "e": "Une usine produit toujours plus par heure, donc elle peut augmenter ses salaires. Si le coiffeur ne suit pas, plus personne ne voudra faire ce métier. Son coût monte alors sans que sa productivité bouge. Baumol prenait l'exemple d'un quatuor à cordes : il faut toujours quatre musiciens et le même temps qu'à l'époque de Beethoven. Cette « maladie des coûts » aide à comprendre pourquoi l'école, l'hôpital ou le théâtre pèsent de plus en plus lourd, même bien gérés.",
    "o": [
     "Son salaire doit suivre celui des secteurs plus productifs",
@@ -393,7 +393,7 @@
   },
   {
    "a": 0,
-   "d": 1,
+   "d": 3,
    "e": "Un médecin convaincu rassure davantage, note les progrès avec plus d'optimisme et peut trahir l'information par son attitude, sans tricher. Le patient, de son côté, peut aller mieux simplement parce qu'il croit être soigné. Cacher l'information aux deux permet d'isoler l'effet du produit. On tire aussi les groupes au sort, pour qu'ils se ressemblent. L'idée dépasse la médecine : des profs corrigent des copies anonymes pour la même raison. Une bonne méthode ne suppose pas les gens malhonnêtes, elle les protège de leurs attentes.",
    "o": [
     "Ses attentes pourraient fausser ses soins et ses mesures",
@@ -410,7 +410,7 @@
   },
   {
    "a": 0,
-   "d": 4,
+   "d": 6,
    "e": "L'habitude nous fait reconnaître les choses sans les regarder. L'art ralentit la perception pour nous les rendre. Chklovski cite Tolstoï, qui raconte une histoire du point de vue d'un cheval : la propriété privée paraît soudain bizarre. Le dramaturge Bertolt Brecht développera une idée voisine, la distanciation, pour pousser le public à réfléchir ; les chercheurs débattent du lien entre les deux. Montesquieu faisait déjà cela avec ses Persans visitant Paris. L'outil sert partout : décris une règle normale comme si tu venais d'ailleurs.",
    "o": [
     "Rendre étrange ce qu'on ne voit plus par habitude",

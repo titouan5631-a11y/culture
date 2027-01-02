@@ -1,0 +1,378 @@
+{
+ "qs": [
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Qui a peint La Joconde ?",
+   "o": [
+    "Léonard de Vinci",
+    "Michel-Ange",
+    "Raphaël",
+    "Pablo Picasso",
+    "Claude Monet",
+    "Vincent van Gogh",
+    "Rembrandt",
+    "Botticelli"
+   ],
+   "a": 0,
+   "e": "Il a adouci les contours avec le « sfumato », ce qui rend le sourire difficile à saisir. Le tableau devient une star mondiale après son vol au Louvre en 1911. La célébrité d'une œuvre dépend donc aussi de son histoire."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Qui a écrit Les Misérables ?",
+   "o": [
+    "Victor Hugo",
+    "Émile Zola",
+    "Honoré de Balzac",
+    "Gustave Flaubert",
+    "Molière",
+    "Alexandre Dumas",
+    "Albert Camus",
+    "Jules Verne"
+   ],
+   "a": 0,
+   "e": "Jean Valjean y est condamné au bagne pour un pain volé. Hugo veut montrer que la misère et une justice trop dure fabriquent des criminels. Publié en 1862, le roman est un énorme succès populaire."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Qui est l'auteur de L'Avare et du Malade imaginaire ?",
+   "o": [
+    "Molière",
+    "Racine",
+    "Corneille",
+    "La Fontaine",
+    "Voltaire",
+    "Marivaux",
+    "Beaumarchais",
+    "Shakespeare"
+   ],
+   "a": 0,
+   "e": "Il fait rire pour critiquer les défauts et les hypocrites de son temps. Protégé par Louis XIV, il s'attire quand même de gros ennuis avec Tartuffe. On appelle encore le français « la langue de Molière »."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Quel peintre a réalisé La Nuit étoilée et s'est coupé une partie de l'oreille ?",
+   "o": [
+    "Vincent van Gogh",
+    "Claude Monet",
+    "Paul Cézanne",
+    "Salvador Dalí",
+    "Paul Gauguin",
+    "Henri Matisse",
+    "Édouard Manet",
+    "Edgar Degas"
+   ],
+   "a": 0,
+   "e": "De son vivant, il ne vend presque rien. Après sa mort, la femme de son frère, Johanna, fait connaître ses tableaux et ses lettres. Aujourd'hui, ils valent des dizaines de millions : le talent seul ne suffit pas, il faut aussi être vu."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Quel écrivain anglais a créé Roméo et Juliette ?",
+   "o": [
+    "William Shakespeare",
+    "Charles Dickens",
+    "Oscar Wilde",
+    "Jane Austen",
+    "George Orwell",
+    "Agatha Christie",
+    "Lewis Carroll",
+    "J. R. R. Tolkien"
+   ],
+   "a": 0,
+   "e": "Deux jeunes gens s'aiment malgré la haine de leurs familles. L'histoire existait déjà en Italie : il l'a transformée en chef-d'œuvre. Reprendre une vieille intrigue était normal à l'époque, l'originalité comptait moins qu'aujourd'hui."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Dans quel musée parisien se trouve La Joconde ?",
+   "o": [
+    "Le Louvre",
+    "Le musée d'Orsay",
+    "Le Centre Pompidou",
+    "Le musée Rodin",
+    "Le quai Branly",
+    "Le Grand Palais",
+    "L'Orangerie",
+    "Le musée Picasso"
+   ],
+   "a": 0,
+   "e": "C'est un ancien palais des rois, devenu musée en 1793 pendant la Révolution. Ouvrir au peuple les trésors royaux était un geste politique. C'est aujourd'hui le musée le plus visité au monde."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Qui a écrit les fables « Le Corbeau et le Renard » et « La Cigale et la Fourmi » ?",
+   "o": [
+    "Jean de La Fontaine",
+    "Charles Perrault",
+    "Molière",
+    "Jacques Prévert",
+    "Jean Racine",
+    "Voltaire",
+    "Les frères Grimm",
+    "Nicolas Boileau"
+   ],
+   "a": 0,
+   "e": "Faire parler des animaux permet de critiquer les puissants sans les nommer. Il s'inspire beaucoup d'Ésope, un auteur grec de l'Antiquité. Derrière l'histoire pour enfants se cachent souvent des leçons assez dures sur le pouvoir."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Quel compositeur continue à créer alors qu'il devient sourd ?",
+   "o": [
+    "Beethoven",
+    "Mozart",
+    "Bach",
+    "Vivaldi",
+    "Chopin",
+    "Debussy",
+    "Verdi",
+    "Ravel"
+   ],
+   "a": 0,
+   "e": "Il compose sa Neuvième Symphonie presque sans rien entendre, en imaginant les sons. Son « Ode à la joie » est devenue l'hymne européen. Il a aussi contribué à imposer l'image de l'artiste libre, qui n'est plus un simple serviteur."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Qui sont les auteurs de la bande dessinée Astérix ?",
+   "o": [
+    "Goscinny et Uderzo",
+    "Hergé et Jacobs",
+    "Franquin et Jidéhem",
+    "Morris et Peyo",
+    "Gotlib et Bretécher",
+    "Tardi et Bilal",
+    "Stan Lee et Kirby",
+    "Zep et Tchô"
+   ],
+   "a": 0,
+   "e": "Le premier écrit, le second dessine, à partir de 1959. Un petit village résiste à l'envahisseur : les lecteurs y voient un clin d'œil à l'histoire française. Les caricatures des peuples voisins se moquent surtout de nos clichés."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Quel philosophe grec posait sans cesse des questions et fut condamné à boire du poison ?",
+   "o": [
+    "Socrate",
+    "Platon",
+    "Aristote",
+    "Épicure",
+    "Pythagore",
+    "Diogène",
+    "Homère",
+    "Héraclite"
+   ],
+   "a": 0,
+   "e": "On l'accuse de corrompre la jeunesse et de ne pas respecter les dieux, en 399 av. J.-C. Il n'a rien écrit : on le connaît surtout par son élève Platon. Sa méthode reste utile : demander « qu'est-ce que tu veux dire exactement ? »."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Quel monument de Paris a été construit pour l'Exposition universelle de 1889 ?",
+   "o": [
+    "La tour Eiffel",
+    "L'Arc de triomphe",
+    "Notre-Dame",
+    "Le Sacré-Cœur",
+    "Le Panthéon",
+    "L'Opéra Garnier",
+    "La pyramide du Louvre",
+    "Les Invalides"
+   ],
+   "a": 0,
+   "e": "Des artistes la trouvaient affreuse et avaient signé une protestation. Elle devait être démontée au bout de vingt ans, mais son utilité pour la radio l'a sauvée. Ce qui choque une époque peut devenir un symbole."
+  },
+  {
+   "t": "arts",
+   "d": 1,
+   "q": "Dans quel roman de Saint-Exupéry un enfant venu d'une autre planète rencontre-t-il un renard ?",
+   "o": [
+    "Le Petit Prince",
+    "Vol de nuit",
+    "Alice au pays des merveilles",
+    "Peter Pan",
+    "Le Petit Nicolas",
+    "Pinocchio",
+    "L'Île au trésor",
+    "Terre des hommes"
+   ],
+   "a": 0,
+   "e": "Publié en 1943 à New York, il est l'un des livres les plus traduits au monde. Le renard y explique qu'aimer demande du temps et rend responsable. L'auteur, pilote, disparaît en mer l'année suivante."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Comment s'appelle le mouvement artistique de Salvador Dalí et de ses montres molles ?",
+   "o": [
+    "Le surréalisme",
+    "L'impressionnisme",
+    "Le cubisme",
+    "Le réalisme",
+    "Le baroque",
+    "Le romantisme",
+    "Le pop art",
+    "Le classicisme"
+   ],
+   "a": 0,
+   "e": "Ces artistes s'inspirent des rêves et de l'inconscient, sous l'influence de Freud. Après l'horreur de 1914-1918, ils se méfient de la raison. La publicité et le cinéma leur ont beaucoup emprunté."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Quel peintre a fondé le cubisme avec Georges Braque ?",
+   "o": [
+    "Pablo Picasso",
+    "Claude Monet",
+    "Auguste Renoir",
+    "Gustave Courbet",
+    "Eugène Delacroix",
+    "Andy Warhol",
+    "Paul Klee",
+    "Edvard Munch"
+   ],
+   "a": 0,
+   "e": "Ils montrent un objet sous plusieurs angles à la fois, en formes cassées. Avec la photographie, copier la réalité n'était plus le but principal de la peinture. L'art africain et Cézanne ont beaucoup compté dans cette invention."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Que raconte l'Odyssée d'Homère ?",
+   "o": [
+    "Le long retour d'Ulysse chez lui",
+    "La fondation de Rome",
+    "La guerre des Gaules",
+    "La création du monde",
+    "La vie de César",
+    "La colère de Zeus contre les Titans",
+    "Le voyage de Jason",
+    "La mort d'Achille"
+   ],
+   "a": 0,
+   "e": "Après la guerre de Troie, il met dix ans à rejoindre Ithaque. Le Cyclope, les sirènes et Circé sont autant d'épreuves. Le mot « odyssée » désigne depuis tout voyage plein d'aventures."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Pourquoi Voltaire est-il resté célèbre ?",
+   "o": [
+    "Il a défendu la tolérance et critiqué les abus",
+    "Il a inventé l'imprimerie",
+    "Il a dirigé l'armée",
+    "Il a peint Versailles",
+    "Il a fondé la psychologie",
+    "Il a découvert l'Australie",
+    "Il a composé des opéras",
+    "Il a gouverné la France pendant la Révolution"
+   ],
+   "a": 0,
+   "e": "Ce philosophe des Lumières se bat par exemple pour réhabiliter Jean Calas, un protestant exécuté à tort. Il utilise l'humour, comme dans Candide. Il n'était pas parfait : il a aussi écrit des choses très hostiles aux Juifs."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Que veut dire la phrase de Sartre : « L'existence précède l'essence » ?",
+   "o": [
+    "On devient ce qu'on est par ses choix",
+    "Tout est écrit d'avance",
+    "L'essence coûte trop cher",
+    "La nature décide de tout",
+    "Les objets pensent",
+    "La vie n'a aucun intérêt",
+    "Dieu a tout prévu",
+    "Notre caractère est fixé dès la naissance"
+   ],
+   "a": 0,
+   "e": "Un couteau est fabriqué avec un but ; l'humain, lui, existe d'abord et se définit ensuite. Nous sommes donc libres, mais aussi responsables. Les critiques répondent que notre milieu limite fortement nos choix."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Quelle sculpture de Rodin montre un homme assis, le menton sur la main ?",
+   "o": [
+    "Le Penseur",
+    "Le David",
+    "Le Baiser",
+    "La Vénus de Milo",
+    "Le Discobole",
+    "La Petite Danseuse",
+    "La Victoire de Samothrace",
+    "L'Homme qui marche"
+   ],
+   "a": 0,
+   "e": "Elle devait orner une grande porte inspirée de l'Enfer de Dante. Tout le corps est tendu : réfléchir y devient un effort physique. Il en existe plusieurs exemplaires, car le bronze est coulé dans un moule."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Quel roman d'Albert Camus se passe à Oran pendant une épidémie ?",
+   "o": [
+    "La Peste",
+    "L'Étranger",
+    "La Chute",
+    "Germinal",
+    "La Nausée",
+    "Le Rouge et le Noir",
+    "Bel-Ami",
+    "Candide"
+   ],
+   "a": 0,
+   "e": "Publié en 1947, il parle aussi de l'occupation nazie et de la façon dont chacun réagit au mal. Le docteur Rieux fait simplement son travail, sans se croire un héros. Les ventes ont bondi pendant le Covid."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Quelle époque s'inspire de l'Antiquité et commence en Italie vers le XVe siècle ?",
+   "o": [
+    "La Renaissance",
+    "Le Moyen Âge",
+    "Le romantisme",
+    "Les Lumières",
+    "La Belle Époque",
+    "Le baroque",
+    "Le classicisme",
+    "La Préhistoire"
+   ],
+   "a": 0,
+   "e": "Des villes riches comme Florence et des familles de banquiers, comme les Médicis, financent les artistes. Payer un chef-d'œuvre montrait sa puissance. Les peintres apprennent alors la perspective, qui donne l'illusion de la profondeur."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Quel cinéaste né en Angleterre est surnommé « le maître du suspense » ?",
+   "o": [
+    "Alfred Hitchcock",
+    "Charlie Chaplin",
+    "Steven Spielberg",
+    "Stanley Kubrick",
+    "Ridley Scott",
+    "Christopher Nolan",
+    "Orson Welles",
+    "Ken Loach"
+   ],
+   "a": 0,
+   "e": "Il explique que la surprise dure quelques secondes, mais que le suspense dure longtemps : il suffit que le public sache qu'une bombe est sous la table. Ses films comme Psychose ou Les Oiseaux jouent sur cette attente. Les séries d'aujourd'hui utilisent toujours cette recette."
+  },
+  {
+   "t": "arts",
+   "d": 2,
+   "q": "Quel genre musical naît au début du XXe siècle à La Nouvelle-Orléans ?",
+   "o": [
+    "Le jazz",
+    "Le rock",
+    "Le rap",
+    "Le reggae",
+    "La techno",
+    "Le flamenco",
+    "La samba",
+    "L'opéra"
+   ],
+   "a": 0,
+   "e": "Les Noirs américains y mêlent blues, rythmes venus d'Afrique et fanfares européennes. L'improvisation en est le cœur. Louis Armstrong devient une star mondiale dans un pays où la ségrégation lui ferme encore des portes."
+  }
+ ]
+}
