@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "src": [
+    {
+     "n": "Direction générale du Trésor, composition des recettes de TVA en France (2025)",
+     "u": "https://www.tresor.economie.gouv.fr/Articles/047a27a8-e953-49d1-b4b2-f67474f33384/files/bcdf3712-cdc0-43a4-9afa-69f31d82a0e4"
+    },
+    {
+     "n": "ICAEW, A brief history of VAT in Europe and the UK",
+     "u": "https://www.icaew.com/insights/tax-news/2024/sep-2024/a-brief-history-of-vat-in-europe-and-the-uk"
+    }
+   ],
+   "tag": "Argent",
+   "text": [
+    "La loi du 10 avril 1954 crée la taxe sur la valeur ajoutée, défendue par un haut fonctionnaire, Maurice Lauré. Avant, des taxes s'empilaient à chaque étape de la fabrication. Désormais, chaque entreprise ne paie que sur la valeur qu'elle ajoute, car elle récupère la TVA de ses achats.",
+    "L'idée circulait déjà, notamment en Allemagne après la Première Guerre mondiale, mais la France l'applique la première à l'échelle d'un pays. En 2024, environ 175 pays ont une taxe de ce type. Parmi les pays riches de l'OCDE, seuls les États-Unis n'en ont pas au niveau national."
+   ],
+   "title": "Plus de 170 pays utilisent un impôt que la France a été la première à adopter, en 1954 : la TVA",
+   "why": "Cet impôt se surveille presque tout seul : pour récupérer la TVA, une entreprise a besoin de la facture de son fournisseur, qui laisse donc une trace. Il rapporte beaucoup, et on le remarque peu, car il est caché dans les prix. Ses critiques rappellent qu'il pèse plus lourd sur les ménages modestes, qui dépensent presque tout ce qu'ils gagnent. Ses défenseurs répondent que des taux réduits existent et qu'il finance des services utiles à tous. La façon de prélever un impôt compte autant que son montant."
+  },
+  {
+   "src": [
+    {
+     "n": "Migration Policy Institute, India and Bangladesh Swap Territory",
+     "u": "https://www.migrationpolicy.org/article/india-and-bangladesh-swap-territory-citizens-landmark-enclave-exchange"
+    },
+    {
+     "n": "London School of Economics, The Indo-Bangladesh enclave exchange",
+     "u": "https://blogs.lse.ac.uk/southasia/2015/08/28/the-indo-bangladesh-enclave-exchange-revealing-conceptions-of-the-state"
+    }
+   ],
+   "tag": "Frontières",
+   "text": [
+    "Le 1er août 2015, l'Inde et le Bangladesh échangent 162 enclaves, de petits territoires d'un pays entièrement entourés par l'autre. Certaines contenaient elles-mêmes une enclave du pays voisin, et l'une formait même un troisième niveau.",
+    "Ces habitants étaient citoyens sur le papier, mais leur État ne pouvait pas les atteindre : souvent pas d'école, d'hôpital, d'électricité ni de police. Lors de l'échange, ils ont pu choisir leur nationalité. Un accord existait depuis 1974, mais il a fallu plus de quarante ans pour l'appliquer."
+   ],
+   "title": "Jusqu'en 2015, environ 50 000 personnes vivaient dans des morceaux d'Inde ou du Bangladesh enfermés chez le voisin",
+   "why": "Ces enclaves viennent de vieux partages de terres entre princes, devenus absurdes quand la région a été coupée en deux en 1947. Elles montrent qu'un droit ne vaut que si un État peut le faire respecter sur place. Le règlement a traîné parce qu'en Inde, céder un territoire oblige à modifier la Constitution, et que des élus refusaient de « perdre » des terres. Des millions de personnes dans le monde vivent encore sans papiers reconnus. Une frontière décide de bien plus que d'une ligne sur une carte."
+  },
+  {
+   "src": [
+    {
+     "n": "Nippon.com, Number of Vacant Homes in Japan Reaches Record 9 Million",
+     "u": "https://www.nippon.com/en/japan-data/h01987/"
+    },
+    {
+     "n": "The Japan Times, enquête officielle sur les logements vides",
+     "u": "https://japantimes.co.jp/news/2024/05/01/japan/japan-vacant-homes-record-high"
+    }
+   ],
+   "tag": "Population",
+   "text": [
+    "L'enquête officielle d'octobre 2023 compte environ 9 millions de logements vides, soit 13,8 % du total. C'est deux fois plus qu'en 1993. Ce chiffre comprend des biens à louer ou à vendre et des résidences secondaires, mais 3,85 millions n'ont aucun usage prévu.",
+    "La première cause est le vieillissement : quand une personne âgée meurt ou part en maison de retraite, ses enfants vivent souvent déjà en ville. Et un terrain nu est plus taxé qu'un terrain avec une maison, ce qui n'encourage pas à démolir."
+   ],
+   "title": "Au Japon, près d'un logement sur sept était vide en 2023",
+   "why": "On imagine qu'un pays qui perd des habitants aura des logements bon marché pour tous. En réalité, les maisons vides sont là où les emplois ont disparu, alors que Tokyo reste chère. Une règle fiscale pensée pour encourager la construction finit par garder debout des maisons abandonnées, même si la loi permet maintenant de retirer cet avantage aux plus dangereuses. D'autres pays vieillissants, en Europe ou en Asie, voient le même problème arriver. Un logement ne vaut que par ce qui l'entoure."
+  }
+ ]
+}

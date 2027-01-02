@@ -1,0 +1,352 @@
+{
+ "date": "2027-01-02",
+ "headline": "Bitcoin, continents et pays du Golfe",
+ "culture": [
+  {
+   "chart": {
+    "note": "Source : Cryptonews, cours Binance. Site spécialisé dans les cryptos.",
+    "rows": [
+     {
+      "l": "Fin 2022",
+      "v": 16542
+     },
+     {
+      "l": "Record, 6 octobre 2025",
+      "v": 126200
+     },
+     {
+      "l": "Fin 2025",
+      "v": 87648
+     },
+     {
+      "l": "Fin 2026",
+      "v": 49383
+     }
+    ],
+    "title": "Cours du bitcoin",
+    "unit": "dollars"
+   },
+   "key": "La rareté ne suffit pas à donner de la valeur : il faut aussi une demande. Et un actif très volatil fait une mauvaise monnaie.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "100 euros qui perdent 50 % deviennent 50 euros, et il faut doubler 50 pour revenir à 100. Les pourcentages ne se compensent pas, car la base a changé. Plus la chute est forte, plus l'effet est violent : après une perte de 61 %, comme celle du bitcoin depuis son record, il faut environ 156 % de hausse. C'est pourquoi limiter ses pertes compte autant que chercher des gains. En maths, raisonne toujours en coefficients multiplicateurs : 0,5 × 2 = 1.",
+     "o": [
+      "De 100 %",
+      "De 50 %",
+      "De 75 %",
+      "De 150 %",
+      "De 200 %",
+      "De 25 %",
+      "De 125 %",
+      "De 60 %"
+     ],
+     "q": "Un placement perd 50 %. De combien doit-il ensuite monter pour revenir à son prix de départ ?"
+    },
+    {
+     "a": 0,
+     "e": "Un commerçant devrait changer ses étiquettes sans arrêt, et un salaire pourrait perdre 10 % en quelques jours. Une banque centrale vise au contraire des prix stables, autour de 2 % d'inflation pour la BCE. Le bitcoin se divise très bien, jusqu'au cent-millionième. Et il est légal en France, mais aucun commerçant n'est obligé de l'accepter, contrairement à l'euro. Le Salvador en avait fait une monnaie officielle en 2021, avec un usage quotidien resté faible.",
+     "o": [
+      "Sa valeur change trop vite d'un jour à l'autre",
+      "Son nombre total d'unités n'est pas connu",
+      "Il ne peut pas être divisé en petites parties",
+      "Il est interdit de le posséder en France",
+      "Ses transactions ne sont écrites nulle part",
+      "Sa valeur est fixée par la Banque centrale",
+      "Il ne fonctionne que dans un seul pays",
+      "Il perd automatiquement 2 % chaque année"
+     ],
+     "q": "Pourquoi le bitcoin est-il une mauvaise unité pour afficher des prix en magasin ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "Cryptonews",
+     "u": "https://cryptonews.com/news/bitcoin-ends-2026-down-43-percent-worst-year-since-2022/"
+    },
+    {
+     "n": "Banque de France",
+     "u": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/le-bitcoin"
+    },
+    {
+     "n": "La finance pour tous",
+     "u": "https://www.lafinancepourtous.com/decryptages/finance-et-societe/nouvelles-economies/crypto-actifs/bitcoin/quest-ce-que-le-bitcoin/"
+    }
+   ],
+   "text": [
+    "Le 3 janvier 2009, quelques mois après la faillite de Lehman Brothers, le premier bloc de Bitcoin est créé. Son auteur se cache derrière un pseudonyme, Satoshi Nakamoto. L'idée : s'envoyer de l'argent sans banque ni État.",
+    "Pour éviter la triche, toutes les transactions sont inscrites dans un registre public, la blockchain, copié sur des milliers d'ordinateurs. Des « mineurs » dépensent de l'électricité pour avoir le droit d'ajouter une page, et sont payés en bitcoins neufs. Il n'y en aura jamais plus de 21 millions.",
+    "Une bonne monnaie doit servir à payer, à compter et à garder sa valeur. Le bitcoin remplit mal ces trois rôles, car son prix bouge trop. Il ressemble plutôt à un actif spéculatif : il ne verse ni loyer ni dividende, donc son prix dépend surtout de ce que les autres acceptent de payer.",
+    "2026 l'a rappelé. Parti d'environ 87 600 dollars, il finit l'année à 49 400, soit 44 % de moins. La hausse des taux américains n'a pas aidé : quand un placement sûr rapporte plus, le pari risqué attire moins."
+   ],
+   "theme": "Économie, finance et entreprises",
+   "title": "Bitcoin : une monnaie sans banque, vraiment ?"
+  },
+  {
+   "key": "En science, de bons indices ne suffisent pas toujours : il faut aussi un mécanisme. Wegener avait vu le mouvement, les fonds marins ont donné l'explication.",
+   "quiz": [
+    {
+     "a": 0,
+     "e": "Il proposait la rotation de la Terre et les marées, mais ces forces sont bien trop faibles. La résistance n'était donc pas que de la bêtise : demander un mécanisme est une exigence scientifique normale. Le fait qu'il soit météorologue, pas géologue, a aussi joué contre lui. Aujourd'hui, on explique le mouvement par la chaleur interne de la Terre et par le poids des plaques qui plongent dans le manteau. Le GPS mesure même ce déplacement en direct.",
+     "o": [
+      "Une force capable de déplacer les continents",
+      "Des fossiles communs à plusieurs continents",
+      "Une carte assez précise de l'océan Atlantique",
+      "Des roches semblables en Afrique et au Brésil",
+      "Des traces de glaciers dans des pays chauds",
+      "Une preuve que la Terre a un noyau de fer",
+      "Un nom pour désigner l'ancien supercontinent",
+      "Une ressemblance entre les côtes des continents"
+     ],
+     "q": "Que manquait-il surtout à la théorie de Wegener pour convaincre les géologues ?"
+    },
+    {
+     "a": 0,
+     "e": "Le champ magnétique terrestre s'est inversé de nombreuses fois. En refroidissant, la lave garde la trace du champ du moment, comme une boussole figée. Si le plancher naît au milieu et s'écarte des deux côtés, on doit retrouver les mêmes bandes à gauche et à droite : c'est exactement ce qui a été mesuré. Résultat étonnant : aucun plancher océanique ordinaire ne dépasse environ 200 millions d'années, car le plus vieux est recyclé dans le manteau.",
+     "o": [
+      "Il dessine des bandes symétriques autour des dorsales",
+      "Il attire les continents vers le pôle Nord",
+      "Il est plus fort au centre de chaque continent",
+      "Il disparaît totalement au fond des océans",
+      "Il indique partout exactement la même direction",
+      "Il augmente avec la profondeur de l'eau de mer",
+      "Il provoque les éruptions des volcans sous-marins",
+      "Il fait tourner les plaques dans le même sens"
+     ],
+     "q": "Comment le magnétisme des roches a-t-il prouvé que les fonds marins s'écartent ?"
+    }
+   ],
+   "src": [
+    {
+     "n": "Universalis, chronologie",
+     "u": "https://www.universalis.fr/encyclopedie/tectonique-des-plaques-reperes-chronologiques/"
+    },
+    {
+     "n": "Université de Berkeley",
+     "u": "https://ucmp.berkeley.edu/history/wegener.html"
+    },
+    {
+     "n": "Futura",
+     "u": "https://www.futura-sciences.com/planete/actualites/geologie-derive-continents-alfred-wegener-100-ans-43241/"
+    }
+   ],
+   "text": [
+    "Regarde une carte : l'Afrique et l'Amérique du Sud s'emboîtent presque. En 1912, l'Allemand Alfred Wegener en tire une théorie : les continents formaient autrefois un seul bloc, la Pangée, et ils ont dérivé.",
+    "Ses indices sont bons. On trouve les mêmes fossiles d'animaux terrestres et les mêmes roches des deux côtés de l'Atlantique, et des traces d'anciens glaciers dans des régions aujourd'hui chaudes. Mais il n'explique pas quelle force pourrait déplacer un continent. Beaucoup de géologues rejettent l'idée. Il meurt au Groenland en 1930.",
+    "La réponse vient du fond des mers. En 1962, Harry Hess décrit un plancher océanique qui se fabrique au niveau des dorsales, puis s'écarte. En 1963, Frederick Vine et Drummond Matthews le confirment grâce au magnétisme des roches.",
+    "En 1967-1968, McKenzie, Morgan et le Français Xavier Le Pichon assemblent le tout : la surface de la Terre est découpée en plaques rigides, qui bougent de quelques centimètres par an. Là où elles se frottent ou se heurtent naissent la plupart des séismes, des volcans et des montagnes."
+   ],
+   "theme": "Sciences et technologies",
+   "title": "Wegener : avoir raison trop tôt sur les continents"
+  }
+ ],
+ "geo": {
+  "actors": [
+   "Arabie saoudite : protéger son pétrole et limiter l'influence iranienne, sans devenir un champ de bataille",
+   "Qatar et Oman : garder un canal de discussion avec Téhéran",
+   "Émirats arabes unis : rester une place sûre pour les affaires, les avions et les touristes",
+   "Iran : rendre la présence américaine coûteuse pour ceux qui l'accueillent",
+   "États-Unis : conserver leurs bases et la sécurité des routes du pétrole"
+  ],
+  "chart": {
+   "note": "Compilation de The Global Files, février 2026, bas des fourchettes. Chiffres approximatifs : le Qatar inclut des alliés, Bahreïn du personnel non combattant. Les effectifs ont changé depuis.",
+   "rows": [
+    {
+     "l": "Koweït",
+     "v": 13500
+    },
+    {
+     "l": "Qatar",
+     "v": 10000
+    },
+    {
+     "l": "Bahreïn",
+     "v": 8500
+    },
+    {
+     "l": "Émirats arabes unis",
+     "v": 3500
+    },
+    {
+     "l": "Arabie saoudite",
+     "v": 2300
+    }
+   ],
+   "title": "Personnel militaire américain avant la guerre",
+   "unit": "personnes, ordre de grandeur"
+  },
+  "key": "Une base étrangère protège et expose à la fois. Pour un petit État riche, choisir un protecteur, c'est aussi hériter de ses ennemis.",
+  "quiz": [
+   {
+    "a": 0,
+    "e": "En quelques heures, un État riche mais petit a été avalé par son voisin. Ses voisins ont compris que l'argent du pétrole ne suffisait pas à se défendre. Les accords militaires avec Washington se sont multipliés après 1991. La révolution iranienne de 1979 avait déjà inquiété ces monarchies, d'où la création de leur Conseil en 1981. Aujourd'hui, la question se retourne : ce parapluie les protège-t-il encore, ou attire-t-il la foudre ?",
+    "o": [
+     "L'invasion du Koweït par l'Irak en 1990",
+     "La création de l'État d'Israël en 1948",
+     "La nationalisation du canal de Suez en 1956",
+     "Le premier choc pétrolier de 1973",
+     "Les attentats du 11 septembre 2001",
+     "Les révolutions arabes de 2011",
+     "L'invasion de l'Afghanistan en 1979",
+     "La réunification du Yémen en 1990"
+    ],
+    "q": "Quel événement a surtout poussé les monarchies du Golfe à s'appuyer sur l'armée américaine ?"
+   },
+   {
+    "a": 0,
+    "e": "Ces pays n'ont presque pas de rivières et très peu de pluie. Le Koweït, le Qatar ou Bahreïn dépendent donc très fortement de la mer pour boire, avec parfois quelques jours ou semaines de réserves. C'est une fragilité que l'argent ne fait pas disparaître. Le droit international humanitaire protège d'ailleurs les installations d'eau potable, considérées comme indispensables aux civils. Retiens l'idée : la puissance d'un pays se juge aussi à ses dépendances.",
+    "o": [
+     "Elles fournissent une grande part de l'eau potable",
+     "Elles produisent tout le pétrole de la région",
+     "Elles abritent les soldats des bases américaines",
+     "Elles refroidissent les centrales de toute l'Asie",
+     "Elles alimentent surtout les navires de guerre",
+     "Elles servent de frontière maritime officielle",
+     "Elles fabriquent le sel exporté vers l'Europe",
+     "Elles stockent les réserves d'or des monarchies"
+    ],
+    "q": "Pourquoi une attaque sur les usines de dessalement serait-elle si grave dans le Golfe ?"
+   }
+  ],
+  "src": [
+   {
+    "n": "L'Avenir avec AFP",
+    "u": "https://www.lavenir.net/actu/monde/2027/01/02/2027-demarre-par-une-nouvelle-attaque-americaine-et-israelienne-sur-liran-qui-annonce-une-riposte-ce-que-lon-sait-ce-samedi-matin-J7NRXOLIFJCCHOT5PXF72KEJ4M/"
+   },
+   {
+    "n": "Middle East Institute, sur le Conseil du Golfe",
+    "u": "https://mei.edu/backgrounder/the-gulf-cooperation-council/"
+   },
+   {
+    "n": "The Global Files",
+    "u": "https://theglobalfiles.com/us-military-base-in-middle-east-statistics/"
+   }
+  ],
+  "text": [
+   "Cette nuit, après de nouvelles frappes américaines et israéliennes, l'Iran dit avoir visé Israël, mais aussi le Koweït, les Émirats, le Qatar et l'Arabie saoudite. Pourquoi des pays qui n'ont pas lancé cette attaque ? Parce qu'ils accueillent des soldats et des bases des États-Unis.",
+   "Le lien date surtout de 1990, quand l'Irak envahit le Koweït. Une coalition menée par Washington le libère en 1991. Les petites monarchies, riches mais peu peuplées, en tirent une leçon : il leur faut un protecteur. Bahreïn abrite ainsi la Ve flotte américaine, et le Qatar la grande base aérienne d'Al-Udeid.",
+   "Cette assurance est devenue un risque. Les bases dissuadent un voisin d'envahir, mais elles font du pays une cible quand Washington entre en guerre. Et leurs points faibles sont tout près des côtes : terminaux pétroliers, aéroports, usines qui dessalent l'eau de mer.",
+   "Ces six pays forment depuis 1981 le Conseil de coopération du Golfe, mais sans vraie ligne commune. Oman et le Qatar ont souvent servi d'intermédiaires avec Téhéran, alors que Riyad est un rival de longue date."
+  ],
+  "title": "Les pays du Golfe, pris entre deux feux",
+  "where": "Arabie saoudite, Émirats, Qatar, Koweït, Bahreïn, Oman"
+ },
+ "news": {
+  "items": [
+   {
+    "src": [
+     {
+      "n": "L'Avenir avec AFP",
+      "u": "https://www.lavenir.net/actu/monde/2027/01/02/2027-demarre-par-une-nouvelle-attaque-americaine-et-israelienne-sur-liran-qui-annonce-une-riposte-ce-que-lon-sait-ce-samedi-matin-J7NRXOLIFJCCHOT5PXF72KEJ4M/"
+     },
+     {
+      "n": "Ouest-France",
+      "u": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-liran-qui-riposte-le-point-sur-la-nuit-41324512-0636-11f2-8d15-f9bf5d599aa3"
+     }
+    ],
+    "title": "Iran : nouvelle attaque des États-Unis et d'Israël",
+    "what": "Les frappes ont commencé vendredi vers 23 h, heure de Paris. Donald Trump dit que le Guide suprême Mojtaba Khamenei était visé, sans savoir s'il est mort. La télévision d'État iranienne annonce la mort de Saïd Jalili, ancien négociateur nucléaire, et d'au moins quatre personnes à Bandar Abbas. Israël revendique des centaines de cibles. L'Iran dit avoir riposté contre Israël et plusieurs pays du Golfe ; un mort est signalé à Dubaï, causé par les débris d'une interception. Ces bilans viennent des camps en guerre et vont évoluer.",
+    "why": "La guerre commencée le 28 février 2026 repart à grande échelle, après l'échec en juillet d'un accord-cadre. L'Iran menace aussi les pétroliers qui chargeraient dans le Golfe : le prix de l'énergie peut monter partout."
+   },
+   {
+    "src": [
+     {
+      "n": "Euronews",
+      "u": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+     },
+     {
+      "n": "WHAV avec AP",
+      "u": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+     }
+    ],
+    "title": "Gaza : 18 morts le jour de l'An",
+    "what": "Des frappes israéliennes ont tué au moins 18 personnes vendredi, dont un enfant, selon les autorités de santé locales. L'armée israélienne dit avoir visé des membres du Hamas et examiner les informations sur des civils touchés. Euronews note qu'aucune preuve n'a été fournie à l'appui.",
+    "why": "Un cessez-le-feu existe depuis octobre 2025, mais il est très fragile. Le Premier ministre Gadi Eisenkot dit le respecter tout en poursuivant des opérations ciblées jusqu'au désarmement du Hamas."
+   },
+   {
+    "src": [
+     {
+      "n": "Euronews",
+      "u": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     }
+    ],
+    "title": "Grèce : les réseaux sociaux interdits avant 15 ans",
+    "what": "Depuis vendredi, les plateformes comme Instagram, Facebook ou TikTok doivent refuser les moins de 15 ans, même avec l'accord des parents. L'âge se calcule par année de naissance. Meta et TikTok se sont engagés à désactiver les comptes concernés d'ici fin février. Les messageries comme WhatsApp ne sont pas visées.",
+    "why": "Selon Euronews, c'est une première dans l'Union européenne, après l'Australie fin 2025. Le test sera la vérification de l'âge : trop faible, elle se contourne ; trop forte, elle menace la vie privée."
+   },
+   {
+    "src": [
+     {
+      "n": "Euronews",
+      "u": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+     }
+    ],
+    "title": "Gaz russe : l'interdiction du GNL est en vigueur",
+    "what": "Depuis le 1er janvier, l'Union européenne n'importe plus de gaz naturel liquéfié russe. Il pesait encore environ 14 % de ses achats de GNL en 2025, contre 58 % pour les États-Unis. Le gaz russe livré par gazoduc sous contrat long doit s'arrêter à l'automne 2027.",
+    "why": "L'Europe coupe une source de revenus à Moscou, mais dépend davantage de Washington. Et ses stocks de gaz sont très bas, au moment où la guerre reprend dans le Golfe."
+   }
+  ],
+  "quiz": [
+   {
+    "a": 0,
+    "e": "Les Gardiens de la révolution disent vouloir empêcher les pétroliers de charger dans les terminaux du Golfe et du golfe d'Oman. L'Iran ne rivalise pas avec l'aviation américaine, mais il peut toucher un point sensible mondial : l'énergie. Même sans attaque, la menace suffit à faire grimper les assurances et à vider les routes maritimes. Le canal de Suez, lui, est en Égypte, hors de son contrôle.",
+    "o": [
+     "S'en prendre aux pétroliers qui chargent dans le Golfe",
+     "Couper les câbles internet reliant l'Asie à l'Europe",
+     "Geler tous les avoirs européens placés à Téhéran",
+     "Cesser de livrer du gaz aux pays de l'Union",
+     "Fermer le canal de Suez aux navires occidentaux",
+     "Quitter l'Organisation mondiale du commerce",
+     "Imposer des droits de douane aux pays arabes",
+     "Interdire l'usage du dollar dans toute l'Asie"
+    ],
+    "q": "Quelle menace économique l'Iran a-t-il lancée après les frappes de cette nuit ?"
+   },
+   {
+    "a": 0,
+    "e": "La logique est celle de la vente d'alcool : c'est le vendeur qui doit vérifier l'âge, pas le client qu'on punit. L'amende s'appuie sur le règlement européen sur les services numériques, le DSA. Calculer en part du chiffre d'affaires mondial change tout : une somme fixe serait négligeable pour un géant. Le débat reste ouvert sur l'efficacité réelle, car un VPN ou un faux âge peuvent contourner la règle.",
+    "o": [
+     "La plateforme, jusqu'à 6 % de son chiffre mondial",
+     "Les parents, avec une somme fixe par enfant",
+     "L'enfant, à partir de la deuxième infraction",
+     "L'école, si le compte est utilisé en classe",
+     "L'opérateur mobile qui a vendu le forfait",
+     "Le fabricant du téléphone utilisé par l'enfant",
+     "Le magasin où le téléphone a été acheté",
+     "La commune où la famille est domiciliée"
+    ],
+    "q": "En Grèce, qui risque une amende si un enfant de 13 ans garde un compte TikTok ?"
+   },
+   {
+    "a": 0,
+    "e": "Le ministère dépend d'une administration tenue par le Hamas, et Israël juge ses chiffres gonflés. L'ONU les utilise pourtant, après avoir vérifié une partie des décès de son côté. Une vraie limite demeure : ce total ne sépare pas les civils des combattants. Le bon réflexe est donc de toujours donner la source du bilan, et ce qu'il ne dit pas, sans le rejeter ni l'avaler tout rond.",
+    "o": [
+     "Comme fiables, malgré le contrôle du Hamas",
+     "Comme inutilisables, car jamais vérifiés",
+     "Comme volontairement divisés par deux",
+     "Comme réservés aux seuls combattants tués",
+     "Comme identiques à ceux de l'armée israélienne",
+     "Comme provenant de ses propres hôpitaux",
+     "Comme interdits de publication en Europe",
+     "Comme limités à la seule ville de Rafah"
+    ],
+    "q": "Comment l'ONU considère-t-elle les bilans du ministère de la Santé de Gaza ?"
+   },
+   {
+    "a": 0,
+    "e": "Les États-Unis fournissaient déjà 58 % du GNL européen en 2025. Changer de fournisseur ne supprime pas une dépendance, il la déplace, et Washington utilise volontiers le commerce comme levier de négociation. L'Europe a aussi promis en 2025 d'acheter pour 750 milliards de dollars d'énergie américaine d'ici 2028. Diversifier vraiment suppose plusieurs vendeurs, moins de consommation et plus d'énergie produite sur place.",
+    "o": [
+     "Dépendre beaucoup plus du gaz américain",
+     "Devoir fermer toutes ses centrales nucléaires",
+     "Perdre l'accès au pétrole de la mer du Nord",
+     "Devoir rembourser Moscou pendant dix ans",
+     "Ne plus pouvoir stocker de gaz en hiver",
+     "Être obligée de sortir du marché du carbone",
+     "Devoir construire un gazoduc vers le Japon",
+     "Voir la Norvège rejoindre l'Union européenne"
+    ],
+    "q": "Quel nouveau risque crée la fin du GNL russe pour l'Europe ?"
+   }
+  ]
+ }
+}

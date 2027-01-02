@@ -1,0 +1,429 @@
+{
+ "qs": [
+  {
+   "a": 0,
+   "d": 1,
+   "e": "L'État voulait que les machines ne s'arrêtent jamais, et affaiblir au passage la messe du dimanche. Sur le papier, chacun gagnait même des jours libres. Mais un mari, sa femme et leurs amis pouvaient avoir des jours différents, et du temps libre passé seul vaut beaucoup moins. Dès 1931, on revient à un repos commun, et au dimanche en 1940. Le débat sur le travail du dimanche pose toujours cette question. Certains biens n'ont de valeur que si tout le monde les a en même temps.",
+   "o": [
+    "Familles et amis ne se reposent plus ensemble",
+    "Les ouvriers ont bien moins de repos qu'avant",
+    "Les jours de repos ne sont plus du tout payés",
+    "Les usines ferment chaque soir beaucoup plus tard",
+    "Les magasins n'ouvrent plus que le dimanche matin",
+    "Les patrons choisissent seuls qui a droit au repos",
+    "Les transports s'arrêtent pendant les jours libres",
+    "Les ouvriers doivent passer leur repos à l'usine"
+   ],
+   "q": "En 1929, l'URSS supprime le dimanche commun : chaque ouvrier travaille quatre jours, puis se repose le cinquième, mais pas le même jour que les autres. Pourquoi ces repos plaisent-ils si peu ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Dans son livre de 2003, elle montre des parents aisés qui remplissent l'agenda de leurs enfants et discutent tout avec eux. À 10 ans, certains posent déjà leurs questions au médecin ou contestent un prof poliment. Les enfants modestes jouent plus librement, s'ennuient moins et sont plus proches de leur famille, mais ils se sentent souvent mal à l'aise face aux institutions. Aucune méthode n'est meilleure en soi. L'école et les administrations récompensent simplement l'une des deux. Critique : elle n'a suivi de près qu'une douzaine de familles.",
+   "o": [
+    "Ils apprennent à négocier avec les adultes",
+    "Ils apprennent à obéir sans poser de questions",
+    "Ils ont bien plus de temps libre pour jouer seuls",
+    "Ils sont plus proches de leurs cousins et voisins",
+    "Ils font presque tous leurs devoirs sans aucune aide",
+    "Ils regardent la télévision avec leurs deux parents",
+    "Ils se disputent beaucoup moins avec leurs frères",
+    "Ils commencent à gagner leur argent plus jeunes"
+   ],
+   "q": "La sociologue Annette Lareau a observé pendant des mois la vie de familles américaines riches et modestes. Quel avantage discret les enfants des familles aisées tirent-ils de leur éducation ?",
+   "t": "societe"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Pour Daniel Kahneman et ses collègues, notre mémoire ne fait pas la somme de la douleur. Elle retient surtout le pire moment et la fin, et oublie presque la durée. Les participants choisissent donc de souffrir plus longtemps, sans s'en rendre compte. Même effet pour un bon film gâché par son dernier quart d'heure, ou des vacances jugées sur leur retour. Celui qui vit l'expérience et celui qui s'en souvient n'ont pas les mêmes intérêts. Si tu organises quelque chose, soigne la fin.",
+   "o": [
+    "Le plus long, car il finit moins mal",
+    "Le plus court, car il fait moins souffrir",
+    "Le premier des deux, par simple habitude",
+    "Aucun des deux, même contre de l'argent",
+    "Le plus court, sauf chez les plus courageux",
+    "L'un ou l'autre, car ils n'ont rien remarqué",
+    "Celui fait avec la main la plus habile",
+    "Le dernier des deux, car ils s'en souviennent mieux"
+   ],
+   "q": "En 1993, des volontaires plongent une main 60 secondes dans une eau froide et douloureuse. Un autre essai est identique, mais dure 30 secondes de plus, dans une eau un peu moins froide. Lequel préfèrent-ils refaire ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Ce qui devient rare semble plus précieux, et la peur de rater l'occasion coupe l'envie de réfléchir. Le psychologue Robert Cialdini en fait l'un des grands leviers de la persuasion. Le message peut être vrai, mais trompeur : 2 chambres sur ce site, pas dans tout l'hôtel. Dans l'Union européenne, inventer une fausse rareté ou un faux compte à rebours est une pratique commerciale interdite. Quand on te presse, demande-toi qui gagne à ce que tu ailles vite.",
+   "o": [
+    "Te faire décider avant d'avoir comparé",
+    "T'aider à trouver un hôtel moins rempli",
+    "Respecter une règle européenne sur les prix",
+    "Montrer que les autres hôtels sont complets",
+    "Prévenir l'hôtel qu'il doit baisser ses prix",
+    "T'inviter à réserver une chambre plus grande",
+    "Éviter que deux clients prennent la même chambre",
+    "Te rassurer sur la propreté de l'établissement"
+   ],
+   "q": "Sur un site de réservation, tu lis : « Plus que 2 chambres à ce prix ! ». Quel est le but principal de ce message ?",
+   "t": "psycho"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Selon la tradition, Rome chasse son dernier roi en 509 av. J.-C. et fait du mot « roi » une insulte politique. Chaque consul peut bloquer l'autre, et tous deux redeviennent vite de simples citoyens qu'on peut juger. En cas de danger grave, on nomme un dictateur, mais pour six mois au plus. Le système craque quand des généraux gardent leurs armées des années : Jules César se fait nommer dictateur à vie. Partager le pouvoir ne suffit pas, il faut aussi limiter sa durée.",
+   "o": [
+    "Qu'un homme seul redevienne roi",
+    "Que le chef meure pendant une guerre",
+    "Que le peuple refuse de payer l'impôt",
+    "Que les provinces n'aient aucun chef",
+    "Que les prêtres prennent le contrôle",
+    "Que les lois soient votées trop lentement",
+    "Que les esclaves se révoltent en même temps",
+    "Que les généraux refusent de partir se battre"
+   ],
+   "q": "La République romaine est dirigée par deux consuls à la fois, élus pour un an seulement. Quelle peur explique ce choix ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Environ deux sur trois sont tombés par un coup venu de l'intérieur : armée, ministres, proches. Une révolte populaire n'en a chassé qu'un sur dix. Cela explique pourquoi un dictateur surveille d'abord ses généraux, multiplie les polices rivales et distribue des cadeaux à son entourage. Depuis la fin de la guerre froide, les putschs sont toutefois plus rares et le poids des révoltes augmente. Pour comprendre un régime autoritaire, regarde moins la foule que les dix personnes autour du chef.",
+   "o": [
+    "Des membres de leur propre régime",
+    "Des foules descendues dans la rue",
+    "Des armées venues de l'étranger",
+    "Des guérillas cachées à la campagne",
+    "Des tueurs solitaires ou des étudiants",
+    "Des syndicats en grève générale",
+    "Des juges soutenus par la presse",
+    "Des chefs religieux et leurs fidèles"
+   ],
+   "q": "Le politologue Milan Svolik a étudié environ 300 dictateurs chassés du pouvoir par la force ou la pression entre 1946 et 2008. Qui les a renversés le plus souvent ?",
+   "t": "pouvoir"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "La Suède avait de grandes mines de cuivre, un métal qui vaut bien moins que l'argent. La plus grosse plaque pesait près de 20 kilos : impossible de faire ses courses avec. Le billet promettait de rendre ce métal à la demande. Mais la banque en imprime bien plus qu'elle n'a de réserves, les clients paniquent et elle s'effondre. L'État crée alors en 1668 l'ancêtre de la banque centrale suédoise, la plus ancienne encore en activité. Un billet ne vaut que la confiance dans celui qui l'émet.",
+   "o": [
+    "Ses pièces de cuivre étaient énormes",
+    "Ses pièces d'or étaient trop faciles à copier",
+    "Ses pièces rouillaient pendant les longs hivers",
+    "Ses pièces portaient encore le visage d'un ennemi",
+    "Ses pièces n'étaient acceptées que par la noblesse",
+    "Ses pièces d'argent étaient toutes parties en Chine",
+    "Ses pièces avaient une valeur différente par ville",
+    "Ses pièces de bois brûlaient dans les incendies"
+   ],
+   "q": "En 1661, une banque de Stockholm émet les premiers billets de banque d'Europe. Quel défaut de la monnaie suédoise explique en partie leur succès ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Dans une panique, même une banque saine manque d'argent liquide, et sa chute entraîne les autres. Si chacun sait que la banque centrale prêtera, la panique s'éteint souvent d'elle-même. Le taux élevé écarte ceux qui n'en ont pas vraiment besoin, et les garanties évitent de sauver n'importe qui. En 2008, les banques centrales ont cité cette règle, mais en prêtant à bas taux, ce que des économistes leur reprochent. Le risque demeure : des banquiers sûrs d'être secourus deviennent plus imprudents.",
+   "o": [
+    "Prêter sans compter, mais cher et contre garanties",
+    "Prêter très peu, à taux bas et aux banques amies",
+    "Fermer toutes les banques jusqu'au retour du calme",
+    "Racheter les banques en faillite avec l'argent public",
+    "Garder son or et attendre que les plus faibles tombent",
+    "Interdire aux clients de retirer plus d'une petite somme",
+    "Rembourser les épargnants et laisser mourir les banques",
+    "Baisser l'impôt pour que les clients gardent confiance"
+   ],
+   "q": "En 1873, le journaliste anglais Walter Bagehot explique ce qu'une banque centrale doit faire quand la panique gagne les banques. Quelle est sa règle ?",
+   "t": "argent"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "L'énergie n'est pas créée : même un air à 0 °C contient de la chaleur. Un fluide qui s'évapore la capte dehors, puis un compresseur la relâche dedans. Ton frigo fait pareil, dans l'autre sens. Un radiateur électrique classique, lui, ne peut donner que 1 kWh pour 1 kWh. Plus il fait froid dehors, plus le gain diminue, et une maison mal isolée en profite moins. Déplacer quelque chose coûte souvent moins cher que le fabriquer.",
+   "o": [
+    "Elle déplace une chaleur qui existe déjà dehors",
+    "Elle récupère la chaleur perdue par les voisins",
+    "Elle brûle un peu de gaz en plus de l'électricité",
+    "Elle stocke pendant l'été la chaleur de tout l'hiver",
+    "Elle fabrique de l'énergie grâce à ses ventilateurs",
+    "Elle chauffe seulement les pièces où il y a du monde",
+    "Elle transforme l'humidité de l'air en électricité",
+    "Elle compte deux fois la chaleur des habitants"
+   ],
+   "q": "Une pompe à chaleur consomme 1 kWh d'électricité et fournit environ 3 kWh de chaleur à la maison. Comment est-ce possible ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Les assureurs n'acceptaient de couvrir que 60 millions de dollars, bien trop peu pour un accident grave. La loi Price-Anderson ajoute 500 millions payés par l'État et fixe un plafond : au-delà, l'industriel ne doit rien. Pour ses défenseurs, elle garantit aux victimes un argent vite disponible. Pour ses critiques, c'est une subvention cachée, car le risque extrême passe à la société. Le système a changé depuis, mais le plafond existe toujours. Pour connaître le vrai prix d'une technologie, demande qui paie si tout va mal.",
+   "o": [
+    "Une limite à ce qu'ils paieraient après un accident",
+    "Une garantie d'achat de leur courant pendant 50 ans",
+    "Une interdiction de construire de nouveaux barrages",
+    "Une obligation pour chaque État d'avoir un réacteur",
+    "Une aide à l'achat d'uranium venu d'Union soviétique",
+    "Une taxe sur le charbon pour faire monter son prix",
+    "Une vente à bas prix des réacteurs de la marine",
+    "Une loi qui gardait secrets les incidents nucléaires"
+   ],
+   "q": "Au milieu des années 1950, Washington veut des centrales nucléaires privées, mais les industriels hésitent. Quelle mesure, votée en 1957, lève un grand obstacle ?",
+   "t": "energie"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Une montagne qui dépasse 6 000 mètres arrête les armées, les routes et les colons. Le pays a donc grandi en longueur : vers les terres froides du sud, et vers le nord après une guerre gagnée contre le Pérou et la Bolivie dans les années 1880. Cette extension apporte le désert d'Atacama, riche en nitrates puis en cuivre, qui fait encore vivre le pays. Le relief ne décide pas de tout, mais il rend certaines frontières bien plus faciles à tenir que d'autres.",
+   "o": [
+    "Les Andes d'un côté, l'océan de l'autre",
+    "Un partage dessiné par le pape au XVIe siècle",
+    "Une immense forêt qui bloque le nord du pays",
+    "Deux grands fleuves qui coulent côte à côte",
+    "Un tremblement de terre qui a coupé le pays",
+    "Une règle qui limitait la taille des provinces",
+    "La fusion de deux îles avec le continent",
+    "Le tracé d'une ancienne voie de chemin de fer"
+   ],
+   "q": "Le Chili s'étire sur plus de 4 000 km du nord au sud, mais ne mesure qu'environ 180 km de large en moyenne. Qu'est-ce qui explique surtout cette forme ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Canaux et digues demandent des milliers de bras, des calculs et des ordres : celui qui contrôle l'eau contrôlerait donc tout le monde. L'idée a marqué les esprits, mais elle est très contestée. Des archéologues ont montré que l'État est parfois né avant les grands canaux. Et à Bali ou en Espagne, des paysans gèrent l'eau ensemble depuis des siècles sans despote, comme l'a étudié Elinor Ostrom. La géographie pose un problème, mais les sociétés inventent plusieurs réponses.",
+   "o": [
+    "L'irrigation exigeait un pouvoir qui commande à tous",
+    "Le fleuve apportait assez d'or pour payer une armée",
+    "Les crues détruisaient les palais des chefs rivaux",
+    "Les bateaux permettaient d'envahir tous les voisins",
+    "Le climat chaud rendait les habitants plus dociles",
+    "La religion du fleuve interdisait de contester le roi",
+    "Les marchands réclamaient un seul impôt très élevé",
+    "Les paysans fuyaient les montagnes trop dangereuses"
+   ],
+   "q": "En 1957, l'historien Karl Wittfogel cherche pourquoi des États très autoritaires sont nés au bord de grands fleuves, en Chine ou en Égypte. Quelle est son explication ?",
+   "t": "geocachee"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Un soldat de métier coûte cher et met des années à se former : les rois évitent donc les grandes batailles. En France, des centaines de milliers d'hommes deviennent mobilisables, et le reste du pays fabrique armes et vêtements. Des régions se révoltent pourtant contre cet enrôlement, surtout la Vendée dès le printemps 1793. Napoléon profitera de cette machine, puis ses ennemis la copieront. La guerre devient l'affaire de peuples entiers, ce qui prépare les massacres de 1914. Une innovation militaire ne reste jamais longtemps un monopole.",
+   "o": [
+    "Elle peut remplacer ses pertes et attaquer davantage",
+    "Elle peut se passer de canons et de poudre",
+    "Elle a des soldats mieux entraînés que les autres",
+    "Elle dépense moins, car ses soldats sont des nobles",
+    "Elle peut recruter les meilleurs mercenaires suisses",
+    "Elle évite les maladies grâce à des armées réduites",
+    "Elle gagne du temps en supprimant tous les officiers",
+    "Elle peut laisser ses frontières sans aucun défenseur"
+   ],
+   "q": "En août 1793, la France révolutionnaire décrète la levée en masse. Quel avantage cela lui donne-t-il face aux armées des rois ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "À partir d'entretiens avec des prisonniers, ils concluent qu'un soldat se bat d'abord pour la dizaine d'hommes qui mangent et dorment avec lui. Quand ce groupe est détruit, il se rend plus facilement. L'historien Omer Bartov a fortement nuancé cela : à l'Est, les groupes étaient décimés très vite, et l'idéologie comme la terreur de la discipline comptaient beaucoup. Des milliers de soldats ont été exécutés par leur propre armée. Depuis, les armées soignent la cohésion des petites unités, car elle pèse souvent plus que les grands discours.",
+   "o": [
+    "La fidélité aux camarades du petit groupe",
+    "La foi de presque tous dans les idées nazies",
+    "La promesse de recevoir des terres à l'Est",
+    "L'ignorance totale des défaites récentes",
+    "La haine des soldats contre les Britanniques",
+    "L'espoir de toucher une prime de fin de guerre",
+    "La qualité supérieure des chars et des avions",
+    "La certitude que les Américains allaient repartir"
+   ],
+   "q": "En 1944-1945, l'armée allemande continue de se battre alors que la guerre est perdue. En 1948, les sociologues Edward Shils et Morris Janowitz interrogent cette résistance. Que mettent-ils en avant ?",
+   "t": "guerre"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un contrat suppose deux personnes capables de comprendre à quoi elles s'engagent. En France, un mineur peut faire les achats courants, comme un pain au chocolat ou un livre, mais pas de grosses opérations. Le vendeur prend donc le risque, ce qui le pousse à vérifier avant. Une logique voisine protège certains adultes vulnérables, placés sous tutelle. La liberté de signer n'a de sens que si l'on peut vraiment dire non : c'est aussi pour cela qu'un contrat obtenu par tromperie peut être annulé.",
+   "o": [
+    "La loi protège ceux qui mesurent mal un engagement",
+    "Un enfant ne possède jamais rien avant ses 18 ans",
+    "Un vendeur n'a pas le droit de parler à un enfant",
+    "Un contrat est toujours nul s'il n'est pas écrit",
+    "Un achat de plus de 1 000 € se fait devant un juge",
+    "Les objets d'occasion peuvent toujours être rendus",
+    "Les parents sont les seuls à pouvoir signer un chèque",
+    "L'argent d'un enfant appartient en fait à l'État"
+   ],
+   "q": "À 12 ans, tu achètes seul un scooter d'occasion à 1 500 €. Pourquoi tes parents peuvent-ils en général faire annuler la vente ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "C'est l'affaire Clément-Bayard, un classique des études de droit. Le Code civil décrivait la propriété comme un droit presque absolu. Mais ces pointes ne servaient à rien, sauf à gêner le voisin, peut-être pour le forcer à acheter le terrain. Le propriétaire doit donc payer le ballon et retirer les pointes. L'idée d'abus de droit s'est étendue ensuite aux licenciements, aux procès et aux impôts. Avoir un droit ne permet pas de l'utiliser uniquement contre quelqu'un : le but compte aussi.",
+   "o": [
+    "Il abuse de son droit, car il ne cherche qu'à nuire",
+    "Il est chez lui et peut donc construire ce qu'il veut",
+    "Il doit vendre son terrain au fabricant de dirigeables",
+    "Le ciel appartient à l'État, qui doit payer les dégâts",
+    "Le pilote est seul fautif, car il volait beaucoup trop bas",
+    "Les deux voisins doivent partager le prix du ballon",
+    "Les dirigeables n'ont plus le droit de survoler des champs",
+    "L'affaire est trop nouvelle, donc aucun juge n'est compétent"
+   ],
+   "q": "Vers 1912, un propriétaire dresse sur son terrain de hautes carcasses de bois hérissées de pointes de fer. Son voisin, fabricant de dirigeables, y déchire un ballon. Que décide la justice française en 1915 ?",
+   "t": "droit"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Une miniature racoleuse suffisait pour être vu, même si tout le monde quittait la vidéo au bout de dix secondes. Le nouveau calcul récompense ce qui retient : vidéos plus longues, séries, suspense. Il sert aussi la plateforme, car plus tu restes, plus elle montre de publicités. Des critiques l'accusent d'avoir ensuite favorisé des contenus outranciers, très efficaces pour garder l'attention. YouTube a donc encore ajouté d'autres critères, comme des sondages de satisfaction. Ce qu'un algorithme mesure finit par décider de ce que les gens fabriquent.",
+   "o": [
+    "Des titres trompeurs gagnaient sans plaire",
+    "Des vidéos trop longues bloquaient les serveurs",
+    "Des pays menaçaient d'interdire toute la plateforme",
+    "Des clics coûtaient trop cher aux annonceurs",
+    "Des créateurs célèbres partaient vers la télévision",
+    "Des internautes ne savaient pas comment cliquer",
+    "Des musiciens refusaient que l'on compte leurs vues",
+    "Des écrans de téléphone affichaient mal les vidéos"
+   ],
+   "q": "Jusqu'en 2012, YouTube recommande surtout les vidéos qui obtiennent le plus de clics. Quel problème le pousse à compter plutôt le temps passé à regarder ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Jusqu'en 1967 environ, les reportages suivent surtout la version officielle. Après l'offensive du Têt, en 1968, des élus et des responsables doutent en public : la critique devient alors un débat « légitime », et les journalistes la relaient. Avant, les opposants passaient pour des marginaux qu'on n'avait pas besoin d'écouter. Pour Hallin, les médias reflètent donc le désaccord des élites plus qu'ils ne le créent. D'autres chercheurs leur donnent un rôle plus actif. Quand tous les partis sont d'accord, méfie-toi : c'est là que la presse interroge le moins.",
+   "o": [
+    "Quand les dirigeants eux-mêmes se divisent",
+    "Quand les caméras deviennent plus légères",
+    "Quand l'armée interdit l'accès aux combats",
+    "Quand les journalistes sont appelés au front",
+    "Quand les étudiants rachètent des chaînes",
+    "Quand la presse étrangère révèle la vérité",
+    "Quand la publicité pour l'armée disparaît",
+    "Quand la couleur arrive sur les écrans"
+   ],
+   "q": "On dit souvent que la télévision a retourné les Américains contre la guerre du Vietnam. Selon le chercheur Daniel Hallin, qui a étudié les reportages de l'époque, quand deviennent-ils vraiment critiques ?",
+   "t": "medias"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Les heures de prière dépendent du Soleil, et la prière se fait tourné vers La Mecque, parfois à des milliers de kilomètres. Trouver cette direction sur une Terre ronde est un vrai problème de géométrie. Des mosquées emploient même des astronomes. La religion n'explique pas tout : les califes finançaient aussi la science pour l'astrologie, le commerce et le prestige, et les savants s'appuyaient sur des travaux grecs et indiens. Beaucoup d'étoiles, comme Aldébaran, gardent un nom arabe. Une contrainte pratique peut faire avancer une science entière.",
+   "o": [
+    "Trouver les heures de prière et le sens de La Mecque",
+    "Prédire la date exacte de la fin du monde",
+    "Prouver que la Terre est au centre de l'Univers",
+    "Calculer l'âge du monde depuis sa création",
+    "Donner un nom sacré à chacune des étoiles",
+    "Choisir le futur calife grâce aux planètes",
+    "Mesurer la hauteur maximale des minarets",
+    "Traduire en chiffres les versets du Coran"
+   ],
+   "q": "Au Moyen Âge, les savants du monde musulman font beaucoup progresser l'astronomie et la trigonométrie. Quel besoin religieux y a contribué ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 4,
+   "e": "Après la conquête arabe de 641, les non-musulmans paient un impôt par tête, qui dure jusqu'au XIXe siècle. Il pèse surtout sur les plus modestes, qui changent donc plus vite de religion. Les Coptes deviennent une minorité plus petite, mais en moyenne plus aisée, et les familles se transmettent leurs métiers. Les deux groupes descendent pourtant largement de la même population. Ce n'est donc pas la croyance qui enrichit ici, c'est le tri. Avant d'expliquer un écart par la culture, demande-toi qui est entré dans le groupe, et qui en est sorti.",
+   "o": [
+    "Les plus pauvres s'étaient convertis pour fuir un impôt",
+    "Les Coptes avaient reçu les meilleures terres du Nil",
+    "Les Coptes riches étaient venus d'Europe au XVIIIe siècle",
+    "Les Coptes étaient les seuls à pouvoir apprendre à lire",
+    "Les musulmans refusaient tous les métiers de bureau",
+    "Les Coptes avaient moins d'enfants et donc plus d'argent",
+    "Les califes avaient interdit le commerce aux musulmans",
+    "Les pharaons avaient déjà réservé ces métiers aux Coptes"
+   ],
+   "q": "En 1848, en Égypte, les chrétiens coptes occupent bien plus souvent que les musulmans des métiers qualifiés. Selon l'économiste Mohamed Saleh, quel mécanisme ancien l'explique ?",
+   "t": "religions"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "La France et la Russie voulaient gêner l'Italie, et lui vendent ou lui laissent acheter des fusils modernes. L'Italie elle-même lui en avait fourni quand elle le croyait docile ! Le conflit part d'un traité de 1889 : la version italienne parle de protectorat, pas la version éthiopienne. Ménélik réunit aussi des princes souvent rivaux et une armée bien plus nombreuse. Rome reconnaît l'indépendance, mais Mussolini reviendra en 1935. Un petit pays peut survivre en faisant jouer les grands les uns contre les autres.",
+   "o": [
+    "Il avait profité des rivalités européennes pour s'armer",
+    "Il avait reçu l'aide d'une grande armée britannique",
+    "Il avait bâti un long mur le long de la mer Rouge",
+    "Il avait vendu ses provinces du sud aux Allemands",
+    "Il avait caché à tous la mort du précédent empereur",
+    "Il avait acheté le départ d'une partie des Italiens",
+    "Il avait signé une alliance avec le sultan ottoman",
+    "Il avait interdit les armes à feu à tous ses rivaux"
+   ],
+   "q": "En 1896, l'Éthiopie bat l'armée italienne à Adoua et reste indépendante. Qu'est-ce qui avait bien préparé cette victoire de l'empereur Ménélik II ?",
+   "t": "histoire"
+  },
+  {
+   "a": 0,
+   "d": 3,
+   "e": "Pendant ces « guerres de la morue », les garde-côtes islandais coupent les filets des chalutiers et des navires se heurtent. Mais le vrai atout est ailleurs : depuis la base de Keflavik, les Américains surveillent les sous-marins soviétiques dans l'Atlantique Nord. Personne, à l'OTAN, ne voulait la perdre pour du poisson. Londres cède, et des ports de pêche anglais perdent des milliers d'emplois. Les zones de 200 milles deviennent ensuite la norme mondiale. Dans une alliance, être petit mais bien placé donne un pouvoir énorme.",
+   "o": [
+    "La menace de fermer une base de l'OTAN",
+    "La menace de couper le gaz aux Britanniques",
+    "La menace de couler les ferrys vers l'Irlande",
+    "La menace d'acheter des missiles nucléaires",
+    "La menace de bloquer les banques de Londres",
+    "La menace de refuser tous les touristes anglais",
+    "La menace de s'allier à l'Argentine en guerre",
+    "La menace de taxer les avions au-dessus de l'île"
+   ],
+   "q": "En 1976, l'Islande, presque sans armée, oblige le Royaume-Uni à ne plus pêcher librement dans une zone de 200 milles autour d'elle. Quel moyen de pression pèse lourd ?",
+   "t": "geo"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Une ligne de production peut coûter un milliard d'euros, qu'elle fabrique une voiture ou un million. Divisé par un million, ce coût devient petit : on parle d'économies d'échelle. C'est pour cela que les constructeurs fusionnent et partagent les mêmes pièces entre plusieurs marques. Le revers est la fragilité : si les ventes chutent, les machines coûtent toujours autant. Et un nouveau concurrent a du mal à entrer. Quand le coût de départ est énorme, quelques géants finissent souvent par dominer le marché.",
+   "o": [
+    "Elle répartit ses machines sur des milliers de voitures",
+    "Elle a le droit d'utiliser des pièces déjà usées",
+    "Elle ne paie pas l'électricité de ses bâtiments",
+    "Elle vend ses voitures sans aucune publicité",
+    "Elle n'a pas besoin de respecter les normes",
+    "Elle fabrique chaque voiture selon le client",
+    "Elle emploie toujours moins de gens qu'un atelier",
+    "Elle revend ses vieilles machines tous les ans"
+   ],
+   "q": "Une grande usine peut souvent fabriquer une voiture bien moins cher qu'un petit atelier, même avec des ouvriers mieux payés. Pourquoi ?",
+   "t": "eco"
+  },
+  {
+   "a": 0,
+   "d": 1,
+   "e": "Un antibiotique attaque des pièces propres aux bactéries, comme leur paroi. Un virus n'a rien de tout cela : il utilise les machines de nos propres cellules, ce qui le rend plus difficile à viser sans nous abîmer. Le médecin peut quand même en prescrire si une bactérie profite de la grippe pour infecter les poumons. En prendre pour rien fait du tort à tous, car cela aide les bactéries résistantes à se multiplier. Un bon remède contre la mauvaise cause n'est pas neutre, il a un coût.",
+   "o": [
+    "La grippe vient d'un virus, pas d'une bactérie",
+    "La grippe disparaît avant que le produit n'agisse",
+    "La grippe se cache toujours dans le cerveau",
+    "La grippe est causée par le froid, pas un microbe",
+    "La grippe rend le corps allergique aux antibiotiques",
+    "La grippe est due à un champignon très résistant",
+    "La grippe empêche l'estomac d'absorber le produit",
+    "La grippe ne touche que des personnes déjà vaccinées"
+   ],
+   "q": "Pourquoi un antibiotique ne sert-il à rien contre une grippe toute simple ?",
+   "t": "sciences"
+  },
+  {
+   "a": 0,
+   "d": 2,
+   "e": "Le bleu outremer est tiré du lapis-lazuli, qui traversait l'Asie puis la Méditerranée avant d'arriver à Venise. Il coûtait parfois aussi cher que l'or. Des contrats précisaient donc la qualité du bleu que le peintre devait utiliser. Mettre ce bleu sur Marie honorait la foi, et affichait le prestige du commanditaire. Vers 1830, des chimistes fabriquent un outremer artificiel bien moins cher, et la couleur perd ce sens. Une œuvre raconte aussi des routes commerciales et des rapports d'argent.",
+   "o": [
+    "Il venait d'une pierre rare extraite en Afghanistan",
+    "Il était réservé par la loi aux familles royales",
+    "Il fallait des années pour le faire sécher",
+    "Il contenait de la poudre d'argent très pur",
+    "Il était fabriqué en secret par un seul peintre",
+    "Il devait être béni par le pape avant usage",
+    "Il provenait de coquillages pêchés au Japon",
+    "Il ne tenait que sur des toiles de soie"
+   ],
+   "q": "Dans les tableaux du Moyen Âge et de la Renaissance, le manteau de la Vierge est souvent d'un bleu profond. Pourquoi ce bleu montrait-il aussi la richesse de celui qui payait ?",
+   "t": "arts"
+  }
+ ]
+}
